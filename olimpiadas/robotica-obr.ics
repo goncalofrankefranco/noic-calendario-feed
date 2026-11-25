@@ -62,20 +62,6 @@ URL:https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpia
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-3b4101d80fc1c856@noic.com.br
-DTSTAMP:20261114T161650Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260613
-SUMMARY:OBR: Aplicação da prova da Fase 1 - Modalidade Teórica
-DESCRIPTION:Departamento: Robótica\nEdição: 2026\nMarco: exam\nEvidênci
- a: 8 a 12 de junho – Aplicação da prova da Fase 1\nFonte oficial: http
- s://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpiada-bras
- ileira-de-robotica-2026/
-URL:https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpia
- da-brasileira-de-robotica-2026/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-9cb25abbe919bce9@noic.com.br
 DTSTAMP:20261116T200510Z
 DTSTART;VALUE=DATE:20260608

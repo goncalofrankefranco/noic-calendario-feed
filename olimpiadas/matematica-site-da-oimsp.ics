@@ -35,6 +35,20 @@ URL:https://www.matematicasemfronteiras.org/regulamento.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d99db187714627b9@noic.com.br
+DTSTAMP:20261119T174453Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Prazo final
+  de inscrições
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: deadline\nEvi
+ dência: As inscrições poderão ser feitas até 17 de maio de 2027.\nFon
+ te oficial: https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.
+ pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c5f1a72975e198de@noic.com.br
 DTSTAMP:20261116T195859Z
 DTSTART;VALUE=DATE:20270518
@@ -45,6 +59,33 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: round\nEvidê
  ncia: período de 18 a 25 de maio de 2027\nFonte oficial: https://www.mate
  maticasemfronteiras.org/regulamento.html
 URL:https://www.matematicasemfronteiras.org/regulamento.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-e06fe68767d90f78@noic.com.br
+DTSTAMP:20261119T174453Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Disponibili
+ zação dos gabaritos
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: other\nEvidê
+ ncia: Os gabaritos disponibilizados na ÁREA DO PROFESSOR no dia 25 de mai
+ o de 2027\nFonte oficial: https://www.matematicasemfronteiras.org/Regulame
+ nto_MSF_2027_.pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d4a30d1f85fa97e3@noic.com.br
+DTSTAMP:20261119T174453Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Prazo final
+  para envio das provas
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: submission\nE
+ vidência: enviada por SEDEX até 02 de junho de 2027\nFonte oficial: http
+ s://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

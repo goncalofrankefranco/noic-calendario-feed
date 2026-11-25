@@ -6,6 +6,51 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:Jornadas F — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-62cc7ef276242077@noic.com.br
+DTSTAMP:20261119T204739Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Jornadas F: Data limite para inscrição de novas escolas e alunos
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
+ idência: Data limite para inscrição de novas escolas: até dia 01/05/26
+ . Escola já participante JÁ ESTÁ INSCRITA. II) Data limite para inscri
+ ção dos alunos na OBA/OBAFOG: até dia 01/05/26.\nFonte oficial: https:/
+ /sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20DA%2020%C2
+ %AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cae97279e60c36b8@noic.com.br
+DTSTAMP:20261119T204739Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Jornadas F: Data limite para realização dos lançamentos
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: Data limite para lançamento de Foguetes: 15/05/2026.\nFonte oficial
+ : https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20D
+ A%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f7cc3ef3e1a6952b@noic.com.br
+DTSTAMP:20261119T204739Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260601
+SUMMARY:Jornadas F: Período para digitar os alcances dos foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
+ ência: Período para lançar os alcances dos foguetes na plataforma app.o
+ ba.org.br: de 18/05/26 até 31/05/26.\nFonte oficial: https://sistema.oba.
+ org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20DA%2020%C2%AA%20OBAFOG%
+ 20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-216f22298aa6ce2f@noic.com.br
 DTSTAMP:20261117T184221Z
 DTSTART:20260728T160000Z
@@ -53,6 +98,22 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-b4fbd2e7f5438ea1@noic.com.br
+DTSTAMP:20261119T170620Z
+DTSTART:20260804T160000Z
+DTEND:20260804T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio dos documentos da 87
+ a Jornada de Foguetes - Turma 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 87a\nMarco: deadline\nEvidên
+ cia: O comprovante de pagamento e o envio da ficha de inscrição em excel
+  solicitados precisam ser enviados até às 13h(horário de Brasília)do d
+ ia 04 / 08 / 2026.\nFonte oficial: https://sistema.oba.org.br/sisglob/sisg
+ lob_arquivos/downloads/EDITAL-TURMA-02.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-02.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-34267a252753b775@noic.com.br
 DTSTAMP:20261117T184404Z
 DTSTART:20260805T160000Z
@@ -79,6 +140,20 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 87a Jornada de Foguetes Turma
   de 10 / 08 / 26 (segunda-feira) ao dia 13 / 08 / 26 (quinta-feira)\nFonte
   oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/ED
  ITAL-TURMA-02.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-02.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9321dad152ff9064@noic.com.br
+DTSTAMP:20261119T170620Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260814
+SUMMARY:Jornadas F: 87a Jornada de Foguetes - Turma 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 87a\nMarco: final\nEvidência
+ : A 87a Jornada de Foguetes será no período de 10 / 08 / 26 (segunda-fei
+ ra) ao dia 13 / 08 / 26 (quinta-feira)\nFonte oficial: https://sistema.oba
+ .org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-02.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-02.pdf
 STATUS:CONFIRMED
@@ -145,6 +220,38 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-588ccd9afcfa4732@noic.com.br
+DTSTAMP:20261119T171609Z
+DTSTART:20260818T160000Z
+DTEND:20260818T160000Z
+SUMMARY:Jornadas F: Data limite para envio do comprovante de pagamento e fi
+ cha de inscrição da 91ª Jornada de Foguetes (Turma 6)
+DESCRIPTION:Departamento: Foguetes\nEdição: 91ª Jornada de Foguetes –
+  Turma 6\nMarco: deadline\nEvidência: O comprovante de pagamento e o envi
+ o da ficha de inscrição em excel solicitados precisam ser enviados até
+  às 13h(horário de Brasília)do dia 18 / 08 / 2026.\nFonte oficial: http
+ s://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-06.
+ pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-06.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-2c0e01d3710c9784@noic.com.br
+DTSTAMP:20261119T204042Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260828
+SUMMARY:Jornadas F: 89ª Jornada de Foguetes - Turma 4
+DESCRIPTION:Departamento: Foguetes\nEdição: 89\nMarco: other\nEvidência:
+  LOCAL E DATA DA 89a JORNADA DE FOGUETES: A 89a Jornada de Foguetes será
+  no período de 24 / 08 / 26 (segunda-feira) ao dia 27 / 08 / 26 (quinta-f
+ eira)\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/
+ downloads/EDITAL-TURMA-04.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-04.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-a7fa7f160070bc03@noic.com.br
 DTSTAMP:20261117T184408Z
 DTSTART;VALUE=DATE:20260824
@@ -157,6 +264,21 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 89ª Jornada de Foguetes\nMar
  MA-04.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-04.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-1eec7f70ba225c9c@noic.com.br
+DTSTAMP:20261119T171754Z
+DTSTART:20260825T160000Z
+DTEND:20260825T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio de documentos da 92a
+  Jornada de Foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 92\nMarco: deadline\nEvidênc
+ ia: precisam ser enviados até às 13h(horário de Brasília)do dia 25 / 0
+ 8 / 2026\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquiv
+ os/downloads/EDITAL-TURMA-07.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-07.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -191,6 +313,25 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
  s/downloads/EDITAL-TURMA-05.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-05.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-2b1f8880ed6416a3@noic.com.br
+DTSTAMP:20261119T171759Z
+DTSTART:20260901T160000Z
+DTEND:20260901T160000Z
+SUMMARY:Jornadas F: Data limite para envio de comprovante de pagamento e fi
+ cha de inscrição da 93ª Jornada de Foguetes (Turma 8)
+DESCRIPTION:Departamento: Foguetes\nEdição: 93\nMarco: deadline\nEvidênc
+ ia: DATA LIMITE PARA PAGAMENTO E ENVIO DOS DOCUMENTOS: Atenção: a sua in
+ scrição só é confirmada após o pagamento do boleto e o envio da ficha
+  de inscrição em excel para o e-mail oficial do evento. O comprovante de
+  pagamento e o envio da ficha de inscrição em excel solicitados precisam
+  ser enviados até às 13h(horário de Brasília)do dia 01 / 09 / 2026.\nF
+ onte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/download
+ s/EDITAL-TURMA-08.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-08.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -246,6 +387,36 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-64b4e9bfafe9461b@noic.com.br
+DTSTAMP:20261119T171609Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260918
+SUMMARY:Jornadas F: 91ª Jornada de Foguetes – Turma 6
+DESCRIPTION:Departamento: Foguetes\nEdição: 91ª Jornada de Foguetes –
+  Turma 6\nMarco: round\nEvidência: A 91a Jornada de Foguetes será no per
+ íodo de 14 / 09 / 26 (segunda-feira) ao dia 17 / 09 / 26 (quinta-feira)\n
+ Fonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloa
+ ds/EDITAL-TURMA-06.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-06.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5c86dee2b80ba1e4@noic.com.br
+DTSTAMP:20261119T171937Z
+DTSTART:20260915T160000Z
+DTEND:20260915T160000Z
+SUMMARY:Jornadas F: Data limite para envio de comprovante de pagamento e fi
+ cha de inscrição da 95ª Jornada de Foguetes (Turma 10)
+DESCRIPTION:Departamento: Foguetes\nEdição: 95\nMarco: deadline\nEvidênc
+ ia: ARQUIVOS QUE DEVERÃO SER ENVIADOS PARA A EQUIPE ORGANIZADORA ATÉ AS
+  13H DO DIA 15 / 09 / 2026\nFonte oficial: https://sistema.oba.org.br/sisg
+ lob/sisglob_arquivos/downloads/EDITAL-TURMA-10.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-10.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b66ed9cb9d8bd646@noic.com.br
 DTSTAMP:20261117T184554Z
 DTSTART:20260915T160000Z
@@ -258,6 +429,20 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 95a\nMarco: deadline\nEvidên
  glob/sisglob_arquivos/downloads/EDITAL-TURMA-10.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-10.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9be69eff2ac081a8@noic.com.br
+DTSTAMP:20261119T171754Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260925
+SUMMARY:Jornadas F: 92a Jornada de Foguetes - Turma 7
+DESCRIPTION:Departamento: Foguetes\nEdição: 92\nMarco: final\nEvidência:
+  A 92a Jornada de Foguetes será no período de 21 / 09 / 26 (segunda-feir
+ a) ao dia 24 / 09 / 26 (quinta-feira)\nFonte oficial: https://sistema.oba.
+ org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-07.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-07.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -293,6 +478,21 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-263dcdd762523897@noic.com.br
+DTSTAMP:20261119T171759Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261002
+SUMMARY:Jornadas F: 93ª Jornada de Foguetes - Turma 8
+DESCRIPTION:Departamento: Foguetes\nEdição: 93\nMarco: round\nEvidência:
+  LOCAL E DATA DA 93a JORNADA DE FOGUETES: A 93a Jornada de Foguetes será
+  no período de 28 / 09 / 26 (segunda-feira) ao dia 01 / 10 / 26 (quinta-f
+ eira) e será realizada no Hotel Fazenda Ribeirão\nFonte oficial: https:/
+ /sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-08.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-08.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b75ec84134cce541@noic.com.br
 DTSTAMP:20261117T184531Z
 DTSTART;VALUE=DATE:20260928
@@ -304,6 +504,23 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 93a\nMarco: final\nEvidência
  .org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-08.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-08.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-dd0c9017ef3bb917@noic.com.br
+DTSTAMP:20261119T172220Z
+DTSTART:20260929T160000Z
+DTEND:20260929T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio de documentos da 97
+ ª Jornada de Foguetes (Turma 12)
+DESCRIPTION:Departamento: Foguetes\nEdição: 97ª Jornada de Foguetes (Tur
+ ma 12)\nMarco: deadline\nEvidência: O comprovante de pagamento e o envio
+  da ficha de inscrição em excel solicitados precisam ser enviados até
+  às 13h(horário de Brasília)do dia 29 / 09 / 2026.\nFonte oficial: http
+ s://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-12.
+ pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-12.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -355,6 +572,37 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-e0234fc7f9d9719e@noic.com.br
+DTSTAMP:20261119T172222Z
+DTSTART:20261006T160000Z
+DTEND:20261006T160000Z
+SUMMARY:Jornadas F: Data limite para envio do comprovante de pagamento e fi
+ cha de inscrição
+DESCRIPTION:Departamento: Foguetes\nEdição: 98\nMarco: deadline\nEvidênc
+ ia: O comprovante de pagamento e o envio da ficha de inscrição em excel
+  solicitados precisam ser enviados até às 13h(horário de Brasília)do d
+ ia 06 / 10 / 2026.\nFonte oficial: https://sistema.oba.org.br/sisglob/sisg
+ lob_arquivos/downloads/EDITAL-TURMA-13.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-13.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0bdcec09567570d1@noic.com.br
+DTSTAMP:20261119T172446Z
+DTSTART:20261013T160000Z
+DTEND:20261013T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio dos documentos da 99
+ a Jornada de Foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 99a Jornada de Foguetes\nMarc
+ o: deadline\nEvidência: até às 13h(horário de Brasília)do dia 13 / 10
+  / 2026\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivo
+ s/downloads/EDITAL-TURMA-14.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-14.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c809df798f38157f@noic.com.br
 DTSTAMP:20261117T184630Z
 DTSTART:20261013T160000Z
@@ -386,6 +634,21 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d2f1e9581ae5786f@noic.com.br
+DTSTAMP:20261119T171937Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261023
+SUMMARY:Jornadas F: 95ª Jornada de Foguetes – Turma 10
+DESCRIPTION:Departamento: Foguetes\nEdição: 95\nMarco: round\nEvidência:
+  LOCAL E DATA DA 95a JORNADA DE FOGUETES: A 95a Jornada de Foguetes será
+  no período de 19 / 10 / 26 (segunda-feira) ao dia 22 / 10 / 26 (quinta-f
+ eira)\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/
+ downloads/EDITAL-TURMA-10.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-10.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-097cec9bba58d139@noic.com.br
 DTSTAMP:20261117T184633Z
 DTSTART:20261020T160000Z
@@ -397,6 +660,23 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 100ª Jornada de Foguetes (Tu
  ARA A EQUIPE ORGANIZADORA ATÉ AS 13H DO DIA 20 / 10 / 2026\nFonte oficial
  : https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TUR
  MA-15.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-15.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-c4599d77a675e9b8@noic.com.br
+DTSTAMP:20261119T172558Z
+DTSTART:20261020T160000Z
+DTEND:20261020T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio dos documentos da 10
+ 0a Jornada de Foguetes - Turma 15
+DESCRIPTION:Departamento: Foguetes\nEdição: 100a Jornada de Foguetes - Tu
+ rma 15\nMarco: deadline\nEvidência: O comprovante de pagamento e o envio
+  da ficha de inscrição em excel solicitados precisam ser enviados até
+  às 13h(horário de Brasília)do dia 20 / 10 / 2026.\nFonte oficial: http
+ s://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-15.
+ pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-15.pdf
 STATUS:CONFIRMED
@@ -437,6 +717,21 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-158504880b76f8cc@noic.com.br
+DTSTAMP:20261119T172220Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261113
+SUMMARY:Jornadas F: 97ª Jornada de Foguetes (Turma 12)
+DESCRIPTION:Departamento: Foguetes\nEdição: 97ª Jornada de Foguetes (Tur
+ ma 12)\nMarco: round\nEvidência: A 97a Jornada de Foguetes será no perí
+ odo de 09 / 11 / 26 (segunda-feira) ao dia 12 / 11 / 26 (quinta-feira) e s
+ erá realizada no Hotel Fazenda Ribeirão\nFonte oficial: https://sistema.
+ oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-12.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-12.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-24b204715da69a88@noic.com.br
 DTSTAMP:20261117T184624Z
 DTSTART;VALUE=DATE:20261109
@@ -449,6 +744,21 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 97a Jornada de Foguetes - Tur
  EDITAL-TURMA-12.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-12.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-507d22d9452cec5d@noic.com.br
+DTSTAMP:20261119T172222Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261127
+SUMMARY:Jornadas F: 98ª Jornada de Foguetes – Turma 13
+DESCRIPTION:Departamento: Foguetes\nEdição: 98\nMarco: round\nEvidência:
+  LOCAL E DATA DA 98a JORNADA DE FOGUETES: A 98a Jornada de Foguetes será
+  no período de 23 / 11 / 26 (segunda-feira) ao dia 26 / 11 / 26 (quinta-f
+ eira)\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/
+ downloads/EDITAL-TURMA-13.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-13.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -482,6 +792,21 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-5268d2c7e4a58b7f@noic.com.br
+DTSTAMP:20261119T172446Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261204
+SUMMARY:Jornadas F: 99a Jornada de Foguetes - Turma 14
+DESCRIPTION:Departamento: Foguetes\nEdição: 99a Jornada de Foguetes\nMarc
+ o: final\nEvidência: A 99a Jornada de Foguetes será no período de 30 /
+  11 / 26 (segunda-feira) ao dia 03 / 12 / 26 (quinta-feira)\nFonte oficial
+ : https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TUR
+ MA-14.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-14.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-477bbda91349f9b5@noic.com.br
 DTSTAMP:20261117T184633Z
 DTSTART;VALUE=DATE:20261207
@@ -492,6 +817,21 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 100ª Jornada de Foguetes (Tu
  S: A 100a Jornada de Foguetes será no período de 07 / 12 / 26 (segunda-f
  eira) ao dia 10 / 12 / 26 (quinta-feira)\nFonte oficial: https://sistema.o
  ba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-15.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-15.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cdf9bfc4297f20b9@noic.com.br
+DTSTAMP:20261119T172558Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261211
+SUMMARY:Jornadas F: 100a Jornada de Foguetes - Turma 15
+DESCRIPTION:Departamento: Foguetes\nEdição: 100a Jornada de Foguetes - Tu
+ rma 15\nMarco: final\nEvidência: A 100a Jornada de Foguetes será no per
+ íodo de 07 / 12 / 26 (segunda-feira) ao dia 10 / 12 / 26 (quinta-feira)\n
+ Fonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloa
+ ds/EDITAL-TURMA-15.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-15.pdf
 STATUS:CONFIRMED

@@ -67,6 +67,20 @@ URL:https://www.seletaeducacao.com.br/obgp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-caa1bc4ab84211d7@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:OBGP: Início das inscrições
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: registration\nE
+ vidência: 01/06/2026 Início das inscrições\nFonte oficial: https://www
+ -seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b
+ 7f9f87.html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-3cbd637e5939e315@noic.com.br
 DTSTAMP:20261115T163834Z
 DTSTART;VALUE=DATE:20260701
@@ -89,6 +103,34 @@ DESCRIPTION:Departamento: Geografia\nEdição: 2026.2\nMarco: registration\
  nEvidência: 2º período (R$ 35\,00/aluno): 01/07/2026 a 31/07/2026\nFont
  e oficial: https://www.seletaeducacao.com.br/obgp
 URL:https://www.seletaeducacao.com.br/obgp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b0d997d84575bab8@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:OBGP: Início do Lote 2
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: registration\nE
+ vidência: 01/07/2026 Início do Lote 2\nFonte oficial: https://www-seleta
+ educacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9f87.
+ html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3f5d948e546b6737@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:OBGP: Início do Lote 3
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: registration\nE
+ vidência: 01/08/2026 Início do Lote 3\nFonte oficial: https://www-seleta
+ educacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9f87.
+ html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -211,6 +253,20 @@ URL:https://docs.google.com/document/d/18IThBjPS917dOvNPFTgFAzYZm5GL0A28COB
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d9c65fbe8d2075ae@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:OBGP: Início da venda de medalhas
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: other\nEvidênc
+ ia: 24/09/2026 Início da venda de medalhas\nFonte oficial: https://www-se
+ letaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9
+ f87.html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-54c7af541af869cf@noic.com.br
 DTSTAMP:20261116T201430Z
 DTSTART;VALUE=DATE:20261123
@@ -232,6 +288,20 @@ DESCRIPTION:Departamento: Geografia\nEdição: 2026.2\nMarco: deadline\nEvi
  dência: Prazo Final para Solicitação de Medalhas: 27/11/2026\nFonte ofi
  cial: https://www.seletaeducacao.com.br/obgp
 URL:https://www.seletaeducacao.com.br/obgp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-876cb22e60a2b4e2@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:OBGP: Fim da venda de medalhas
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: other\nEvidênc
+ ia: 27/11/2026 Fim da venda de medalhas\nFonte oficial: https://www-seleta
+ educacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9f87.
+ html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -258,6 +328,118 @@ DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: registration\
   da edição 2027.1 vão até 10/03/2027.\nFonte oficial: https://www.sele
  taeducacao.com.br/obgp.html
 URL:https://www.seletaeducacao.com.br/obgp.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a0f2c201558847f7@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:OBGP: Término das Inscrições
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: deadline\nEvi
+ dência: Término das Inscrições 10/03/2027.\nFonte oficial: https://doc
+ s.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDAFsepVvmQ/edit?
+ usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-6dae73f664cc4279@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:OBGP: Aplicação da Prova
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: exam\nEvidên
+ cia: Aplicação da Prova 17/03/2027.\nFonte oficial: https://docs.google.
+ com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDAFsepVvmQ/edit?usp=shari
+ ng
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f87c5f570168b255@noic.com.br
+DTSTAMP:20261120T155005Z
+DTSTART:20270317T100000Z
+DTEND:20270318T010000Z
+SUMMARY:OBGP: OBGP 2027.1: prova online da 1ª fase
+DESCRIPTION:Departamento: Geografia\nEdição: 2027\nMarco: exam\nEvidênci
+ a: {"@context":"https://schema.org"\,"@type":"Event"\,"name":"OBGP 2027.1:
+  prova online da 1ª fase"\,"description":"Prova online da Olimpíada Bras
+ ileira de GeoPolítica (OBGP)\, no Portal Seleta: 30 questões em até 2 h
+ oras\, das 7h às 22h (horário de Brasília)."\,"startDate":"2027-03-17T0
+ 7:00:00-03:00"\,"endDate":"2027-03-17T22:00:00-03:00"\,"eventStatus":"http
+ s://schema.org/EventScheduled"\,"eventAttendanceMode":"https://schema.org/
+ OnlineEventAttendanceMode"\,"location":{"@type":"VirtualLocation"\,"url":"
+ https://app.seletaeducacao.com/"}\,"image":["https://static.wixstatic.com/
+ media/833218_fa73778bf0c749ddbd57faeaea86a798~mv2.jpeg/v1/fill/w_1200\,h_6
+ 30\,al_c\,q_80\,enc_auto/obgp.jpg"\,"https://static.wixstatic.com/media/83
+ 3218_fa73778bf0c749ddbd57faeaea86a798~mv2.jpeg/v1/fill/w_1200\,h_1200\,al_
+ c\,q_80\,enc_auto/obgp.jpg"]\,"organizer":{"@type":"Organization"\,"name":
+ "Seleta Educação"\,"url":"https://www.seletaeducacao.com.br/"}\,"offers"
+ :{"@type":"AggregateOffer"\,"lowPrice":"0"\,"highPrice":"45"\,"priceCurren
+ cy":"BRL"\,"availability":"https://schema.org/InStock"\,"url":"https://www
+ .seletaeducacao.com.br/obgp.html#inscricao"\,"validFrom":"2026-11-23T00:00
+ :00-03:00"}\,"url":"https://www.seletaeducacao.com.br/obgp.html"\,"inLangu
+ age":"pt-BR"}\nFonte oficial: https://www.seletaeducacao.com.br/obgp
+URL:https://www.seletaeducacao.com.br/obgp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0ec3d96f4d4ed791@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:OBGP: Período de Recursos
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: submission\nE
+ vidência: Período de Recursos 18/03/2027 a 19/03/2027.\nFonte oficial: h
+ ttps://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDAFsep
+ VvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-fb796a405648727e@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:OBGP: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: Divulgação dos Resultados e Certificados 24/03/2027.\nFonte ofic
+ ial: https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2fl
+ DAFsepVvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-04835a7453db66a0@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:OBGP: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: other\nEvidê
+ ncia: Início da Solicitação de Medalhas na Loja 25/03/2027.\nFonte ofic
+ ial: https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2fl
+ DAFsepVvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f274baaa394148f8@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBGP: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: deadline\nEvi
+ dência: Prazo Final para Solicitação de Medalhas 07/07/2027.\nFonte ofi
+ cial: https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2f
+ lDAFsepVvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

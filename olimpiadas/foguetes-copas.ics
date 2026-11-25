@@ -18,6 +18,34 @@ URL:https://estelareducacional.com.br/copa-nordeste-2026/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-e12149a37fc41716@noic.com.br
+DTSTAMP:20261119T204322Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:COPAS: Copa Nordeste de Foguetes - Dia 1
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: 2.1) Data A Copa Nordeste de 2026 ocorrerá em: 23 e 24 de Maio\nFonte
+  oficial: https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuH
+ C/view?usp=sharing
+URL:https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuHC/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cc50389d3a0094c4@noic.com.br
+DTSTAMP:20261119T204322Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:COPAS: Copa Nordeste de Foguetes - Dia 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: 2.1) Data A Copa Nordeste de 2026 ocorrerá em: 23 e 24 de Maio\nFonte
+  oficial: https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuH
+ C/view?usp=sharing
+URL:https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuHC/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-1f5567588f05e257@noic.com.br
 DTSTAMP:20261116T202152Z
 DTSTART;VALUE=DATE:20260606
@@ -141,6 +169,20 @@ URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-3044263e5d884e47@noic.com.br
+DTSTAMP:20261119T204320Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:COPAS: II Supercopa de Foguetes - Dia 1
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: A II Supercopa de Foguetes será realizada nos dias 20\, 21 e 22 de nov
+ embro de 2026\nFonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-
+ DEHalsqLVYMyjXom204Yr/view?usp=sharing
+URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-cba5a85a9829d298@noic.com.br
 DTSTAMP:20261116T201953Z
 DTSTART;VALUE=DATE:20261120
@@ -151,6 +193,34 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
  embro de 2026 na Universidade Federal de Alagoas (UFAL) em Maceió - AL.\n
  Fonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXo
  m204Yr/view?usp=sharing
+URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cad3d3ded0bbc102@noic.com.br
+DTSTAMP:20261119T204320Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:COPAS: II Supercopa de Foguetes - Dia 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: A II Supercopa de Foguetes será realizada nos dias 20\, 21 e 22 de nov
+ embro de 2026\nFonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-
+ DEHalsqLVYMyjXom204Yr/view?usp=sharing
+URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3a8dc20bf97873a1@noic.com.br
+DTSTAMP:20261119T204320Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:COPAS: II Supercopa de Foguetes - Dia 3
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: final\nEvidênci
+ a: A II Supercopa de Foguetes será realizada nos dias 20\, 21 e 22 de nov
+ embro de 2026\nFonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-
+ DEHalsqLVYMyjXom204Yr/view?usp=sharing
 URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
  usp=sharing
 STATUS:CONFIRMED

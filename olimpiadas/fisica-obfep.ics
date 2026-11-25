@@ -18,6 +18,19 @@ URL:https://www1.fisica.org.br/~obfep/calendario-2026/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-483068f9f3dfa1bc@noic.com.br
+DTSTAMP:20261119T204149Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260602
+SUMMARY:OBFEP: Credenciamento de Escolas OBFEP 2026
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: O credenciamento das escolas será realizado no período de 14 de
+  março a 01 de junho de 2026\nFonte oficial: https://www1.fisica.org.br/~
+ obfep/sobre-2026/
+URL:https://www1.fisica.org.br/~obfep/sobre-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b4d049be4c90fd1d@noic.com.br
 DTSTAMP:20261117T190409Z
 DTSTART;VALUE=DATE:20260812
@@ -115,6 +128,20 @@ SUMMARY:OBFEP: Data máxima para que os professores cadastrem na área a el
 DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: submission\nEvid
  ência: Até 25 de agosto\nFonte oficial: https://www1.fisica.org.br/~obfe
  p/calendario-2026/
+URL:https://www1.fisica.org.br/~obfep/calendario-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f8620dbf3a1cd8b6@noic.com.br
+DTSTAMP:20261119T205030Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:OBFEP: Data máxima para cadastro de alunos e notas da 1ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: submission\nEvid
+ ência: Data máxima para que os professores cadastrem na área a eles res
+ trita todos os alunos que fizeram 1ª fase com as notas obtidas\, gênero
+  e indiquem o nome do professor de cada aluno Até 25 de agosto\nFonte ofi
+ cial: https://www1.fisica.org.br/~obfep/calendario-2026/
 URL:https://www1.fisica.org.br/~obfep/calendario-2026/
 STATUS:CONFIRMED
 END:VEVENT

@@ -6,6 +6,20 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:Astronomia — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-71dcc74877ec4aa3@noic.com.br
+DTSTAMP:20261119T164949Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261110
+SUMMARY:Olimpíada Latino-Americana de Astronomia e Astronáutica (OLAA): X
+ VIII Olimpiada Latinoamericana de Astronomía y Astronáutica
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: exam\nEvidênc
+ ia: Paraguay será sede de la XVIII OLAA\, recibiendo a las delegaciones d
+ e toda América Latina del 1 al 9 de noviembre de 2026.\nFonte oficial: ht
+ tps://olaapy.lat/
+URL:https://olaapy.lat/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-cb8ba236b6c62120@noic.com.br
 DTSTAMP:20261116T200553Z
 DTSTART;VALUE=DATE:20261101

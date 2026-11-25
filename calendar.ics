@@ -44,6 +44,21 @@ URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-1e7a93fb8c867168@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20260430
+SUMMARY:OBLI: Inscrição de grupos de alunos feita por Escolas
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: Inscrição de grupos de alunos feita por Escolas: Ocorre em pe
+ ríodo único (25/11/2025 a 29/04/2026)\nFonte oficial: https://www.seleta
+ educacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada-brasileira-de-lingua
+ -inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-36602c6e68ce6cd8@noic.com.br
 DTSTAMP:20261117T190353Z
 DTSTART;VALUE=DATE:20251125
@@ -70,6 +85,20 @@ DESCRIPTION:Departamento: Economia\nEdição: 2026.1\nMarco: registration\n
  piada-brasileira-de-matematica-financeira.html
 URL:https://www.seletaeducacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpia
  da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-864306f4fe5e8ab1@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20260125
+SUMMARY:OBLI: 1º período de inscrições individuais
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: 1º período (R$ 29\,00/aluno): 25/11/2025 a 24/01/2026\nFonte
+  oficial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-ol
+ impiada-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -143,6 +172,32 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-493bce06f5151785@noic.com.br
+DTSTAMP:20261120T155643Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260307
+SUMMARY:OI: Inscrições (1º período\, taxa reduzida)
+DESCRIPTION:Departamento: Inglês\nEdição: 2026\nMarco: registration\nEvi
+ dência: Inscrições (1º período\, taxa reduzida): 19 de janeiro a 6 de
+  março de 2026\nFonte oficial: https://www.seletaeducacao.com.br/post/oi-
+ 2026-tudo-sobre-a-olimpiada-de-ingles.html
+URL:https://www.seletaeducacao.com.br/post/oi-2026-tudo-sobre-a-olimpiada-d
+ e-ingles.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0f6c963f72c73149@noic.com.br
+DTSTAMP:20261119T204433Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:OBOF: Emissão e postagem dos certificados
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: other\nEvidência
+ : 10) Emissão e postagem dos certificados: 20/01/2026\nFonte oficial: htt
+ ps://noic.com.br/obo/fisica/calendario/
+URL:https://noic.com.br/obo/fisica/calendario/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-6f77b65adcdd8118@noic.com.br
 DTSTAMP:20261117T002915Z
 DTSTART;VALUE=DATE:20260125
@@ -154,6 +209,20 @@ DESCRIPTION:Departamento: Economia\nEdição: 2026\nMarco: registration\nEv
  impiada-brasileira-de-matematica-financeira.html
 URL:https://www.seletaeducacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpia
  da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-782a7ebe742776a3@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260225
+SUMMARY:OBLI: 2º período de inscrições individuais
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: 2º período (R$ 35\,00/aluno): 25/01/2026 a 24/02/2026\nFonte
+  oficial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-ol
+ impiada-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -265,6 +334,20 @@ URL:https://www.obm.org.br/informacoes-gerais/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-6c1700ce15c7d8a6@noic.com.br
+DTSTAMP:20261122T145126Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:MOBFOG: Início das inscrições de alunos na OBA/OBAFOG
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
+ idência: 23/02 Início das inscrições de alunos na OBA/OBAFOG\nFonte of
+ icial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IM
+ PORTANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
+ ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-d68f87fa12aba9e5@noic.com.br
 DTSTAMP:20261116T195730Z
 DTSTART;VALUE=DATE:20260223
@@ -278,6 +361,74 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: registration\n
  NTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
  ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-438bfce9584d2736@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Olimpíada Ibero-Americana de Matemática: Divulgação da quantida
+ de e datas dos testes de seleção para a Olimpíada Iberoamericana de Mat
+ emática
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-444cbc47631a9e59@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:OMLP: Divulgação da quantidade e datas dos testes de seleção pa
+ ra a Olimpíada de Matemática da Comunidade dos Países de Língua Portug
+ uesa
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-99d95cf46e0e85e1@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Olimpíada Internacional de Matemática: Divulgação da quantidade
+  e datas dos testes de seleção para a Olimpíada Internacional de Matem
+ ática
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a41b35f0481b821c@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Olimpíada de Matemática dos Países do Cone Sul: Divulgação da
+  quantidade e datas dos testes de seleção para a Olimpíada de Matemáti
+ ca do Cone Sul
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -337,6 +488,20 @@ DESCRIPTION:Departamento: Economia\nEdição: 2026.1\nMarco: registration\n
  olimpiada-brasileira-de-matematica-financeira.html
 URL:https://www.seletaeducacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpia
  da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a97d3d8d2eef12fa@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260430
+SUMMARY:OBLI: 3º período de inscrições individuais
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: 3º período (R$ 39\,00/aluno): 25/02/2026 a 29/04/2026\nFonte
+  oficial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-ol
+ impiada-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -442,19 +607,6 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-aeda2384146fb084@noic.com.br
-DTSTAMP:20261116T195720Z
-DTSTART:20260303T120000Z
-DTEND:20260303T190000Z
-SUMMARY:Olimpíada Brasileira de Biologia (OBB): Fase 1 da XXII OBB
-DESCRIPTION:Departamento: Biologia\nEdição: XXII OBB\nMarco: exam\nEvidê
- ncia: Fase 1: Data: somente 03/03/2026 (terça-feira – das 9h às 16h -
-  horário de Brasília)\nFonte oficial: https://olimpiadasdebiologia.butan
- tan.gov.br/fases-e-inscricoes
-URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-bafd22e4b4794dde@noic.com.br
 DTSTAMP:20261116T195720Z
 DTSTART;VALUE=DATE:20260304
@@ -503,6 +655,20 @@ SUMMARY:OBI: Abertura das inscrições da OBI 2026
 DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: registration
  \nEvidência: Abertura das inscrições: 06/03/2026\nFonte oficial: https:
  //olimpiada.ic.unicamp.br/calendario/datas_importantes
+URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f402b59f520a0806@noic.com.br
+DTSTAMP:20261119T204713Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260526
+SUMMARY:OBI: Abertura de Cadastro de escolas para participação na Modalid
+ ade Iniciação
+DESCRIPTION:Departamento: Informática\nEdição: 28\nMarco: registration\n
+ Evidência: Abertura das inscrições: 06/03/2026 Cadastro de escolas: par
+ a participação na Modalidade Iniciação: até 25/05/2026\nFonte oficial
+ : https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
@@ -655,6 +821,19 @@ URL:https://www1.fisica.org.br/~obfep/calendario-2026/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-483068f9f3dfa1bc@noic.com.br
+DTSTAMP:20261119T204149Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260602
+SUMMARY:OBFEP: Credenciamento de Escolas OBFEP 2026
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: O credenciamento das escolas será realizado no período de 14 de
+  março a 01 de junho de 2026\nFonte oficial: https://www1.fisica.org.br/~
+ obfep/sobre-2026/
+URL:https://www1.fisica.org.br/~obfep/sobre-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-71faaf6ce8051460@noic.com.br
 DTSTAMP:20261116T201729Z
 DTSTART;VALUE=DATE:20260316
@@ -758,20 +937,6 @@ DESCRIPTION:Departamento: Biologia\nEdição: XXII\nMarco: results\nEvidên
   20/03/2026\nFonte oficial: https://olimpiadasdebiologia.butantan.gov.br/c
  ronograma
 URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-85ebb448a7dcc4e4@noic.com.br
-DTSTAMP:20261116T195720Z
-DTSTART;VALUE=DATE:20260320
-DTEND;VALUE=DATE:20260321
-SUMMARY:Olimpíada Brasileira de Biologia (OBB): Divulgação do Gabarito D
- efinitivo da Fase 2
-DESCRIPTION:Departamento: Biologia\nEdição: XXII OBB\nMarco: results\nEvi
- dência: A divulgação do gabarito definitivo da fase 2 será a partir do
-  dia 20/03/2026\nFonte oficial: https://olimpiadasdebiologia.butantan.gov.
- br/fases-e-inscricoes
-URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -887,6 +1052,18 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-e47e34809cbdf315@noic.com.br
+DTSTAMP:20261119T204236Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:OBF: Abertura das inscrições
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Abertura das inscrições: 02/04\nFonte oficial: http://www.sbfis
+ ica.org.br/v1/olimpiada/
+URL:http://www.sbfisica.org.br/v1/olimpiada/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-03dce639e5deba1e@noic.com.br
 DTSTAMP:20261117T002045Z
 DTSTART;VALUE=DATE:20260406
@@ -921,6 +1098,19 @@ DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:OBF: Abertura do site de provas ( https://app.graxaim.org/obf/2026
   ) para inscrições de escolas\, estudantes e pagamento de taxas.
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Abertura do site de provas ( https://app.graxaim.org/obf/2026 ) p
+ ara inscrições de escolas\, estudantes e pagamento de taxas. 07/04\nFont
+ e oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0a2c57acf8d5bc46@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:OBF: Abertura do site de provas para inscrições
 DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
  dência: Abertura do site de provas ( https://app.graxaim.org/obf/2026 ) p
  ara inscrições de escolas\, estudantes e pagamento de taxas. 07/04\nFont
@@ -1090,19 +1280,6 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-d18c6f5b547fe96d@noic.com.br
-DTSTAMP:20261116T195720Z
-DTSTART:20260414T130000Z
-DTEND:20260414T150000Z
-SUMMARY:Olimpíada Brasileira de Biologia (OBB): Fase 3 da XXII OBB
-DESCRIPTION:Departamento: Biologia\nEdição: XXII OBB\nMarco: exam\nEvidê
- ncia: Fase 3 Data: 14/04/2026 (terça-feira - das 10h às 12h – Horário
-  de Brasília)\nFonte oficial: https://olimpiadasdebiologia.butantan.gov.b
- r/fases-e-inscricoes
-URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-2b24b8ee515a68be@noic.com.br
 DTSTAMP:20261117T190353Z
 DTSTART;VALUE=DATE:20260415
@@ -1140,6 +1317,20 @@ DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: exam\nEvidência
  : Dates: April\, 15-23\, 2026\nFonte oficial: https://mendeleevolympiad.or
  g/imcho60-eng
 URL:https://mendeleevolympiad.org/imcho60-eng
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-aa4619b60a4e77ed@noic.com.br
+DTSTAMP:20261120T155609Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:OBMF: Aplicação da Prova
+DESCRIPTION:Departamento: Economia\nEdição: 2026.1\nMarco: exam\nEvidênc
+ ia: Aplicação da Prova: 15/04/2026\nFonte oficial: https://www.seletaedu
+ cacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpiada-brasileira-de-matemat
+ ica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1471,21 +1662,6 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-3b11969a3a4b4236@noic.com.br
-DTSTAMP:20261116T195730Z
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260502
-SUMMARY:MOBFOG: Término das inscrições de alunos e escolas na MOBFOG
-DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
- idência: 01/05 Término das inscrições de alunos na OBA E OBAFOG ( a in
- scrição é única para os 2 eventos).\nFonte oficial: https://sistema.ob
- a.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORTANTES%202026%20OBA%20
- E%20OBAFOG-compactado.pdf
-URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
- ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-4785256875a7d2b5@noic.com.br
 DTSTAMP:20261117T002246Z
 DTSTART;VALUE=DATE:20260501
@@ -1514,6 +1690,22 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: registration\n
  %20E%20OBAFOG-compactado.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
  ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-62cc7ef276242077@noic.com.br
+DTSTAMP:20261119T204739Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:Jornadas F: Data limite para inscrição de novas escolas e alunos
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
+ idência: Data limite para inscrição de novas escolas: até dia 01/05/26
+ . Escola já participante JÁ ESTÁ INSCRITA. II) Data limite para inscri
+ ção dos alunos na OBA/OBAFOG: até dia 01/05/26.\nFonte oficial: https:/
+ /sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20DA%2020%C2
+ %AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1655,6 +1847,20 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d33699bc6cc9a73a@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260509
+SUMMARY:OBLI: Período de Recursos
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: other\nEvidênc
+ ia: Período de Recursos: 07/05/2026 a 08/05/2026\nFonte oficial: https://
+ www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada-brasileira
+ -de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-834d14886111c40d@noic.com.br
 DTSTAMP:20261117T002957Z
 DTSTART;VALUE=DATE:20260508
@@ -1691,6 +1897,18 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: exam\nEvidên
  cia: 9 de maio de 2026\nFonte oficial: https://www.obm.org.br/informacoes-
  gerais/calendario/
 URL:https://www.obm.org.br/informacoes-gerais/calendario/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b1ed30fff6808486@noic.com.br
+DTSTAMP:20261119T204849Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Olimpíada de Maio: Olimpíada de maio
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: exam\nEvidên
+ cia: Olimpíada de maio 9 de maio de 2026\nFonte oficial: https://www.obm.
+ org.br/informacoes-gerais/calendario
+URL:https://www.obm.org.br/informacoes-gerais/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1745,6 +1963,34 @@ URL:https://egoi2026.it/event/schedule/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-881885633fb13a04@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:OBLI: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: results\nEvidê
+ ncia: Divulgação dos Resultados e Certificados: 13/05/2026\nFonte oficia
+ l: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0c90d59449a23df9@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:OBLI: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: other\nEvidênc
+ ia: Início da Solicitação de Medalhas na Loja: 14/05/2026\nFonte oficia
+ l: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-4d112661bfe091c8@noic.com.br
 DTSTAMP:20261003T182254Z
 DTSTART;VALUE=DATE:20260514
@@ -1754,6 +2000,20 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
  ncia: The competition days are Thursday 14 May and Saturday 16 May.\nFonte
   oficial: https://egoi2026.it/event/schedule/
 URL:https://egoi2026.it/event/schedule/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0e4a6c2f84f15cda@noic.com.br
+DTSTAMP:20261119T204721Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:MOBFOG: Data limite para lançamento de Foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 20ª OBAFOG\nMarco: round\nEv
+ idência: Data limite para lançamento de Foguetes: 15/05/2026\nFonte ofic
+ ial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%
+ 20DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%201%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%201%20-%202026-compactado.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1799,6 +2059,33 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-cae97279e60c36b8@noic.com.br
+DTSTAMP:20261119T204739Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Jornadas F: Data limite para realização dos lançamentos
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: Data limite para lançamento de Foguetes: 15/05/2026.\nFonte oficial
+ : https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20D
+ A%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-fe9972c3acfeda0c@noic.com.br
+DTSTAMP:20261119T173918Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Olimpíada Internacional de Biologia (IBO): Full Team Registration
+  (for individuals requiring visa)
+DESCRIPTION:Departamento: Biologia\nEdição: 2026\nMarco: registration\nEv
+ idência: Full Team Registration 15 May 2026 (for individuals requiring vi
+ sa)\nFonte oficial: https://www.ibo2026.lt/lt/dates/
+URL:https://www.ibo2026.lt/lt/dates/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-91893a53d46fba77@noic.com.br
 DTSTAMP:20261003T182254Z
 DTSTART;VALUE=DATE:20260516
@@ -1828,22 +2115,6 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-81e8c842d076a9ad@noic.com.br
-DTSTAMP:20261117T002322Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260601
-SUMMARY:MOBFOG: Período para lançar os alcances dos foguetes na plataform
- a app.oba.org.br
-DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
- ência: Período para lançar os alcances dos foguetes na plataforma app.o
- ba.org.br: de 18/05/26 até 31/05/26.\nFonte oficial: https://sistema.oba.
- org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20DA%2020%C2%AA%20OBAFOG%
- 20PARA%20O%20MODELO%205%20-%202026-compactado.pdf
-URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
- DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%205%20-%202026-compactado.pdf
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-85cb1c45ed71a6be@noic.com.br
 DTSTAMP:20261116T195730Z
 DTSTART;VALUE=DATE:20260518
@@ -1869,6 +2140,22 @@ DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: round\nEvidênci
  a: A primeira fase ocorrerá entre os dias 18/05 e 14/06.\nFonte oficial:
   https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C3%
  A1rio
+URL:https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C
+ 3%A1rio
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b6ff5ba17f879038@noic.com.br
+DTSTAMP:20261119T204049Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260615
+SUMMARY:TVQ: Inscrições e Primeira Fase - Torneio Virtual de Química
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: registration\nEv
+ idência: A inscrição é realizada em conjunto com a entrega das respost
+ as da primeira fase\, as quais devem ser submetidas entre os dias 18 de ma
+ io de 2026 (segunda-feira) e 14 de junho de 2026 (domingo).\nFonte oficial
+ : https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C3
+ %A1rio
 URL:https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C
  3%A1rio
 STATUS:CONFIRMED
@@ -1979,6 +2266,21 @@ URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-f7cc3ef3e1a6952b@noic.com.br
+DTSTAMP:20261119T204739Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260601
+SUMMARY:Jornadas F: Período para digitar os alcances dos foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
+ ência: Período para lançar os alcances dos foguetes na plataforma app.o
+ ba.org.br: de 18/05/26 até 31/05/26.\nFonte oficial: https://sistema.oba.
+ org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20DA%2020%C2%AA%20OBAFOG%
+ 20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%206%20-%202026-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-1a23978eee54411d@noic.com.br
 DTSTAMP:20261117T002957Z
 DTSTART;VALUE=DATE:20260519
@@ -2059,6 +2361,20 @@ URL:https://estelareducacional.com.br/copa-nordeste-2026/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-e12149a37fc41716@noic.com.br
+DTSTAMP:20261119T204322Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:COPAS: Copa Nordeste de Foguetes - Dia 1
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: 2.1) Data A Copa Nordeste de 2026 ocorrerá em: 23 e 24 de Maio\nFonte
+  oficial: https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuH
+ C/view?usp=sharing
+URL:https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuHC/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b33682316a1075ac@noic.com.br
 DTSTAMP:20261116T195456Z
 DTSTART;VALUE=DATE:20260524
@@ -2069,6 +2385,34 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
  ência: Esses documentos devem ser enviados até o dia 24/05/2026 pelo e-m
  ail contato@osaolimpiada.com.br\nFonte oficial: https://docs.google.com/do
  cument/d/1U59rGgCvIyJ3uBdcHR-eQw0sxwLE5_87emf0HmDFMTY/edit?usp=sharing
+URL:https://docs.google.com/document/d/1U59rGgCvIyJ3uBdcHR-eQw0sxwLE5_87emf
+ 0HmDFMTY/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cc50389d3a0094c4@noic.com.br
+DTSTAMP:20261119T204322Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:COPAS: Copa Nordeste de Foguetes - Dia 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: 2.1) Data A Copa Nordeste de 2026 ocorrerá em: 23 e 24 de Maio\nFonte
+  oficial: https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuH
+ C/view?usp=sharing
+URL:https://drive.google.com/file/d/1WaiiOZyKTK5Cdx47P4NUHlZdncP2wuHC/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cce83eaf8cb903d6@noic.com.br
+DTSTAMP:20261119T161823Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:OSAFOG: Envio dos termos de autorização e ficha médica
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: Esses documentos devem ser enviados até o dia 24/05/2026 pelo e-mai
+ l contato@osaolimpiada.com.br\nFonte oficial: https://docs.google.com/docu
+ ment/d/1U59rGgCvIyJ3uBdcHR-eQw0sxwLE5_87emf0HmDFMTY/edit?usp=sharing
 URL:https://docs.google.com/document/d/1U59rGgCvIyJ3uBdcHR-eQw0sxwLE5_87emf
  0HmDFMTY/edit?usp=sharing
 STATUS:CONFIRMED
@@ -2138,6 +2482,20 @@ URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-5ba83cdcd4ddb2c2@noic.com.br
+DTSTAMP:20261119T204713Z
+DTSTART:20260526T210000Z
+DTEND:20260526T210000Z
+SUMMARY:OBI: Inscrição de competidores para participação na Modalidade
+  Iniciação
+DESCRIPTION:Departamento: Informática\nEdição: 28\nMarco: registration\n
+ Evidência: Inscrição de competidores(as): para participação na Modali
+ dade Iniciação: até 26/05/2026\, 18:00\nFonte oficial: https://olimpiad
+ a.ic.unicamp.br/calendario/datas_importantes
+URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-1042519096d1c2bb@noic.com.br
 DTSTAMP:20261116T201613Z
 DTSTART:20260526T235900Z
@@ -2152,20 +2510,6 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: registration\n
  l Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_Deadlin
  es.pdf
 URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-40c4a6f3fe663f3a@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260527
-DTEND;VALUE=DATE:20260530
-SUMMARY:OBI: Fase 1 (Local) - Modalidade Iniciação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Fase 1 (Local) Modalidade Dia Duração Horário Iniciação Níve
- l Júnior 27 a 29/05/2026 (quarta-feira a sexta-feira) uma hora horário
-  à escolha da escola\nFonte oficial: https://olimpiada.ic.unicamp.br/cale
- ndario/datas_importantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2365,6 +2709,20 @@ URL:https://www.seletaeducacao.com.br/obgp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-caa1bc4ab84211d7@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:OBGP: Início das inscrições
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: registration\nE
+ vidência: 01/06/2026 Início das inscrições\nFonte oficial: https://www
+ -seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b
+ 7f9f87.html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-f2230811e9d3953e@noic.com.br
 DTSTAMP:20261115T163957Z
 DTSTART;VALUE=DATE:20260601
@@ -2526,20 +2884,6 @@ URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-3b4101d80fc1c856@noic.com.br
-DTSTAMP:20261114T161650Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260613
-SUMMARY:OBR: Aplicação da prova da Fase 1 - Modalidade Teórica
-DESCRIPTION:Departamento: Robótica\nEdição: 2026\nMarco: exam\nEvidênci
- a: 8 a 12 de junho – Aplicação da prova da Fase 1\nFonte oficial: http
- s://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpiada-bras
- ileira-de-robotica-2026/
-URL:https://obr.robocup.org.br/2026/03/12/inscricoes-abertas-para-a-olimpia
- da-brasileira-de-robotica-2026/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-9cb25abbe919bce9@noic.com.br
 DTSTAMP:20261116T200510Z
 DTSTART;VALUE=DATE:20260608
@@ -2593,19 +2937,6 @@ URL:https://www.obmep.org.br/images/dynamic/c59fc0f7.jpg
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-11c0f183cd1e2898@noic.com.br
-DTSTAMP:20261101T161358Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260613
-SUMMARY:OBI: Início do período de Prova da Fase 1\, Modalidade Programaç
- ão
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
- ncia: Início do período de Prova da Fase 1\, Modalidade Programação\nF
- onte oficial: https://olimpiada.ic.unicamp.br/calendario/obi_completo
-URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-25a10eda683a9479@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260610
@@ -2615,19 +2946,6 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
  ência: Programação Nível Mirim 10 a 12/06/2026 (quarta-feira a sexta-f
  eira)\nFonte oficial: https://olimpiada.ic.unicamp.br/calendario/datas_imp
  ortantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-51e6968dc30d9721@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260613
-SUMMARY:OBI: Fase 1 (Local) - Modalidade Programação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Programação Nível Mirim 10 a 12/06/2026 (quarta-feira a sexta-f
- eira) duas horas horário à escolha da escola\nFonte oficial: https://oli
- mpiada.ic.unicamp.br/calendario/datas_importantes
 URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
@@ -2672,6 +2990,20 @@ URL:https://eupho.ee/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-dc13e72432b3ebc0@noic.com.br
+DTSTAMP:20261122T145435Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:OBF: Prazo de Inscrição
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: prazo de inscrições \, que passa a ser até 12 de junho de 2026
+ \nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/16-ob
+ f/387-mudanca-da-data-da-prova-da-1-fase-e-prazo-de-inscricao-prorrogado
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/387-mudanca-
+ da-data-da-prova-da-1-fase-e-prazo-de-inscricao-prorrogado
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-d82121406f76e7ba@noic.com.br
 DTSTAMP:20261116T195423Z
 DTSTART;VALUE=DATE:20260613
@@ -2707,6 +3039,20 @@ SUMMARY:OBECON: Segunda Fase
 DESCRIPTION:Departamento: Economia\nEdição: 2026\nMarco: round\nEvidênci
  a: 14 de Junho\nFonte oficial: http://obecon.org/
 URL:http://obecon.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-372a9053afcdebd6@noic.com.br
+DTSTAMP:20261119T204028Z
+DTSTART:20260615T025900Z
+DTEND:20260615T025900Z
+SUMMARY:TVQ: Prazo final para envio das respostas da primeira fase do Torne
+ io Virtual de Química
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: sendo a data final para o envio das respostas no dia 14 de junho de
+  2026 (domingo) às 23:59.\nFonte oficial: https://drive.google.com/file/d
+ /1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2843,6 +3189,18 @@ URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-5aa892ae3698b945@noic.com.br
+DTSTAMP:20261119T204806Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:OII: OII 2026 Exam
+DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
+ ncia: OII2026 took place on June 20th\nFonte oficial: https://www.iberoinf
+ ormatica.org/
+URL:https://www.iberoinformatica.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-9f7793a5ea963bd6@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260620
@@ -2867,6 +3225,19 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
  nstituto de Computação da Unicamp.\nFonte oficial: https://olimpiada.ic.
  unicamp.br/calendario/obi_completo
 URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bb6253e74835336e@noic.com.br
+DTSTAMP:20261119T204713Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:OII: Olimpíada Iberoamericana de Informática
+DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
+ ência: A OII2026 será em A prova será presencial\, no Instituto de Comp
+ utação da Unicamp.\, 20 de junho.\nFonte oficial: https://olimpiada.ic.u
+ nicamp.br/calendario/datas_importantes
+URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3031,6 +3402,19 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
  sharing
 URL:https://drive.google.com/file/d/1hgYJGhnNclvISKSd21cpshVuAl81KKG2/view?
  usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b6d88ccf4bdfffa5@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:OBF: Divulgação das pontuações da 1ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: results\nEvidênc
+ ia: Divulgação das pontuações da 1ª fase na área restrita do site de
+  provas. 28/06\nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/i
+ ndex.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3254,6 +3638,20 @@ URL:https://www.seletaeducacao.com.br/obgp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-b0d997d84575bab8@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:OBGP: Início do Lote 2
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: registration\nE
+ vidência: 01/07/2026 Início do Lote 2\nFonte oficial: https://www-seleta
+ educacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9f87.
+ html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c7d45cb0542f32fd@noic.com.br
 DTSTAMP:20261119T002017Z
 DTSTART;VALUE=DATE:20260701
@@ -3306,6 +3704,20 @@ DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
  vel pela inscrição da escola na OBF) de termo de compromisso em sediar A
  plicação de Prova da 2ª Fase. de 03/07 a 07/08\nFonte oficial: https://
  www1.fisica.org.br/olimpiada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-c2ede48a6d839216@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260808
+SUMMARY:OBF: Preenchimento de termo de compromisso em sediar 2ª Fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: submission\nEvid
+ ência: Preenchimento no sistema pelo Coordenador Local da OBF (responsáv
+ el pela inscrição da escola na OBF) de termo de compromisso em sediar Ap
+ licação de Prova da 2ª Fase. de 03/07 a 07/08\nFonte oficial: https://w
+ ww1.fisica.org.br/olimpiada/2026/index.php/calendario
 URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
@@ -3472,6 +3884,20 @@ URL:https://www.imo-official.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-29f5c9a8ebba04e6@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:OBLI: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: deadline\nEvid
+ ência: Prazo Final para Solicitação de Medalhas: 10/07/2026\nFonte ofic
+ ial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpia
+ da-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-501d238f8f5dfbd3@noic.com.br
 DTSTAMP:20261116T201208Z
 DTSTART;VALUE=DATE:20260710
@@ -3627,6 +4053,21 @@ URL:https://www.icho2026.uz/program
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-31ab1681b434f16d@noic.com.br
+DTSTAMP:20261124T181308Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260818
+SUMMARY:OBF: Escolha do CA/F2 no sistema
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Escolha do CA/F2 no sistema (apenas para estudantes inscritos ind
+ ividualmente ou de escolas que não são CA/F2): de 20/07 a 17/08\nFonte o
+ ficial: https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nov
+ a-data-da-2-fase-22-08
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-dat
+ a-da-2-fase-22-08
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7754d2f0e0744fac@noic.com.br
 DTSTAMP:20261005T183759Z
 DTSTART;VALUE=DATE:20260720
@@ -3662,6 +4103,19 @@ DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: other\nEvidência
   de 22/07 a 17/08 Apenas para estudantes inscritos individualmente ou de e
  scolas que não se credenciaram como CA/F2.\nFonte oficial: https://www1.f
  isica.org.br/olimpiada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-956302c6c01dee1a@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260818
+SUMMARY:OBF: Escolha do local de prova da 2ª Fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Escolha pelo estudante no sistema do local de prova da 2ª Fase (
+ CA/F2). de 22/07 a 17/08\nFonte oficial: https://www1.fisica.org.br/olimpi
+ ada/2026/index.php/calendario
 URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
@@ -3755,6 +4209,34 @@ URL:https://www.seletaeducacao.com.br/obli
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-1ca53b8a4d4a53e9@noic.com.br
+DTSTAMP:20261119T204202Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:IJSO: IJSO 2026
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: exam\nEvidênci
+ a: IJSO 2026 will be held in Sofia\, Bulgaria\, as the next IJSO. The regi
+ stration link will be open from 1st August to 31st August 2026. IJSO 2026
+  Bulgaria Latest Updates International Junior Science Olympiad August 2026
+ \, Bulgaria\nFonte oficial: http://www.ijsoweb.org/
+URL:http://www.ijsoweb.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3f5d948e546b6737@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:OBGP: Início do Lote 3
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: registration\nE
+ vidência: 01/08/2026 Início do Lote 3\nFonte oficial: https://www-seleta
+ educacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9f87.
+ html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-8b215a200381b88f@noic.com.br
 DTSTAMP:20261116T201047Z
 DTSTART;VALUE=DATE:20260801
@@ -3845,6 +4327,22 @@ URL:https://www.oma.org.ar/contents/calendar/2026.json
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-43e4ba824a7f9e1c@noic.com.br
+DTSTAMP:20261119T174958Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260821
+SUMMARY:Olimpíada Brasileira de Matemática das Escolas Públicas: Períod
+ o para as escolas indicarem os professores dos alunos classificados para a
+  2ª fase
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: registration\
+ nEvidência: De 03 de agosto a 20 de agosto Período para as escolas indic
+ arem\, na página da OBMEP\, os professores dos alunos classificados para
+  a 2ª fase\nFonte oficial: https://www.obmep.org.br/images/calendario2026
+ .pdf
+URL:https://www.obmep.org.br/images/calendario2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-4824a6bb9c6d6d20@noic.com.br
 DTSTAMP:20261113T172939Z
 DTSTART;VALUE=DATE:20260803
@@ -3895,6 +4393,20 @@ DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: submission\nEvid
  ência: 01 e 02 03 de agosto de 2026 09 de agosto de 2026\nFonte oficial:
   https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f79a302c9d009873@noic.com.br
+DTSTAMP:20261119T174946Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260918
+SUMMARY:Olimpíada Brasileira de Matemática das Escolas Públicas: Períod
+ o para as escolas indicarem os professores
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: other\nEvidê
+ ncia: De 03 de agosto a 17 de setembro Período para as escolas indicarem\
+ , na página da OBMEP\, os professores\nFonte oficial: https://www.obmep.o
+ rg.br/images/calendario2026.jpg
+URL:https://www.obmep.org.br/images/calendario2026.jpg
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -3966,6 +4478,22 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-b4fbd2e7f5438ea1@noic.com.br
+DTSTAMP:20261119T170620Z
+DTSTART:20260804T160000Z
+DTEND:20260804T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio dos documentos da 87
+ a Jornada de Foguetes - Turma 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 87a\nMarco: deadline\nEvidên
+ cia: O comprovante de pagamento e o envio da ficha de inscrição em excel
+  solicitados precisam ser enviados até às 13h(horário de Brasília)do d
+ ia 04 / 08 / 2026.\nFonte oficial: https://sistema.oba.org.br/sisglob/sisg
+ lob_arquivos/downloads/EDITAL-TURMA-02.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-02.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-34267a252753b775@noic.com.br
 DTSTAMP:20261117T184404Z
 DTSTART:20260805T160000Z
@@ -3995,19 +4523,6 @@ URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-486c622292a9a211@noic.com.br
-DTSTAMP:20261101T161358Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260808
-SUMMARY:OBI: Início do período de Prova da Fase 2\, Modalidade Iniciaçã
- o
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
- ncia: Início do período de Prova da Fase 2\, Modalidade Iniciação\nFon
- te oficial: https://olimpiada.ic.unicamp.br/calendario/obi_completo
-URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-65451c4e5dd64596@noic.com.br
 DTSTAMP:20261116T202207Z
 DTSTART;VALUE=DATE:20260806
@@ -4022,17 +4537,17 @@ URL:https://ioai-official.org/wp-content/uploads/2026/06/IOAI%C2%B2-AI-Mode
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-8f5c77f017ac1116@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260806
+UID:noic-598f59bb97f8c114@noic.com.br
+DTSTAMP:20261124T181308Z
+DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
-SUMMARY:OBI: Fase 2 (Estadual) - Modalidade Iniciação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Fase 2 (Estadual) Modalidade Dia Duração Horário Iniciação N
- ível Júnior 06 a 07/08/2026 (quinta-feira a sexta-feira) uma hora horár
- io à escolha da escola\nFonte oficial: https://olimpiada.ic.unicamp.br/ca
- lendario/datas_importantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
+SUMMARY:OBF: Preenchimento dos Termos de Compromisso para CA/F2
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: deadline\nEvidên
+ cia: Preenchimento dos Termos de Compromisso para CA/F2: até 07/08\nFonte
+  oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-n
+ ova-data-da-2-fase-22-08
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-dat
+ a-da-2-fase-22-08
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4045,6 +4560,20 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 3ª\nMarco: r
  egistration\nEvidência: Início das Inscrições : dia 08 de agosto de 20
  26\;\nFonte oficial: https://www.oniabrasil.com.br/
 URL:https://www.oniabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5aef0ef7a9241446@noic.com.br
+DTSTAMP:20261119T204028Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:TVQ: Prazo para envio do primeiro par de questões da segunda fase
+  do Torneio Virtual de Química
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: Par de questão Data de divulgação Prazo para envio 01 e 02 03 de
+  agosto de 2026 09 de agosto de 2026\nFonte oficial: https://drive.google.
+ com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4082,6 +4611,18 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: registration
  rport) and Registration\nFonte oficial: https://www.ioi2026.uz/images/sche
  dule/day1.jpg
 URL:https://www.ioi2026.uz/images/schedule/day1.jpg
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d85120461357d904@noic.com.br
+DTSTAMP:20261119T174219Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260817
+SUMMARY:IOI: IOI 2026 Uzbekistan
+DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: final\nEvid
+ ência: August 9-16 in Uzbekistan\nFonte oficial: https://www.ioi2026.uz/s
+ chedule
+URL:https://www.ioi2026.uz/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4136,6 +4677,20 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2026\nMarco:
  26/06/IOAI%C2%B2-AI-Models-Track_Rules-Format.pdf
 URL:https://ioai-official.org/wp-content/uploads/2026/06/IOAI%C2%B2-AI-Mode
  ls-Track_Rules-Format.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9321dad152ff9064@noic.com.br
+DTSTAMP:20261119T170620Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260814
+SUMMARY:Jornadas F: 87a Jornada de Foguetes - Turma 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 87a\nMarco: final\nEvidência
+ : A 87a Jornada de Foguetes será no período de 10 / 08 / 26 (segunda-fei
+ ra) ao dia 13 / 08 / 26 (quinta-feira)\nFonte oficial: https://sistema.oba
+ .org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-02.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-02.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4356,6 +4911,20 @@ DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: results\nEvidênc
  ia: Até 14 de agosto\nFonte oficial: https://www1.fisica.org.br/~obfep/ca
  lendario-2026/
 URL:https://www1.fisica.org.br/~obfep/calendario-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bc6eb44ecb2d78a1@noic.com.br
+DTSTAMP:20261124T181308Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:OBF: Pagamento da taxa da 2ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: deadline\nEvidên
+ cia: Pagamento da taxa da 2ª fase: até 14/08\nFonte oficial: https://www
+ 1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-data-da-2-fase-22
+ -08
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-dat
+ a-da-2-fase-22-08
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -4654,6 +5223,23 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-588ccd9afcfa4732@noic.com.br
+DTSTAMP:20261119T171609Z
+DTSTART:20260818T160000Z
+DTEND:20260818T160000Z
+SUMMARY:Jornadas F: Data limite para envio do comprovante de pagamento e fi
+ cha de inscrição da 91ª Jornada de Foguetes (Turma 6)
+DESCRIPTION:Departamento: Foguetes\nEdição: 91ª Jornada de Foguetes –
+  Turma 6\nMarco: deadline\nEvidência: O comprovante de pagamento e o envi
+ o da ficha de inscrição em excel solicitados precisam ser enviados até
+  às 13h(horário de Brasília)do dia 18 / 08 / 2026.\nFonte oficial: http
+ s://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-06.
+ pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-06.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-e76eb1cb4bafbd18@noic.com.br
 DTSTAMP:20261112T205649Z
 DTSTART;VALUE=DATE:20260819
@@ -4664,19 +5250,6 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: announcement
  \nEvidência: Cadernos de Tarefas das provas e gabaritos da Fase 2 disponi
  bilizados no site\, Modalidade Iniciação\nFonte oficial: https://olimpia
  da.ic.unicamp.br/calendario/obi_completo
-URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-03ecd8a0a7da96ba@noic.com.br
-DTSTAMP:20261101T161358Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260822
-SUMMARY:OBI: Início do período de Prova da Fase 2\, Modalidade Programaç
- ão
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
- ncia: Início do período de Prova da Fase 2\, Modalidade Programação\nF
- onte oficial: https://olimpiada.ic.unicamp.br/calendario/obi_completo
 URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
 STATUS:CONFIRMED
 END:VEVENT
@@ -4747,19 +5320,6 @@ URL:https://obgeografia.com.br/wp-content/uploads/2026/03/Regulamento_11OBG
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-fddbea8256e613ed@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260822
-SUMMARY:OBI: Fase 2 (Estadual) - Modalidade Programação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Programação Nível Mirim 20 a 21/08/2026 (quinta-feira a sexta-f
- eira) duas horas horário à escolha da escola\nFonte oficial: https://oli
- mpiada.ic.unicamp.br/calendario/datas_importantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-2712bfbede4a713e@noic.com.br
 DTSTAMP:20261116T200014Z
 DTSTART;VALUE=DATE:20260821
@@ -4801,6 +5361,19 @@ URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-7f6823fd193c823b@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART:20260822T163000Z
+DTEND:20260822T203000Z
+SUMMARY:OBF: Prova da 2ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: exam\nEvidência:
+  Prova da 2ª fase (presencial nas escolas). 22/08 13h30 às 17h30 (BRT).\
+ nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/calend
+ ario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-ad29687d77ca2650@noic.com.br
 DTSTAMP:20261003T182254Z
 DTSTART;VALUE=DATE:20260823
@@ -4826,6 +5399,21 @@ DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: submission\nEvid
   dia até as 23h59 (BRT) do último.\nFonte oficial: https://www1.fisica.o
  rg.br/olimpiada/2026/index.php/calendario
 URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-2c0e01d3710c9784@noic.com.br
+DTSTAMP:20261119T204042Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260828
+SUMMARY:Jornadas F: 89ª Jornada de Foguetes - Turma 4
+DESCRIPTION:Departamento: Foguetes\nEdição: 89\nMarco: other\nEvidência:
+  LOCAL E DATA DA 89a JORNADA DE FOGUETES: A 89a Jornada de Foguetes será
+  no período de 24 / 08 / 26 (segunda-feira) ao dia 27 / 08 / 26 (quinta-f
+ eira)\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/
+ downloads/EDITAL-TURMA-04.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-04.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5034,6 +5622,35 @@ URL:https://www1.fisica.org.br/~obfep/calendario-2026/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-f8620dbf3a1cd8b6@noic.com.br
+DTSTAMP:20261119T205030Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:OBFEP: Data máxima para cadastro de alunos e notas da 1ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: submission\nEvid
+ ência: Data máxima para que os professores cadastrem na área a eles res
+ trita todos os alunos que fizeram 1ª fase com as notas obtidas\, gênero
+  e indiquem o nome do professor de cada aluno Até 25 de agosto\nFonte ofi
+ cial: https://www1.fisica.org.br/~obfep/calendario-2026/
+URL:https://www1.fisica.org.br/~obfep/calendario-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-1eec7f70ba225c9c@noic.com.br
+DTSTAMP:20261119T171754Z
+DTSTART:20260825T160000Z
+DTEND:20260825T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio de documentos da 92a
+  Jornada de Foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 92\nMarco: deadline\nEvidênc
+ ia: precisam ser enviados até às 13h(horário de Brasília)do dia 25 / 0
+ 8 / 2026\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquiv
+ os/downloads/EDITAL-TURMA-07.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-07.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-fb0cf16f74b51d78@noic.com.br
 DTSTAMP:20261117T184435Z
 DTSTART:20260825T160000Z
@@ -5076,6 +5693,19 @@ DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: exam\nEvidênci
  a: Desafios — 1ª Fase 27 — 29 agosto\nFonte oficial: http://www.oncie
  ncias.org/
 URL:http://www.onciencias.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b592151764edec7c@noic.com.br
+DTSTAMP:20261119T204227Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260830
+SUMMARY:Olimpíada Nacional de Ciências (ONC): 1ª Fase da ONC 2026
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: exam\nEvidênci
+ a: sendo que neste ano de 2026 ocorrerá em 03 dias (27/08 a 29/08/2026\,
+  respectivamente 5ª feira\, 6ª feira e sábado)\nFonte oficial: http://w
+ ww.onciencias.org/regulamento
+URL:http://www.onciencias.org/regulamento
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5319,6 +5949,18 @@ URL:https://www.instagram.com/projetonoic/p/DcuBzlwAdXS/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-8c6299db593a7255@noic.com.br
+DTSTAMP:20261119T204529Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260907
+SUMMARY:OBOA: 1ª fase da Olimpíada Brasileira Online de Astronomia 2026
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: round\nEvidên
+ cia: A prova será realizada de 31/08 até 06/09.\nFonte oficial: https://
+ noic.com.br/wp-content/uploads/2026/05/regulamento_oboa.pdf
+URL:https://noic.com.br/wp-content/uploads/2026/05/regulamento_oboa.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-8cb3db310c6819b1@noic.com.br
 DTSTAMP:20261117T001738Z
 DTSTART;VALUE=DATE:20260831
@@ -5468,6 +6110,25 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: other\nEvidên
  cia: 1 September 2026 Academic season starts\nFonte oficial: https://www.t
  eeneagle.org/english-calendar
 URL:https://www.teeneagle.org/english-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-2b1f8880ed6416a3@noic.com.br
+DTSTAMP:20261119T171759Z
+DTSTART:20260901T160000Z
+DTEND:20260901T160000Z
+SUMMARY:Jornadas F: Data limite para envio de comprovante de pagamento e fi
+ cha de inscrição da 93ª Jornada de Foguetes (Turma 8)
+DESCRIPTION:Departamento: Foguetes\nEdição: 93\nMarco: deadline\nEvidênc
+ ia: DATA LIMITE PARA PAGAMENTO E ENVIO DOS DOCUMENTOS: Atenção: a sua in
+ scrição só é confirmada após o pagamento do boleto e o envio da ficha
+  de inscrição em excel para o e-mail oficial do evento. O comprovante de
+  pagamento e o envio da ficha de inscrição em excel solicitados precisam
+  ser enviados até às 13h(horário de Brasília)do dia 01 / 09 / 2026.\nF
+ onte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/download
+ s/EDITAL-TURMA-08.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-08.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -5997,6 +6658,21 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-64b4e9bfafe9461b@noic.com.br
+DTSTAMP:20261119T171609Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260918
+SUMMARY:Jornadas F: 91ª Jornada de Foguetes – Turma 6
+DESCRIPTION:Departamento: Foguetes\nEdição: 91ª Jornada de Foguetes –
+  Turma 6\nMarco: round\nEvidência: A 91a Jornada de Foguetes será no per
+ íodo de 14 / 09 / 26 (segunda-feira) ao dia 17 / 09 / 26 (quinta-feira)\n
+ Fonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloa
+ ds/EDITAL-TURMA-06.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-06.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-85bfdc788e645429@noic.com.br
 DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20260914
@@ -6097,6 +6773,21 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 3ª\nMarco: e
  xam\nEvidência: Prova da 1ª Fase : 15 de setembro (00:00) até 11 de out
  ubro de 2026 (23:59)\;\nFonte oficial: https://www.oniabrasil.com.br/
 URL:https://www.oniabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5c86dee2b80ba1e4@noic.com.br
+DTSTAMP:20261119T171937Z
+DTSTART:20260915T160000Z
+DTEND:20260915T160000Z
+SUMMARY:Jornadas F: Data limite para envio de comprovante de pagamento e fi
+ cha de inscrição da 95ª Jornada de Foguetes (Turma 10)
+DESCRIPTION:Departamento: Foguetes\nEdição: 95\nMarco: deadline\nEvidênc
+ ia: ARQUIVOS QUE DEVERÃO SER ENVIADOS PARA A EQUIPE ORGANIZADORA ATÉ AS
+  13H DO DIA 15 / 09 / 2026\nFonte oficial: https://sistema.oba.org.br/sisg
+ lob/sisglob_arquivos/downloads/EDITAL-TURMA-10.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-10.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6284,6 +6975,20 @@ URL:https://noic.com.br/wp-content/uploads/2026/05/regulamento_obor.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-9be69eff2ac081a8@noic.com.br
+DTSTAMP:20261119T171754Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260925
+SUMMARY:Jornadas F: 92a Jornada de Foguetes - Turma 7
+DESCRIPTION:Departamento: Foguetes\nEdição: 92\nMarco: final\nEvidência:
+  A 92a Jornada de Foguetes será no período de 21 / 09 / 26 (segunda-feir
+ a) ao dia 24 / 09 / 26 (quinta-feira)\nFonte oficial: https://sistema.oba.
+ org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-07.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-07.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-a46a6b186ef7459b@noic.com.br
 DTSTAMP:20261117T001943Z
 DTSTART;VALUE=DATE:20260921
@@ -6454,6 +7159,20 @@ URL:https://docs.google.com/document/d/18IThBjPS917dOvNPFTgFAzYZm5GL0A28COB
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d9c65fbe8d2075ae@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:OBGP: Início da venda de medalhas
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: other\nEvidênc
+ ia: 24/09/2026 Início da venda de medalhas\nFonte oficial: https://www-se
+ letaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9
+ f87.html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-014055abef2e442c@noic.com.br
 DTSTAMP:20261117T002444Z
 DTSTART;VALUE=DATE:20260925
@@ -6464,6 +7183,18 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: exam\nEvidênc
  ia: 19th IOAA 2026 25.9. - 5.10. Hanoi\, Vietnam\nFonte oficial: https://w
  ww.ioaastrophysics.org/
 URL:https://www.ioaastrophysics.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-126c69c80aeeaacc@noic.com.br
+DTSTAMP:20261123T184009Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20261003
+SUMMARY:OIBF: XXIX Olimpíada Ibero-Americana de Física
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: final\nEvidência
+ : A edição será realizada de 25/09 a 02/10\, em João Pessoa (PB)\nFont
+ e oficial: https://app.graxaim.org/oibf/2026/home
+URL:https://app.graxaim.org/oibf/2026/home
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -6703,6 +7434,21 @@ URL:https://noic.com.br/wp-content/uploads/2026/05/regulamento_obofog.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-263dcdd762523897@noic.com.br
+DTSTAMP:20261119T171759Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261002
+SUMMARY:Jornadas F: 93ª Jornada de Foguetes - Turma 8
+DESCRIPTION:Departamento: Foguetes\nEdição: 93\nMarco: round\nEvidência:
+  LOCAL E DATA DA 93a JORNADA DE FOGUETES: A 93a Jornada de Foguetes será
+  no período de 28 / 09 / 26 (segunda-feira) ao dia 01 / 10 / 26 (quinta-f
+ eira) e será realizada no Hotel Fazenda Ribeirão\nFonte oficial: https:/
+ /sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-08.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-08.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-2a80230afac5ea50@noic.com.br
 DTSTAMP:20261117T002038Z
 DTSTART;VALUE=DATE:20260928
@@ -6858,6 +7604,23 @@ URL:https://www.instagram.com/projetonoic/p/Dd2KbbbAYaD/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-dd0c9017ef3bb917@noic.com.br
+DTSTAMP:20261119T172220Z
+DTSTART:20260929T160000Z
+DTEND:20260929T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio de documentos da 97
+ ª Jornada de Foguetes (Turma 12)
+DESCRIPTION:Departamento: Foguetes\nEdição: 97ª Jornada de Foguetes (Tur
+ ma 12)\nMarco: deadline\nEvidência: O comprovante de pagamento e o envio
+  da ficha de inscrição em excel solicitados precisam ser enviados até
+  às 13h(horário de Brasília)do dia 29 / 09 / 2026.\nFonte oficial: http
+ s://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-12.
+ pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-12.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-f0d6c32b2cb3d3c0@noic.com.br
 DTSTAMP:20261117T184624Z
 DTSTART:20260929T160000Z
@@ -6927,18 +7690,6 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: exam\nEvidênc
  ia: Level 1 Exam Date 1: 30 th September 2026\nFonte oficial: https://sofw
  orld.org/ieo
 URL:https://sofworld.org/ieo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-973d491476bc7dd1@noic.com.br
-DTSTAMP:20261003T182254Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:OLITEF: OLITEF 2026 — prazo para envio das respostas
-DESCRIPTION:Departamento: Economia\nEdição: 2026\nMarco: deadline\nEvidê
- ncia: Data limite para o envio do gabarito de respostas dos alunos é 30 d
- e setembro.\nFonte oficial: https://www.olitef.com.br/
-URL:https://www.olitef.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -7238,6 +7989,18 @@ URL:https://noic.com.br/wp-content/uploads/2026/05/regulamento_oboecon.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-be3c15d8919eae4a@noic.com.br
+DTSTAMP:20261119T204529Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261012
+SUMMARY:OBOA: 2ª fase da Olimpíada Brasileira Online de Astronomia 2026
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: round\nEvidên
+ cia: A prova será realizada de 05/10 até 11/10.\nFonte oficial: https://
+ noic.com.br/wp-content/uploads/2026/05/regulamento_oboa.pdf
+URL:https://noic.com.br/wp-content/uploads/2026/05/regulamento_oboa.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c18acc2a146bff7f@noic.com.br
 DTSTAMP:20261117T001738Z
 DTSTART;VALUE=DATE:20261005
@@ -7354,6 +8117,22 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 98a Edição - Turma 13\nMarc
   inscrição em excel solicitados precisam ser enviados até às 13h(horá
  rio de Brasília)do dia 06 / 10 / 2026.\nFonte oficial: https://sistema.ob
  a.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-13.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-13.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-e0234fc7f9d9719e@noic.com.br
+DTSTAMP:20261119T172222Z
+DTSTART:20261006T160000Z
+DTEND:20261006T160000Z
+SUMMARY:Jornadas F: Data limite para envio do comprovante de pagamento e fi
+ cha de inscrição
+DESCRIPTION:Departamento: Foguetes\nEdição: 98\nMarco: deadline\nEvidênc
+ ia: O comprovante de pagamento e o envio da ficha de inscrição em excel
+  solicitados precisam ser enviados até às 13h(horário de Brasília)do d
+ ia 06 / 10 / 2026.\nFonte oficial: https://sistema.oba.org.br/sisglob/sisg
+ lob_arquivos/downloads/EDITAL-TURMA-13.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-13.pdf
 STATUS:CONFIRMED
@@ -7741,6 +8520,21 @@ URL:https://oiaqfortaleza.com/regulamento
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-0bdcec09567570d1@noic.com.br
+DTSTAMP:20261119T172446Z
+DTSTART:20261013T160000Z
+DTEND:20261013T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio dos documentos da 99
+ a Jornada de Foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 99a Jornada de Foguetes\nMarc
+ o: deadline\nEvidência: até às 13h(horário de Brasília)do dia 13 / 10
+  / 2026\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivo
+ s/downloads/EDITAL-TURMA-14.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-14.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c809df798f38157f@noic.com.br
 DTSTAMP:20261117T184630Z
 DTSTART:20261013T160000Z
@@ -7980,6 +8774,21 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d2f1e9581ae5786f@noic.com.br
+DTSTAMP:20261119T171937Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261023
+SUMMARY:Jornadas F: 95ª Jornada de Foguetes – Turma 10
+DESCRIPTION:Departamento: Foguetes\nEdição: 95\nMarco: round\nEvidência:
+  LOCAL E DATA DA 95a JORNADA DE FOGUETES: A 95a Jornada de Foguetes será
+  no período de 19 / 10 / 26 (segunda-feira) ao dia 22 / 10 / 26 (quinta-f
+ eira)\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/
+ downloads/EDITAL-TURMA-10.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-10.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-fe12afe639e7d596@noic.com.br
 DTSTAMP:20261114T161802Z
 DTSTART;VALUE=DATE:20261019
@@ -8017,6 +8826,23 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 100ª Jornada de Foguetes (Tu
  ARA A EQUIPE ORGANIZADORA ATÉ AS 13H DO DIA 20 / 10 / 2026\nFonte oficial
  : https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TUR
  MA-15.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-15.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-c4599d77a675e9b8@noic.com.br
+DTSTAMP:20261119T172558Z
+DTSTART:20261020T160000Z
+DTEND:20261020T160000Z
+SUMMARY:Jornadas F: Data limite para pagamento e envio dos documentos da 10
+ 0a Jornada de Foguetes - Turma 15
+DESCRIPTION:Departamento: Foguetes\nEdição: 100a Jornada de Foguetes - Tu
+ rma 15\nMarco: deadline\nEvidência: O comprovante de pagamento e o envio
+  da ficha de inscrição em excel solicitados precisam ser enviados até
+  às 13h(horário de Brasília)do dia 20 / 10 / 2026.\nFonte oficial: http
+ s://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-15.
+ pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-15.pdf
 STATUS:CONFIRMED
@@ -8444,6 +9270,20 @@ URL:https://ambiente.olimpiadadeia.ceia.digital/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-71dcc74877ec4aa3@noic.com.br
+DTSTAMP:20261119T164949Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261110
+SUMMARY:Olimpíada Latino-Americana de Astronomia e Astronáutica (OLAA): X
+ VIII Olimpiada Latinoamericana de Astronomía y Astronáutica
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: exam\nEvidênc
+ ia: Paraguay será sede de la XVIII OLAA\, recibiendo a las delegaciones d
+ e toda América Latina del 1 al 9 de noviembre de 2026.\nFonte oficial: ht
+ tps://olaapy.lat/
+URL:https://olaapy.lat/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-cb8ba236b6c62120@noic.com.br
 DTSTAMP:20261116T200553Z
 DTSTART;VALUE=DATE:20261101
@@ -8495,6 +9335,17 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
  cia: 02 Nov Asunción Assunção Asunción Ceremonia de inauguración y pr
  ueba de planetario.\nFonte oficial: https://olaapy.lat/programa.html
 URL:https://olaapy.lat/programa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0425008896b1965c@noic.com.br
+DTSTAMP:20261119T173244Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261111
+SUMMARY:ARBIChO: International Chemistry Olympiad ARBIChO 2026
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: exam\nEvidência
+ : November 3–10\, 2026\nFonte oficial: https://www.arbicho.uz/
+URL:https://www.arbicho.uz/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -8666,6 +9517,33 @@ URL:https://thebrainbee.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-9abd940d2962e0f5@noic.com.br
+DTSTAMP:20261119T161515Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261109
+SUMMARY:International Brain Bee: Olimpíada Internacional de Neurociências
+  (International Brain Bee – IBB)
+DESCRIPTION:Departamento: Neurociência\nEdição: 2026\nMarco: final\nEvid
+ ência: entre os dias 6 a 8 de novembro de 2026\nFonte oficial: https://br
+ azilianbrainbee.org/resultado-da-xiv-olimpiada-brasileira-de-neurociencias
+ -2026/
+URL:https://brazilianbrainbee.org/resultado-da-xiv-olimpiada-brasileira-de-
+ neurociencias-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bae75cc6aa4c797f@noic.com.br
+DTSTAMP:20261119T161359Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261112
+SUMMARY:International Brain Bee: International Brain Bee 2026
+DESCRIPTION:Departamento: Neurociência\nEdição: 2026\nMarco: final\nEvid
+ ência: A prova acontecerá virtualmente de 6 a 11 de novembro.\nFonte ofi
+ cial: https://brazilianbrainbee.org/
+URL:https://brazilianbrainbee.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-e4c13b054865493e@noic.com.br
 DTSTAMP:20261116T200553Z
 DTSTART;VALUE=DATE:20261106
@@ -8691,6 +9569,18 @@ DESCRIPTION:Departamento: Inglês\nEdição: 3ª Edição\nMarco: results\n
  ao1794910279.pdf
 URL:https://oingles.com/storage/regulations/regulamento-olimpiada-de-ingles
  -3a-edicao1794910279.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-616faa17bb440e40@noic.com.br
+DTSTAMP:20261119T204236Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:OBF: 3ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: exam\nEvidência:
+  3ª fase: 07/11\, presencial nos centros de aplicação.\nFonte oficial:
+  http://www.sbfisica.org.br/v1/olimpiada/
+URL:http://www.sbfisica.org.br/v1/olimpiada/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -8745,6 +9635,21 @@ DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
  picas-ufc-unesp-medalhas-seleta.html
 URL:https://www.seletaeducacao.com.br/post/vagas-olimpicas-ufc-unesp-medalh
  as-seleta.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-158504880b76f8cc@noic.com.br
+DTSTAMP:20261119T172220Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261113
+SUMMARY:Jornadas F: 97ª Jornada de Foguetes (Turma 12)
+DESCRIPTION:Departamento: Foguetes\nEdição: 97ª Jornada de Foguetes (Tur
+ ma 12)\nMarco: round\nEvidência: A 97a Jornada de Foguetes será no perí
+ odo de 09 / 11 / 26 (segunda-feira) ao dia 12 / 11 / 26 (quinta-feira) e s
+ erá realizada no Hotel Fazenda Ribeirão\nFonte oficial: https://sistema.
+ oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-12.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-12.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -8993,6 +9898,32 @@ URL:https://ftc-events.firstinspires.org/2026/region/BR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-4541ca90f8def606@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:OLITEF: Início das Inscrições
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
+ idência: Início das Inscrições 19/11/2026\nFonte oficial: https://olit
+ ef.com.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3044263e5d884e47@noic.com.br
+DTSTAMP:20261119T204320Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:COPAS: II Supercopa de Foguetes - Dia 1
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: A II Supercopa de Foguetes será realizada nos dias 20\, 21 e 22 de nov
+ embro de 2026\nFonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-
+ DEHalsqLVYMyjXom204Yr/view?usp=sharing
+URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-cba5a85a9829d298@noic.com.br
 DTSTAMP:20261116T201953Z
 DTSTART;VALUE=DATE:20261120
@@ -9003,6 +9934,34 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
  embro de 2026 na Universidade Federal de Alagoas (UFAL) em Maceió - AL.\n
  Fonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXo
  m204Yr/view?usp=sharing
+URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cad3d3ded0bbc102@noic.com.br
+DTSTAMP:20261119T204320Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:COPAS: II Supercopa de Foguetes - Dia 2
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
+ a: A II Supercopa de Foguetes será realizada nos dias 20\, 21 e 22 de nov
+ embro de 2026\nFonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-
+ DEHalsqLVYMyjXom204Yr/view?usp=sharing
+URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
+ usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3a8dc20bf97873a1@noic.com.br
+DTSTAMP:20261119T204320Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:COPAS: II Supercopa de Foguetes - Dia 3
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: final\nEvidênci
+ a: A II Supercopa de Foguetes será realizada nos dias 20\, 21 e 22 de nov
+ embro de 2026\nFonte oficial: https://drive.google.com/file/d/1JDbkjZMfsv-
+ DEHalsqLVYMyjXom204Yr/view?usp=sharing
 URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
  usp=sharing
 STATUS:CONFIRMED
@@ -9031,6 +9990,21 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: registration\nE
  vidência: R$ 29 1º período: 23/11/2026 a 24/01/2027\nFonte oficial: htt
  ps://www.seletaeducacao.com.br/obli.html
 URL:https://www.seletaeducacao.com.br/obli.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-507d22d9452cec5d@noic.com.br
+DTSTAMP:20261119T172222Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261127
+SUMMARY:Jornadas F: 98ª Jornada de Foguetes – Turma 13
+DESCRIPTION:Departamento: Foguetes\nEdição: 98\nMarco: round\nEvidência:
+  LOCAL E DATA DA 98a JORNADA DE FOGUETES: A 98a Jornada de Foguetes será
+  no período de 23 / 11 / 26 (segunda-feira) ao dia 26 / 11 / 26 (quinta-f
+ eira)\nFonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/
+ downloads/EDITAL-TURMA-13.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-13.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -9067,6 +10041,22 @@ DESCRIPTION:Departamento: Geografia\nEdição: 11ª edição\nMarco: final\
  nEvidência: Fase Presencial Nacional 23 a 27/11/2026\nFonte oficial: http
  s://obgeografia.com.br/
 URL:https://obgeografia.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-8956460c4ea28a8b@noic.com.br
+DTSTAMP:20261119T204225Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261128
+SUMMARY:Olimpíada Nacional de Ciências (ONC): Reunião Anual de Coordenad
+ ores da ONC
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: other\nEvidênc
+ ia: Reunião Anual de Coordenadores da ONC\, que acontece na semana de 23
+  a 27 de novembro\nFonte oficial: http://www.onciencias.org/noticias/datas
+ -das-solenidades-estaduais-da-onc-2026-serao-definidas-na-reuniao-anual-de
+ -coordenadores
+URL:http://www.onciencias.org/noticias/datas-das-solenidades-estaduais-da-o
+ nc-2026-serao-definidas-na-reuniao-anual-de-coordenadores
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -9151,6 +10141,20 @@ URL:https://ftc-events.firstinspires.org/2026/region/BR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-876cb22e60a2b4e2@noic.com.br
+DTSTAMP:20261119T173239Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:OBGP: Fim da venda de medalhas
+DESCRIPTION:Departamento: Geografia\nEdição: 2026\nMarco: other\nEvidênc
+ ia: 27/11/2026 Fim da venda de medalhas\nFonte oficial: https://www-seleta
+ educacao-com-br.filesusr.com/html/1e035b_fe292579e771d8f9e5ea80809b7f9f87.
+ html
+URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_fe292579e771
+ d8f9e5ea80809b7f9f87.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b7f7c15736e03fec@noic.com.br
 DTSTAMP:20261116T201047Z
 DTSTART;VALUE=DATE:20261127
@@ -9202,6 +10206,21 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 99ª Jornada de Foguetes (Tur
  odo de 30 / 11 / 26 (segunda-feira) ao dia 03 / 12 / 26 (quinta-feira) e s
  erá realizada no Hotel Fazenda Ribeirão\nFonte oficial: https://sistema.
  oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TURMA-14.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-14.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5268d2c7e4a58b7f@noic.com.br
+DTSTAMP:20261119T172446Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261204
+SUMMARY:Jornadas F: 99a Jornada de Foguetes - Turma 14
+DESCRIPTION:Departamento: Foguetes\nEdição: 99a Jornada de Foguetes\nMarc
+ o: final\nEvidência: A 99a Jornada de Foguetes será no período de 30 /
+  11 / 26 (segunda-feira) ao dia 03 / 12 / 26 (quinta-feira)\nFonte oficial
+ : https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TUR
+ MA-14.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-14.pdf
 STATUS:CONFIRMED
@@ -9442,6 +10461,19 @@ URL:http://www.onciencias.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-bd971791559f5c00@noic.com.br
+DTSTAMP:20261124T181158Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Olimpíada Nacional de Ciências (ONC): Solenidade de premiação n
+ acional
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: final\nEvidênc
+ ia: Solenidade 5 dezembro Premiação nacional dos medalhistas\nFonte ofic
+ ial: http://www.onciencias.org/
+URL:http://www.onciencias.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-dfa9426592f1217c@noic.com.br
 DTSTAMP:20261116T201747Z
 DTSTART;VALUE=DATE:20261205
@@ -9561,6 +10593,21 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 3\nMarco: exa
  00) até 13 de dezembro de 2026 (23:59)\nFonte oficial: https://www.oniabr
  asil.com.br/
 URL:https://www.oniabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-cdf9bfc4297f20b9@noic.com.br
+DTSTAMP:20261119T172558Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261211
+SUMMARY:Jornadas F: 100a Jornada de Foguetes - Turma 15
+DESCRIPTION:Departamento: Foguetes\nEdição: 100a Jornada de Foguetes - Tu
+ rma 15\nMarco: final\nEvidência: A 100a Jornada de Foguetes será no per
+ íodo de 07 / 12 / 26 (segunda-feira) ao dia 10 / 12 / 26 (quinta-feira)\n
+ Fonte oficial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloa
+ ds/EDITAL-TURMA-15.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
+ RMA-15.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -9796,6 +10843,30 @@ URL:https://www1.fisica.org.br/~obfep/calendario-2026
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-0276956ce298160a@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270124
+SUMMARY:TeenEagle: London Christmas Tour
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: other\nEvidência
+ : 18-23 January 2027 Abroad Trip BETT London Programme\nFonte oficial: htt
+ ps://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-140e9e4026a6292a@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270124
+SUMMARY:TeenEagle: BETT London Programme
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: other\nEvidência
+ : 18-23 January 2027 Abroad Trip BETT London Programme\nFonte oficial: htt
+ ps://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7c1e57ca34b4de6b@noic.com.br
 DTSTAMP:20261116T195916Z
 DTSTART;VALUE=DATE:20270118
@@ -9882,6 +10953,20 @@ URL:https://ftc-events.firstinspires.org/2026/region/BR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-3d05f6a28f5618a3@noic.com.br
+DTSTAMP:20261123T184522Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:FIRST Tech Challenge (FTC): TORNEIO SESI DE ROBÓTICA- REGIONAL MAR
+ ANHÃO- FIRST Tech Challenge
+DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
+ ia: BRSLQ TORNEIO SESI DE ROBÓTICA- REGIONAL MARANHÃO- FIRST Tech Challe
+ nge São Luís\, MA\, Brazil 1/30/27 - 1/31/27\nFonte oficial: https://ftc
+ -events.firstinspires.org/2026/region/BR
+URL:https://ftc-events.firstinspires.org/2026/region/BR
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-51033f063e2922bc@noic.com.br
 DTSTAMP:20261116T200115Z
 DTSTART;VALUE=DATE:20270130
@@ -9917,6 +11002,19 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: round\nEvidên
  cia: 13 February 2027 Special online round Online\nFonte oficial: https://
  www.teeneagle.org/english-calendar
 URL:https://www.teeneagle.org/english-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-948647fc01473dec@noic.com.br
+DTSTAMP:20261119T162822Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270314
+SUMMARY:IOAI: Standard Registration
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  registration\nEvidência: Standard Registration 21 Feb – 13 Mar 2027\nF
+ onte oficial: https://ioai-official.org/editions/singapore-2027/ioai-2027-
+ timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10020,6 +11118,48 @@ URL:https://frc-events.firstinspires.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-a0f2c201558847f7@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:OBGP: Término das Inscrições
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: deadline\nEvi
+ dência: Término das Inscrições 10/03/2027.\nFonte oficial: https://doc
+ s.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDAFsepVvmQ/edit?
+ usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b6e08f9b43428f5a@noic.com.br
+DTSTAMP:20261119T162822Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270404
+SUMMARY:IOAI: Financial Aid – 1st Wave
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  other\nEvidência: Financial Aid – 1st Wave Decision by 3 Apr 2027 14 M
+ ar – 3 Apr 2027\nFonte oficial: https://ioai-official.org/editions/singa
+ pore-2027/ioai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0e0dccb73d002899@noic.com.br
+DTSTAMP:20261120T155115Z
+DTSTART:20270314T235900Z
+DTEND:20270314T235900Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Submis
+ sion Deadline (Qualification Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: deadline\nEvid
+ ência: time applicable to all dates in the timetable below is 23:59 UTC+0
+ . Qualification Round: Sunday 14 March 2027 Submission Deadline (Qualifica
+ tion Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_Dead
+ lines.pdf
+URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b2227ef9a05934c1@noic.com.br
 DTSTAMP:20261116T200102Z
 DTSTART;VALUE=DATE:20270316
@@ -10029,6 +11169,62 @@ DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
  ia: Week 3 Mar 16 - Mar 22\nFonte oficial: https://frc-events.firstinspire
  s.org/
 URL:https://frc-events.firstinspires.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-6dae73f664cc4279@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:OBGP: Aplicação da Prova
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: exam\nEvidên
+ cia: Aplicação da Prova 17/03/2027.\nFonte oficial: https://docs.google.
+ com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDAFsepVvmQ/edit?usp=shari
+ ng
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f87c5f570168b255@noic.com.br
+DTSTAMP:20261120T155005Z
+DTSTART:20270317T100000Z
+DTEND:20270318T010000Z
+SUMMARY:OBGP: OBGP 2027.1: prova online da 1ª fase
+DESCRIPTION:Departamento: Geografia\nEdição: 2027\nMarco: exam\nEvidênci
+ a: {"@context":"https://schema.org"\,"@type":"Event"\,"name":"OBGP 2027.1:
+  prova online da 1ª fase"\,"description":"Prova online da Olimpíada Bras
+ ileira de GeoPolítica (OBGP)\, no Portal Seleta: 30 questões em até 2 h
+ oras\, das 7h às 22h (horário de Brasília)."\,"startDate":"2027-03-17T0
+ 7:00:00-03:00"\,"endDate":"2027-03-17T22:00:00-03:00"\,"eventStatus":"http
+ s://schema.org/EventScheduled"\,"eventAttendanceMode":"https://schema.org/
+ OnlineEventAttendanceMode"\,"location":{"@type":"VirtualLocation"\,"url":"
+ https://app.seletaeducacao.com/"}\,"image":["https://static.wixstatic.com/
+ media/833218_fa73778bf0c749ddbd57faeaea86a798~mv2.jpeg/v1/fill/w_1200\,h_6
+ 30\,al_c\,q_80\,enc_auto/obgp.jpg"\,"https://static.wixstatic.com/media/83
+ 3218_fa73778bf0c749ddbd57faeaea86a798~mv2.jpeg/v1/fill/w_1200\,h_1200\,al_
+ c\,q_80\,enc_auto/obgp.jpg"]\,"organizer":{"@type":"Organization"\,"name":
+ "Seleta Educação"\,"url":"https://www.seletaeducacao.com.br/"}\,"offers"
+ :{"@type":"AggregateOffer"\,"lowPrice":"0"\,"highPrice":"45"\,"priceCurren
+ cy":"BRL"\,"availability":"https://schema.org/InStock"\,"url":"https://www
+ .seletaeducacao.com.br/obgp.html#inscricao"\,"validFrom":"2026-11-23T00:00
+ :00-03:00"}\,"url":"https://www.seletaeducacao.com.br/obgp.html"\,"inLangu
+ age":"pt-BR"}\nFonte oficial: https://www.seletaeducacao.com.br/obgp
+URL:https://www.seletaeducacao.com.br/obgp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0ec3d96f4d4ed791@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:OBGP: Período de Recursos
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: submission\nE
+ vidência: Período de Recursos 18/03/2027 a 19/03/2027.\nFonte oficial: h
+ ttps://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDAFsep
+ VvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10156,6 +11352,19 @@ URL:https://www.cangurudematematicabrasil.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d57db53bd4ce222f@noic.com.br
+DTSTAMP:20261119T204757Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270325
+SUMMARY:Canguru de Matemática: Aplicação das Provas Ou de 19 a 24/03/202
+ 7
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: exam\nEvidên
+ cia: Ou de 19 a 24/03/2027\nFonte oficial: https://www.cangurudematematica
+ brasil.com.br/
+URL:https://www.cangurudematematicabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-30f8a4ff0c156422@noic.com.br
 DTSTAMP:20261116T200102Z
 DTSTART;VALUE=DATE:20270323
@@ -10165,6 +11374,34 @@ DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
  ia: Week 4 Mar 23 - Mar 29\nFonte oficial: https://frc-events.firstinspire
  s.org/
 URL:https://frc-events.firstinspires.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-fb796a405648727e@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:OBGP: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: Divulgação dos Resultados e Certificados 24/03/2027.\nFonte ofic
+ ial: https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2fl
+ DAFsepVvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-04835a7453db66a0@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:OBGP: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: other\nEvidê
+ ncia: Início da Solicitação de Medalhas na Loja 25/03/2027.\nFonte ofic
+ ial: https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2fl
+ DAFsepVvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10202,6 +11439,20 @@ DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
  ia: Week 5 Mar 30 - Apr 5\nFonte oficial: https://frc-events.firstinspires
  .org/
 URL:https://frc-events.firstinspires.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-7037dd9e8e3fc70f@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:OBMF: Fim das inscrições
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Fim das inscrições 31/03/2027\nFonte oficial: https://docs.googl
+ e.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVLmTwszIT4/edit?usp=sha
+ ring
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10256,6 +11507,74 @@ URL:https://frc-events.firstinspires.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-499c3df40a230514@noic.com.br
+DTSTAMP:20261120T155154Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:OBMF: Prova OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: exam\nEvidênc
+ ia: OBMF 2027.1 23/11 a 31/03/2027 07/04/2027\nFonte oficial: https://www.
+ seletaeducacao.com.br/
+URL:https://www.seletaeducacao.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d549c07d26f650be@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:OBMF: Prova online
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: exam\nEvidênc
+ ia: Prova online 07/04/2027\nFonte oficial: https://docs.google.com/docume
+ nt/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVLmTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3923e3f2734495c5@noic.com.br
+DTSTAMP:20261120T155154Z
+DTSTART:20270407T100000Z
+DTEND:20270408T010000Z
+SUMMARY:OBMF: OBMF 2027.1: prova online da 1ª fase
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: exam\nEvidência
+ : {"@context":"https://schema.org"\,"@type":"Event"\,"name":"OBMF 2027.1:
+  prova online da 1ª fase"\,"description":"Prova online da Olimpíada Bras
+ ileira de Matemática Financeira (OBMF)\, no Portal Seleta: 30 questões e
+ m até 2 horas\, das 7h às 22h (horário de Brasília)."\,"startDate":"20
+ 27-04-07T07:00:00-03:00"\,"endDate":"2027-04-07T22:00:00-03:00"\,"eventSta
+ tus":"https://schema.org/EventScheduled"\,"eventAttendanceMode":"https://s
+ chema.org/OnlineEventAttendanceMode"\,"location":{"@type":"VirtualLocation
+ "\,"url":"https://app.seletaeducacao.com/"}\,"image":["https://static.wixs
+ tatic.com/media/833218_08ea56f5d95246ce924cad284df3a977~mv2.jpeg/v1/fill/w
+ _1200\,h_630\,al_c\,q_80\,enc_auto/obmf.jpg"\,"https://static.wixstatic.co
+ m/media/833218_08ea56f5d95246ce924cad284df3a977~mv2.jpeg/v1/fill/w_1200\,h
+ _1200\,al_c\,q_80\,enc_auto/obmf.jpg"]\,"organizer":{"@type":"Organization
+ "\,"name":"Seleta Educação"\,"url":"https://www.seletaeducacao.com.br/"}
+ \,"offers":{"@type":"AggregateOffer"\,"lowPrice":"0"\,"highPrice":"45"\,"p
+ riceCurrency":"BRL"\,"availability":"https://schema.org/InStock"\,"url":"h
+ ttps://www.seletaeducacao.com.br/obmf.html#inscricao"\,"validFrom":"2026-1
+ 1-23T00:00:00-03:00"}\,"url":"https://www.seletaeducacao.com.br/obmf.html"
+ \,"inLanguage":"pt-BR"}\nFonte oficial: https://www.seletaeducacao.com.br/
+ obmf
+URL:https://www.seletaeducacao.com.br/obmf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-8d086e8cd1605aa4@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:OBMF: Período de Recursos
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: submission\nEv
+ idência: Período de Recursos 08/04/2027 a 09/04/2027\nFonte oficial: htt
+ ps://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVLmTwszI
+ T4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-116964dcc44c1963@noic.com.br
 DTSTAMP:20261116T201110Z
 DTSTART;VALUE=DATE:20270411
@@ -10280,6 +11599,46 @@ URL:https://frc-events.firstinspires.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-94124e2c98b5bdbb@noic.com.br
+DTSTAMP:20261120T155154Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:OBMF: Resultados OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: OBMF 2027.1 23/11 a 31/03/2027 07/04/2027 14/04/2027\nFonte oficia
+ l: https://www.seletaeducacao.com.br/
+URL:https://www.seletaeducacao.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bcb18ccfbd6ef422@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:OBMF: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: Divulgação dos Resultados e Certificados 14/04/2027\nFonte ofici
+ al: https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oV
+ LmTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-11ffa9bc762df1f1@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:OBMF: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: other\nEvidên
+ cia: Início da Solicitação de Medalhas na Loja 15/04/2027\nFonte oficia
+ l: https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-cf0288a07a29ca3d@noic.com.br
 DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20270415
@@ -10300,6 +11659,18 @@ DTEND;VALUE=DATE:20270419
 SUMMARY:NBPHO: NBPhO 2027
 DESCRIPTION:Departamento: Física\nEdição: 2027\nMarco: exam\nEvidência:
   NBPhO 2027 April 16-18th\, 2027\nFonte oficial: https://nbpho.ee/
+URL:https://nbpho.ee/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-44c06a8a63c42b3a@noic.com.br
+DTSTAMP:20261119T204410Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:NBPHO: NBPhO 2027 Exam
+DESCRIPTION:Departamento: Física\nEdição: 2027\nMarco: exam\nEvidência:
+  April 16-18th\, 2027 TalTech\, Tallinn\, Estonia\nFonte oficial: https://
+ nbpho.ee/
 URL:https://nbpho.ee/
 STATUS:CONFIRMED
 END:VEVENT
@@ -10351,6 +11722,56 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
  \nFonte oficial: https://ioai-official.org/editions/singapore-2027/ioai-20
  27-timeline/
 URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-8cabbec9a5c47963@noic.com.br
+DTSTAMP:20261120T155115Z
+DTSTART:20270420T235900Z
+DTEND:20270420T235900Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Regist
+ ration Deadline (Pre-Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: registration\n
+ Evidência: time applicable to all dates in the timetable below is 23:59 U
+ TC+0. Qualification Round: Sunday 14 March 2027 Submission Deadline (Quali
+ fication Round) Monday 29 March 2027 Announcement of Results (Qualificatio
+ n Round) Pre-Final Round: Tuesday 20 April 2027 Registration Deadline (Pre
+ -Final Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_De
+ adlines.pdf
+URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3c557b5fc7cc7d7d@noic.com.br
+DTSTAMP:20261120T154835Z
+DTSTART:20270425T000100Z
+DTEND:20270425T000100Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Start
+  of Exam Period (Pre-Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
+ ia: Sunday 25 April 2027 Start of Exam Period\, 00:01 UTC+0 (Pre-Final Rou
+ nd)\nFonte oficial: https://www.iaac.space/docs/IAAC_Timetable_and_Deadlin
+ es.pdf
+URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-6404c8eaeedbd378@noic.com.br
+DTSTAMP:20261120T154835Z
+DTSTART:20270427T235900Z
+DTEND:20270427T235900Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): End of
+  Exam Period (Pre-Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
+ ia: time applicable to all dates in the timetable below is 23:59 UTC+0. Qu
+ alification Round: Sunday 14 March 2027 Submission Deadline (Qualification
+  Round) Monday 29 March 2027 Announcement of Results (Qualification Round)
+  Pre-Final Round: Tuesday 20 April 2027 Registration Deadline (Pre-Final R
+ ound) Friday 23 April 2027 Release of Research Paper (Pre-Final Round) Sun
+ day 25 April 2027 Start of Exam Period\, 00:01 UTC+0 (Pre-Final Round) Tue
+ sday 27 April 2027 End of Exam Period (Pre-Final Round)\nFonte oficial: ht
+ tps://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10496,6 +11917,20 @@ URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-539aea2700e0ee2f@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:OBLI: Término das Inscrições
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Término das Inscrições 12/05/2027\nFonte oficial: https://docs.
+ google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiDX6FOb9k/edit?us
+ p=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-50b4b3ffda072337@noic.com.br
 DTSTAMP:20261116T195859Z
 DTSTART;VALUE=DATE:20270514
@@ -10524,6 +11959,20 @@ URL:https://www.matematicasemfronteiras.org/regulamento.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d99db187714627b9@noic.com.br
+DTSTAMP:20261119T174453Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Prazo final
+  de inscrições
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: deadline\nEvi
+ dência: As inscrições poderão ser feitas até 17 de maio de 2027.\nFon
+ te oficial: https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.
+ pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c5f1a72975e198de@noic.com.br
 DTSTAMP:20261116T195859Z
 DTSTART;VALUE=DATE:20270518
@@ -10534,6 +11983,103 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: round\nEvidê
  ncia: período de 18 a 25 de maio de 2027\nFonte oficial: https://www.mate
  maticasemfronteiras.org/regulamento.html
 URL:https://www.matematicasemfronteiras.org/regulamento.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-84974b8e53a6e2b9@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:OBLI: Aplicação da Prova
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: exam\nEvidênci
+ a: Aplicação da Prova 19/05/2027\nFonte oficial: https://docs.google.com
+ /document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiDX6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f999567fff899912@noic.com.br
+DTSTAMP:20261124T181021Z
+DTSTART:20270519T100000Z
+DTEND:20270520T010000Z
+SUMMARY:OBLI: OBLI 2027.1: prova online da 1ª fase
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: exam\nEvidência:
+  {"@context":"https://schema.org"\,"@type":"Event"\,"name":"OBLI 2027.1: p
+ rova online da 1ª fase"\,"description":"Prova online da Olimpíada Brasil
+ eira de Língua Inglesa (OBLI)\, no Portal Seleta: 30 questões em até 2
+  horas\, das 7h às 22h (horário de Brasília)."\,"startDate":"2027-05-19
+ T07:00:00-03:00"\,"endDate":"2027-05-19T22:00:00-03:00"\,"eventStatus":"ht
+ tps://schema.org/EventScheduled"\,"eventAttendanceMode":"https://schema.or
+ g/OnlineEventAttendanceMode"\,"location":{"@type":"VirtualLocation"\,"url"
+ :"https://app.seletaeducacao.com/"}\,"image":["https://static.wixstatic.co
+ m/media/833218_c159591653d448d8b49c4388ec1ac9b6~mv2.jpeg/v1/fill/w_1200\,h
+ _630\,al_c\,q_80\,enc_auto/obli.jpg"\,"https://static.wixstatic.com/media/
+ 833218_c159591653d448d8b49c4388ec1ac9b6~mv2.jpeg/v1/fill/w_1200\,h_1200\,a
+ l_c\,q_80\,enc_auto/obli.jpg"]\,"organizer":{"@type":"Organization"\,"name
+ ":"Seleta Educação"\,"url":"https://www.seletaeducacao.com.br/"}\,"offer
+ s":{"@type":"AggregateOffer"\,"lowPrice":"0"\,"highPrice":"45"\,"priceCurr
+ ency":"BRL"\,"availability":"https://schema.org/InStock"\,"url":"https://w
+ ww.seletaeducacao.com.br/obli.html#inscricao"\,"validFrom":"2026-11-23T00:
+ 00:00-03:00"}\,"url":"https://www.seletaeducacao.com.br/obli.html"\,"inLan
+ guage":"pt-BR"}\nFonte oficial: https://www.seletaeducacao.com.br/obli
+URL:https://www.seletaeducacao.com.br/obli
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-4d7726c93e6c4e4f@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:OBLI: Período de Recursos
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: submission\nEvi
+ dência: Período de Recursos 20/05/2027 a 21/05/2027\nFonte oficial: http
+ s://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiDX6FOb9
+ k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-e06fe68767d90f78@noic.com.br
+DTSTAMP:20261119T174453Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Disponibili
+ zação dos gabaritos
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: other\nEvidê
+ ncia: Os gabaritos disponibilizados na ÁREA DO PROFESSOR no dia 25 de mai
+ o de 2027\nFonte oficial: https://www.matematicasemfronteiras.org/Regulame
+ nto_MSF_2027_.pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d6a989d08ec42966@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:OBLI: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: results\nEvidê
+ ncia: Divulgação dos Resultados e Certificados 26/05/2027\nFonte oficial
+ : https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiD
+ X6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-eb4812963db87f06@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:OBLI: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: other\nEvidênc
+ ia: Início da Solicitação de Medalhas na Loja 27/05/2027\nFonte oficial
+ : https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiD
+ X6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10558,6 +12104,31 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: results\nEvid
  ência: Resultados 01/06/2027\nFonte oficial: https://www.cangurudematemat
  icabrasil.com.br/
 URL:https://www.cangurudematematicabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bb642480ffc490f6@noic.com.br
+DTSTAMP:20261119T204757Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Canguru de Matemática: Venda de Medalhas
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: other\nEvidê
+ ncia: Venda de Medalhas 01/06/2027\nFonte oficial: https://www.cangurudema
+ tematicabrasil.com.br/
+URL:https://www.cangurudematematicabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d4a30d1f85fa97e3@noic.com.br
+DTSTAMP:20261119T174453Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Prazo final
+  para envio das provas
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: submission\nE
+ vidência: enviada por SEDEX até 02 de junho de 2027\nFonte oficial: http
+ s://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10636,6 +12207,18 @@ URL:https://junior.robocup.org/history/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-39d12e90c5bd6f3d@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270628
+SUMMARY:TeenEagle: UK1 Global Finals
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: final\nEvidência
+ : 20–27 June 2027 University of Surrey\, UK UK1 Global Finals\nFonte ofi
+ cial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7afe402d4b71121c@noic.com.br
 DTSTAMP:20261116T195945Z
 DTSTART;VALUE=DATE:20270620
@@ -10684,6 +12267,48 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
  ore\nFonte oficial: https://ioai-official.org/editions/singapore-2027/ioai
  -2027-timeline/
 URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-157c71651219803a@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBLI: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Prazo Final para Solicitação de Medalhas 07/07/2027\nFonte ofici
+ al: https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rU
+ iDX6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-c1dd850a76aa11a0@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBMF: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Prazo Final para Solicitação de Medalhas 07/07/2027\nFonte ofici
+ al: https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oV
+ LmTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f274baaa394148f8@noic.com.br
+DTSTAMP:20261120T154800Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBGP: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Geografia\nEdição: 2027.1\nMarco: deadline\nEvi
+ dência: Prazo Final para Solicitação de Medalhas 07/07/2027.\nFonte ofi
+ cial: https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2f
+ lDAFsepVvmQ/edit?usp=sharing
+URL:https://docs.google.com/document/d/1SR_O-9na14uPsQGhk87s5wXrHl3S4i2flDA
+ FsepVvmQ/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10750,6 +12375,18 @@ URL:https://www.teeneagle.org/english-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-80a2f308ec1461df@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270809
+SUMMARY:TeenEagle: UK2 Global Finals
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: final\nEvidência
+ : 1–8 August 2027 University of Surrey\, UK UK2 Global Finals\nFonte ofi
+ cial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-52438c4c7b4d6bcc@noic.com.br
 DTSTAMP:20261116T201120Z
 DTSTART;VALUE=DATE:20270802
@@ -10783,6 +12420,18 @@ DESCRIPTION:Departamento: Geografia\nEdição: 2027\nMarco: exam\nEvidênci
  a: 2027 2-9 August Jelgava\, Latvia\nFonte oficial: http://www.geoolympiad
  .org/
 URL:http://www.geoolympiad.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-c4b2c3584bee48bd@noic.com.br
+DTSTAMP:20261123T184423Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270810
+SUMMARY:iGeo: iGeo 2027
+DESCRIPTION:Departamento: Geografia\nEdição: 2027\nMarco: final\nEvidênc
+ ia: 2027 2-9 August Jelgava\, Latvia\nFonte oficial: https://www.geoolympi
+ ad.org/
+URL:https://www.geoolympiad.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10840,6 +12489,70 @@ URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-6b18897c6b086be1@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:OLITEF: Fim das Inscrições
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
+ idência: Fim das Inscrições 01/09/2027\nFonte oficial: https://olitef.c
+ om.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a5d8c650d8fc8ec7@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:OLITEF: Envio das Respostas
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: submission\nEvid
+ ência: Envio das Respostas Até o dia 30/09/2027\nFonte oficial: https://
+ olitef.com.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-4906721861f9b7a3@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:OLITEF: Resultados da Olimpíada
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: results\nEvidên
+ cia: Resultados da Olimpíada 29/10/2027\nFonte oficial: https://olitef.co
+ m.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5b66a41598996b80@noic.com.br
+DTSTAMP:20261119T204752Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:OLITEF: Sorteio da Loteria Federal OLITEF 2027
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: final\nEvidênci
+ a: DATA DO SORTEIO DA LOTERIA FEDERAL: 17/11/2027\nFonte oficial: https://
+ upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2027/Regulamento_Premiacao_
+ das_Escolas_OLITEF_2027.pdf
+URL:https://upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2027/Regulamento
+ _Premiacao_das_Escolas_OLITEF_2027.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-62536f60565a9148@noic.com.br
+DTSTAMP:20261119T204752Z
+DTSTART:20271118T130000Z
+DTEND:20271118T130000Z
+SUMMARY:OLITEF: Apuração dos resultados OLITEF 2027
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: results\nEvidên
+ cia: DATA: 18/11/2027 10:00\nFonte oficial: https://upmat-gestao.s3.us-wes
+ t-2.amazonaws.com/Olitef/2027/Regulamento_Premiacao_das_Escolas_OLITEF_202
+ 7.pdf
+URL:https://upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2027/Regulamento
+ _Premiacao_das_Escolas_OLITEF_2027.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-923768bf21d0c4c8@noic.com.br
 DTSTAMP:20261116T201110Z
 DTSTART;VALUE=DATE:20280407
@@ -10861,6 +12574,18 @@ DESCRIPTION:Departamento: Geografia\nEdição: 2028\nMarco: exam\nEvidênci
  a: 2028 3-10 July Melbourne\, Australia\nFonte oficial: http://www.geoolym
  piad.org/
 URL:http://www.geoolympiad.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-791c212d717d9dc4@noic.com.br
+DTSTAMP:20261123T184423Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280711
+SUMMARY:iGeo: iGeo 2028
+DESCRIPTION:Departamento: Geografia\nEdição: 2028\nMarco: final\nEvidênc
+ ia: 2028 3-10 July Melbourne\, Australia\nFonte oficial: https://www.geool
+ ympiad.org/
+URL:https://www.geoolympiad.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

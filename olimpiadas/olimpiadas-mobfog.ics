@@ -21,6 +21,20 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-6c1700ce15c7d8a6@noic.com.br
+DTSTAMP:20261122T145126Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:MOBFOG: Início das inscrições de alunos na OBA/OBAFOG
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
+ idência: 23/02 Início das inscrições de alunos na OBA/OBAFOG\nFonte of
+ icial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IM
+ PORTANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
+ ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-099ecc91af859cef@noic.com.br
 DTSTAMP:20261117T190202Z
 DTSTART;VALUE=DATE:20260501
@@ -33,21 +47,6 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
  %202026-compactado.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
  DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%203%20-%202026-compactado.pdf
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-3b11969a3a4b4236@noic.com.br
-DTSTAMP:20261116T195730Z
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260502
-SUMMARY:MOBFOG: Término das inscrições de alunos e escolas na MOBFOG
-DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: registration\nEv
- idência: 01/05 Término das inscrições de alunos na OBA E OBAFOG ( a in
- scrição é única para os 2 eventos).\nFonte oficial: https://sistema.ob
- a.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORTANTES%202026%20OBA%20
- E%20OBAFOG-compactado.pdf
-URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
- ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -82,6 +81,20 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-0e4a6c2f84f15cda@noic.com.br
+DTSTAMP:20261119T204721Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:MOBFOG: Data limite para lançamento de Foguetes
+DESCRIPTION:Departamento: Foguetes\nEdição: 20ª OBAFOG\nMarco: round\nEv
+ idência: Data limite para lançamento de Foguetes: 15/05/2026\nFonte ofic
+ ial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%
+ 20DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%201%20-%202026-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
+ DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%201%20-%202026-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-216a55273fbefb70@noic.com.br
 DTSTAMP:20261117T190202Z
 DTSTART;VALUE=DATE:20260515
@@ -110,22 +123,6 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
  mpactado.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
  ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-81e8c842d076a9ad@noic.com.br
-DTSTAMP:20261117T002322Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260601
-SUMMARY:MOBFOG: Período para lançar os alcances dos foguetes na plataform
- a app.oba.org.br
-DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
- ência: Período para lançar os alcances dos foguetes na plataforma app.o
- ba.org.br: de 18/05/26 até 31/05/26.\nFonte oficial: https://sistema.oba.
- org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20DA%2020%C2%AA%20OBAFOG%
- 20PARA%20O%20MODELO%205%20-%202026-compactado.pdf
-URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
- DA%2020%C2%AA%20OBAFOG%20PARA%20O%20MODELO%205%20-%202026-compactado.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

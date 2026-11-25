@@ -6,6 +6,17 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:ARBIChO — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-0425008896b1965c@noic.com.br
+DTSTAMP:20261119T173244Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261111
+SUMMARY:ARBIChO: International Chemistry Olympiad ARBIChO 2026
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: exam\nEvidência
+ : November 3–10\, 2026\nFonte oficial: https://www.arbicho.uz/
+URL:https://www.arbicho.uz/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-0daeb9012ba9d680@noic.com.br
 DTSTAMP:20261116T201054Z
 DTSTART;VALUE=DATE:20261103

@@ -55,6 +55,19 @@ URL:https://www.ibo2026.lt/lt/dates/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-fe9972c3acfeda0c@noic.com.br
+DTSTAMP:20261119T173918Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:Olimpíada Internacional de Biologia (IBO): Full Team Registration
+  (for individuals requiring visa)
+DESCRIPTION:Departamento: Biologia\nEdição: 2026\nMarco: registration\nEv
+ idência: Full Team Registration 15 May 2026 (for individuals requiring vi
+ sa)\nFonte oficial: https://www.ibo2026.lt/lt/dates/
+URL:https://www.ibo2026.lt/lt/dates/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-83599978dbf931c3@noic.com.br
 DTSTAMP:20261114T161940Z
 DTSTART;VALUE=DATE:20260615

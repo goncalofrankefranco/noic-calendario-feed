@@ -6,6 +6,23 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:OMLP — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-444cbc47631a9e59@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:OMLP: Divulgação da quantidade e datas dos testes de seleção pa
+ ra a Olimpíada de Matemática da Comunidade dos Países de Língua Portug
+ uesa
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-d3f83cf34ad11649@noic.com.br
 DTSTAMP:20261117T002701Z
 DTSTART;VALUE=DATE:20261115

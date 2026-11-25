@@ -186,6 +186,20 @@ URL:https://ftc-events.firstinspires.org/2026/region/BR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-3d05f6a28f5618a3@noic.com.br
+DTSTAMP:20261123T184522Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:FIRST Tech Challenge (FTC): TORNEIO SESI DE ROBÓTICA- REGIONAL MAR
+ ANHÃO- FIRST Tech Challenge
+DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
+ ia: BRSLQ TORNEIO SESI DE ROBÓTICA- REGIONAL MARANHÃO- FIRST Tech Challe
+ nge São Luís\, MA\, Brazil 1/30/27 - 1/31/27\nFonte oficial: https://ftc
+ -events.firstinspires.org/2026/region/BR
+URL:https://ftc-events.firstinspires.org/2026/region/BR
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-51033f063e2922bc@noic.com.br
 DTSTAMP:20261116T200115Z
 DTSTART;VALUE=DATE:20270130

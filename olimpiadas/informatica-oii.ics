@@ -6,6 +6,18 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:OII — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-5aa892ae3698b945@noic.com.br
+DTSTAMP:20261119T204806Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:OII: OII 2026 Exam
+DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
+ ncia: OII2026 took place on June 20th\nFonte oficial: https://www.iberoinf
+ ormatica.org/
+URL:https://www.iberoinformatica.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-9f7793a5ea963bd6@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260620
@@ -16,6 +28,19 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: final\nEvid
  va será presencial\, no Instituto de Computação da Unicamp.\, 20 de jun
  ho.\nFonte oficial: https://olimpiada.ic.unicamp.br/calendario/datas_impor
  tantes
+URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bb6253e74835336e@noic.com.br
+DTSTAMP:20261119T204713Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:OII: Olimpíada Iberoamericana de Informática
+DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
+ ência: A OII2026 será em A prova será presencial\, no Instituto de Comp
+ utação da Unicamp.\, 20 de junho.\nFonte oficial: https://olimpiada.ic.u
+ nicamp.br/calendario/datas_importantes
 URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT

@@ -140,6 +140,32 @@ URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-948647fc01473dec@noic.com.br
+DTSTAMP:20261119T162822Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270314
+SUMMARY:IOAI: Standard Registration
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  registration\nEvidência: Standard Registration 21 Feb – 13 Mar 2027\nF
+ onte oficial: https://ioai-official.org/editions/singapore-2027/ioai-2027-
+ timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b6e08f9b43428f5a@noic.com.br
+DTSTAMP:20261119T162822Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270404
+SUMMARY:IOAI: Financial Aid – 1st Wave
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  other\nEvidência: Financial Aid – 1st Wave Decision by 3 Apr 2027 14 M
+ ar – 3 Apr 2027\nFonte oficial: https://ioai-official.org/editions/singa
+ pore-2027/ioai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-6071935b655a170d@noic.com.br
 DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20270401

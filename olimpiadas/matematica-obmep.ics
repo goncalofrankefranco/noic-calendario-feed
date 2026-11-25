@@ -102,6 +102,22 @@ URL:http://www.obmep.org.br/calendario.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-43e4ba824a7f9e1c@noic.com.br
+DTSTAMP:20261119T174958Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260821
+SUMMARY:Olimpíada Brasileira de Matemática das Escolas Públicas: Períod
+ o para as escolas indicarem os professores dos alunos classificados para a
+  2ª fase
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: registration\
+ nEvidência: De 03 de agosto a 20 de agosto Período para as escolas indic
+ arem\, na página da OBMEP\, os professores dos alunos classificados para
+  a 2ª fase\nFonte oficial: https://www.obmep.org.br/images/calendario2026
+ .pdf
+URL:https://www.obmep.org.br/images/calendario2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-4824a6bb9c6d6d20@noic.com.br
 DTSTAMP:20261113T172939Z
 DTSTART;VALUE=DATE:20260803
@@ -125,6 +141,20 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: results\nEvid
  ência: 2026 04 de fevereiro 16 de março 9 de junho 22 de junho 03 de ago
  sto\nFonte oficial: http://www.obmep.org.br/calendario.htm
 URL:http://www.obmep.org.br/calendario.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f79a302c9d009873@noic.com.br
+DTSTAMP:20261119T174946Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260918
+SUMMARY:Olimpíada Brasileira de Matemática das Escolas Públicas: Períod
+ o para as escolas indicarem os professores
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: other\nEvidê
+ ncia: De 03 de agosto a 17 de setembro Período para as escolas indicarem\
+ , na página da OBMEP\, os professores\nFonte oficial: https://www.obmep.o
+ rg.br/images/calendario2026.jpg
+URL:https://www.obmep.org.br/images/calendario2026.jpg
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -18,6 +18,20 @@ URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-f402b59f520a0806@noic.com.br
+DTSTAMP:20261119T204713Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260526
+SUMMARY:OBI: Abertura de Cadastro de escolas para participação na Modalid
+ ade Iniciação
+DESCRIPTION:Departamento: Informática\nEdição: 28\nMarco: registration\n
+ Evidência: Abertura das inscrições: 06/03/2026 Cadastro de escolas: par
+ a participação na Modalidade Iniciação: até 25/05/2026\nFonte oficial
+ : https://olimpiada.ic.unicamp.br/calendario/datas_importantes
+URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-43dc05ed89c9fbc0@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260525
@@ -58,16 +72,16 @@ URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-40c4a6f3fe663f3a@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260527
-DTEND;VALUE=DATE:20260530
-SUMMARY:OBI: Fase 1 (Local) - Modalidade Iniciação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Fase 1 (Local) Modalidade Dia Duração Horário Iniciação Níve
- l Júnior 27 a 29/05/2026 (quarta-feira a sexta-feira) uma hora horário
-  à escolha da escola\nFonte oficial: https://olimpiada.ic.unicamp.br/cale
- ndario/datas_importantes
+UID:noic-5ba83cdcd4ddb2c2@noic.com.br
+DTSTAMP:20261119T204713Z
+DTSTART:20260526T210000Z
+DTEND:20260526T210000Z
+SUMMARY:OBI: Inscrição de competidores para participação na Modalidade
+  Iniciação
+DESCRIPTION:Departamento: Informática\nEdição: 28\nMarco: registration\n
+ Evidência: Inscrição de competidores(as): para participação na Modali
+ dade Iniciação: até 26/05/2026\, 18:00\nFonte oficial: https://olimpiad
+ a.ic.unicamp.br/calendario/datas_importantes
 URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
@@ -125,19 +139,6 @@ URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-11c0f183cd1e2898@noic.com.br
-DTSTAMP:20261101T161358Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260613
-SUMMARY:OBI: Início do período de Prova da Fase 1\, Modalidade Programaç
- ão
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
- ncia: Início do período de Prova da Fase 1\, Modalidade Programação\nF
- onte oficial: https://olimpiada.ic.unicamp.br/calendario/obi_completo
-URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-25a10eda683a9479@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260610
@@ -147,19 +148,6 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
  ência: Programação Nível Mirim 10 a 12/06/2026 (quarta-feira a sexta-f
  eira)\nFonte oficial: https://olimpiada.ic.unicamp.br/calendario/datas_imp
  ortantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-51e6968dc30d9721@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260613
-SUMMARY:OBI: Fase 1 (Local) - Modalidade Programação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Programação Nível Mirim 10 a 12/06/2026 (quarta-feira a sexta-f
- eira) duas horas horário à escolha da escola\nFonte oficial: https://oli
- mpiada.ic.unicamp.br/calendario/datas_importantes
 URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
@@ -295,33 +283,6 @@ URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-486c622292a9a211@noic.com.br
-DTSTAMP:20261101T161358Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260808
-SUMMARY:OBI: Início do período de Prova da Fase 2\, Modalidade Iniciaçã
- o
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
- ncia: Início do período de Prova da Fase 2\, Modalidade Iniciação\nFon
- te oficial: https://olimpiada.ic.unicamp.br/calendario/obi_completo
-URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-8f5c77f017ac1116@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260808
-SUMMARY:OBI: Fase 2 (Estadual) - Modalidade Iniciação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Fase 2 (Estadual) Modalidade Dia Duração Horário Iniciação N
- ível Júnior 06 a 07/08/2026 (quinta-feira a sexta-feira) uma hora horár
- io à escolha da escola\nFonte oficial: https://olimpiada.ic.unicamp.br/ca
- lendario/datas_importantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-0edf56c4abd5d1c3@noic.com.br
 DTSTAMP:20261028T162725Z
 DTSTART;VALUE=DATE:20260818
@@ -363,19 +324,6 @@ URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-03ecd8a0a7da96ba@noic.com.br
-DTSTAMP:20261101T161358Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260822
-SUMMARY:OBI: Início do período de Prova da Fase 2\, Modalidade Programaç
- ão
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: exam\nEvidê
- ncia: Início do período de Prova da Fase 2\, Modalidade Programação\nF
- onte oficial: https://olimpiada.ic.unicamp.br/calendario/obi_completo
-URL:https://olimpiada.ic.unicamp.br/calendario/obi_completo
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-43a76099082cf45d@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260820
@@ -385,19 +333,6 @@ DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
  ência: Programação Nível Mirim 20 a 21/08/2026 (quinta-feira a sexta-f
  eira)\nFonte oficial: https://olimpiada.ic.unicamp.br/calendario/datas_imp
  ortantes
-URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-fddbea8256e613ed@noic.com.br
-DTSTAMP:20261117T002110Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260822
-SUMMARY:OBI: Fase 2 (Estadual) - Modalidade Programação OBI 2026
-DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: round\nEvid
- ência: Programação Nível Mirim 20 a 21/08/2026 (quinta-feira a sexta-f
- eira) duas horas horário à escolha da escola\nFonte oficial: https://oli
- mpiada.ic.unicamp.br/calendario/datas_importantes
 URL:https://olimpiada.ic.unicamp.br/calendario/datas_importantes
 STATUS:CONFIRMED
 END:VEVENT

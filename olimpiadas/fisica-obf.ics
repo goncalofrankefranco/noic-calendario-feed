@@ -6,12 +6,37 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:OBF — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-e47e34809cbdf315@noic.com.br
+DTSTAMP:20261119T204236Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:OBF: Abertura das inscrições
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Abertura das inscrições: 02/04\nFonte oficial: http://www.sbfis
+ ica.org.br/v1/olimpiada/
+URL:http://www.sbfisica.org.br/v1/olimpiada/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-057a081f5670c55e@noic.com.br
 DTSTAMP:20261119T002017Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:OBF: Abertura do site de provas ( https://app.graxaim.org/obf/2026
   ) para inscrições de escolas\, estudantes e pagamento de taxas.
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Abertura do site de provas ( https://app.graxaim.org/obf/2026 ) p
+ ara inscrições de escolas\, estudantes e pagamento de taxas. 07/04\nFont
+ e oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0a2c57acf8d5bc46@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:OBF: Abertura do site de provas para inscrições
 DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
  dência: Abertura do site de provas ( https://app.graxaim.org/obf/2026 ) p
  ara inscrições de escolas\, estudantes e pagamento de taxas. 07/04\nFont
@@ -62,6 +87,20 @@ URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-dc13e72432b3ebc0@noic.com.br
+DTSTAMP:20261122T145435Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:OBF: Prazo de Inscrição
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: prazo de inscrições \, que passa a ser até 12 de junho de 2026
+ \nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/16-ob
+ f/387-mudanca-da-data-da-prova-da-1-fase-e-prazo-de-inscricao-prorrogado
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/387-mudanca-
+ da-data-da-prova-da-1-fase-e-prazo-de-inscricao-prorrogado
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-17945a10ff9f7726@noic.com.br
 DTSTAMP:20261119T002017Z
 DTSTART:20260619T100000Z
@@ -96,6 +135,19 @@ SUMMARY:OBF: Limite de pedido de revisão dos gabaritos da 1ª fase.
 DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: deadline\nEvidên
  cia: Limite de pedido de revisão dos gabaritos da 1ª fase. 27/06\nFonte
   oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b6d88ccf4bdfffa5@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:OBF: Divulgação das pontuações da 1ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: results\nEvidênc
+ ia: Divulgação das pontuações da 1ª fase na área restrita do site de
+  provas. 28/06\nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/i
+ ndex.php/calendario
 URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
@@ -166,6 +218,35 @@ URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-c2ede48a6d839216@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260808
+SUMMARY:OBF: Preenchimento de termo de compromisso em sediar 2ª Fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: submission\nEvid
+ ência: Preenchimento no sistema pelo Coordenador Local da OBF (responsáv
+ el pela inscrição da escola na OBF) de termo de compromisso em sediar Ap
+ licação de Prova da 2ª Fase. de 03/07 a 07/08\nFonte oficial: https://w
+ ww1.fisica.org.br/olimpiada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-31ab1681b434f16d@noic.com.br
+DTSTAMP:20261124T181308Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260818
+SUMMARY:OBF: Escolha do CA/F2 no sistema
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Escolha do CA/F2 no sistema (apenas para estudantes inscritos ind
+ ividualmente ou de escolas que não são CA/F2): de 20/07 a 17/08\nFonte o
+ ficial: https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nov
+ a-data-da-2-fase-22-08
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-dat
+ a-da-2-fase-22-08
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-2a35d080f2f6c502@noic.com.br
 DTSTAMP:20261119T002017Z
 DTSTART;VALUE=DATE:20260722
@@ -181,11 +262,65 @@ URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-956302c6c01dee1a@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260818
+SUMMARY:OBF: Escolha do local de prova da 2ª Fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: registration\nEvi
+ dência: Escolha pelo estudante no sistema do local de prova da 2ª Fase (
+ CA/F2). de 22/07 a 17/08\nFonte oficial: https://www1.fisica.org.br/olimpi
+ ada/2026/index.php/calendario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-598f59bb97f8c114@noic.com.br
+DTSTAMP:20261124T181308Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:OBF: Preenchimento dos Termos de Compromisso para CA/F2
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: deadline\nEvidên
+ cia: Preenchimento dos Termos de Compromisso para CA/F2: até 07/08\nFonte
+  oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-n
+ ova-data-da-2-fase-22-08
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-dat
+ a-da-2-fase-22-08
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bc6eb44ecb2d78a1@noic.com.br
+DTSTAMP:20261124T181308Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:OBF: Pagamento da taxa da 2ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: deadline\nEvidên
+ cia: Pagamento da taxa da 2ª fase: até 14/08\nFonte oficial: https://www
+ 1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-data-da-2-fase-22
+ -08
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/16-obf/390-nova-dat
+ a-da-2-fase-22-08
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-6ea4f8e66f1333c3@noic.com.br
 DTSTAMP:20261119T002017Z
 DTSTART:20260822T163000Z
 DTEND:20260822T203000Z
 SUMMARY:OBF: Prova da 2ª fase (presencial nas escolas).
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: exam\nEvidência:
+  Prova da 2ª fase (presencial nas escolas). 22/08 13h30 às 17h30 (BRT).\
+ nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/calend
+ ario
+URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-7f6823fd193c823b@noic.com.br
+DTSTAMP:20261122T145451Z
+DTSTART:20260822T163000Z
+DTEND:20260822T203000Z
+SUMMARY:OBF: Prova da 2ª fase
 DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: exam\nEvidência:
   Prova da 2ª fase (presencial nas escolas). 22/08 13h30 às 17h30 (BRT).\
  nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/index.php/calend
@@ -283,6 +418,18 @@ DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: deadline\nEvidên
   25/09\nFonte oficial: https://www1.fisica.org.br/olimpiada/2026/index.php
  /calendario
 URL:https://www1.fisica.org.br/olimpiada/2026/index.php/calendario
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-616faa17bb440e40@noic.com.br
+DTSTAMP:20261119T204236Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:OBF: 3ª fase
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: exam\nEvidência:
+  3ª fase: 07/11\, presencial nos centros de aplicação.\nFonte oficial:
+  http://www.sbfisica.org.br/v1/olimpiada/
+URL:http://www.sbfisica.org.br/v1/olimpiada/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

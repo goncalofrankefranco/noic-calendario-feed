@@ -6,6 +6,20 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:OI — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-493bce06f5151785@noic.com.br
+DTSTAMP:20261120T155643Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260307
+SUMMARY:OI: Inscrições (1º período\, taxa reduzida)
+DESCRIPTION:Departamento: Inglês\nEdição: 2026\nMarco: registration\nEvi
+ dência: Inscrições (1º período\, taxa reduzida): 19 de janeiro a 6 de
+  março de 2026\nFonte oficial: https://www.seletaeducacao.com.br/post/oi-
+ 2026-tudo-sobre-a-olimpiada-de-ingles.html
+URL:https://www.seletaeducacao.com.br/post/oi-2026-tudo-sobre-a-olimpiada-d
+ e-ingles.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-0e4db95aa8499423@noic.com.br
 DTSTAMP:20261117T002957Z
 DTSTART;VALUE=DATE:20260505

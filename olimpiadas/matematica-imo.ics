@@ -7,6 +7,23 @@ X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:Olimpíada Internacional de Matemática — Calendário Olímp
  ico do NOIC
 BEGIN:VEVENT
+UID:noic-99d95cf46e0e85e1@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Olimpíada Internacional de Matemática: Divulgação da quantidade
+  e datas dos testes de seleção para a Olimpíada Internacional de Matem
+ ática
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-a4c19683d501aea7@noic.com.br
 DTSTAMP:20261116T201332Z
 DTSTART;VALUE=DATE:20260326

@@ -59,19 +59,6 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-aeda2384146fb084@noic.com.br
-DTSTAMP:20261116T195720Z
-DTSTART:20260303T120000Z
-DTEND:20260303T190000Z
-SUMMARY:Olimpíada Brasileira de Biologia (OBB): Fase 1 da XXII OBB
-DESCRIPTION:Departamento: Biologia\nEdição: XXII OBB\nMarco: exam\nEvidê
- ncia: Fase 1: Data: somente 03/03/2026 (terça-feira – das 9h às 16h -
-  horário de Brasília)\nFonte oficial: https://olimpiadasdebiologia.butan
- tan.gov.br/fases-e-inscricoes
-URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-bafd22e4b4794dde@noic.com.br
 DTSTAMP:20261116T195720Z
 DTSTART;VALUE=DATE:20260304
@@ -207,20 +194,6 @@ URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-85ebb448a7dcc4e4@noic.com.br
-DTSTAMP:20261116T195720Z
-DTSTART;VALUE=DATE:20260320
-DTEND;VALUE=DATE:20260321
-SUMMARY:Olimpíada Brasileira de Biologia (OBB): Divulgação do Gabarito D
- efinitivo da Fase 2
-DESCRIPTION:Departamento: Biologia\nEdição: XXII OBB\nMarco: results\nEvi
- dência: A divulgação do gabarito definitivo da fase 2 será a partir do
-  dia 20/03/2026\nFonte oficial: https://olimpiadasdebiologia.butantan.gov.
- br/fases-e-inscricoes
-URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-cffecae344ead205@noic.com.br
 DTSTAMP:20261116T195703Z
 DTSTART;VALUE=DATE:20260326
@@ -329,19 +302,6 @@ DESCRIPTION:Departamento: Biologia\nEdição: 2026\nMarco: exam\nEvidência
  : Realização da prova de Fase 3 14/04/2026 às 10h (BRT)\nFonte oficial:
   https://olimpiadasdebiologia.butantan.gov.br/cronograma
 URL:https://olimpiadasdebiologia.butantan.gov.br/cronograma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noic-d18c6f5b547fe96d@noic.com.br
-DTSTAMP:20261116T195720Z
-DTSTART:20260414T130000Z
-DTEND:20260414T150000Z
-SUMMARY:Olimpíada Brasileira de Biologia (OBB): Fase 3 da XXII OBB
-DESCRIPTION:Departamento: Biologia\nEdição: XXII OBB\nMarco: exam\nEvidê
- ncia: Fase 3 Data: 14/04/2026 (terça-feira - das 10h às 12h – Horário
-  de Brasília)\nFonte oficial: https://olimpiadasdebiologia.butantan.gov.b
- r/fases-e-inscricoes
-URL:https://olimpiadasdebiologia.butantan.gov.br/fases-e-inscricoes
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

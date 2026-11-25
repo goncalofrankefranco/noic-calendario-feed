@@ -47,6 +47,19 @@ URL:http://www.onciencias.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-b592151764edec7c@noic.com.br
+DTSTAMP:20261119T204227Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260830
+SUMMARY:Olimpíada Nacional de Ciências (ONC): 1ª Fase da ONC 2026
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: exam\nEvidênci
+ a: sendo que neste ano de 2026 ocorrerá em 03 dias (27/08 a 29/08/2026\,
+  respectivamente 5ª feira\, 6ª feira e sábado)\nFonte oficial: http://w
+ ww.onciencias.org/regulamento
+URL:http://www.onciencias.org/regulamento
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-09cd3c78a08b32b0@noic.com.br
 DTSTAMP:20261116T201747Z
 DTSTART;VALUE=DATE:20260910
@@ -138,12 +151,41 @@ URL:http://www.onciencias.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-8956460c4ea28a8b@noic.com.br
+DTSTAMP:20261119T204225Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261128
+SUMMARY:Olimpíada Nacional de Ciências (ONC): Reunião Anual de Coordenad
+ ores da ONC
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: other\nEvidênc
+ ia: Reunião Anual de Coordenadores da ONC\, que acontece na semana de 23
+  a 27 de novembro\nFonte oficial: http://www.onciencias.org/noticias/datas
+ -das-solenidades-estaduais-da-onc-2026-serao-definidas-na-reuniao-anual-de
+ -coordenadores
+URL:http://www.onciencias.org/noticias/datas-das-solenidades-estaduais-da-o
+ nc-2026-serao-definidas-na-reuniao-anual-de-coordenadores
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-a34aac050d704af3@noic.com.br
 DTSTAMP:20261113T163038Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Olimpíada Nacional de Ciências (ONC): Solenidade
 DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: other\nEvidênc
+ ia: Solenidade 5 dezembro Premiação nacional dos medalhistas\nFonte ofic
+ ial: http://www.onciencias.org/
+URL:http://www.onciencias.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bd971791559f5c00@noic.com.br
+DTSTAMP:20261124T181158Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Olimpíada Nacional de Ciências (ONC): Solenidade de premiação n
+ acional
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: final\nEvidênc
  ia: Solenidade 5 dezembro Premiação nacional dos medalhistas\nFonte ofic
  ial: http://www.onciencias.org/
 URL:http://www.onciencias.org/

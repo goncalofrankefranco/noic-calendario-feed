@@ -43,6 +43,18 @@ URL:https://www.ioi2026.uz/images/schedule/day1.jpg
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d85120461357d904@noic.com.br
+DTSTAMP:20261119T174219Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260817
+SUMMARY:IOI: IOI 2026 Uzbekistan
+DESCRIPTION:Departamento: Informática\nEdição: 2026\nMarco: final\nEvid
+ ência: August 9-16 in Uzbekistan\nFonte oficial: https://www.ioi2026.uz/s
+ chedule
+URL:https://www.ioi2026.uz/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-f98f0a54b7e2370b@noic.com.br
 DTSTAMP:20261117T190002Z
 DTSTART;VALUE=DATE:20260809

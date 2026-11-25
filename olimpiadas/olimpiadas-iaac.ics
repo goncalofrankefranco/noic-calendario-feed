@@ -130,4 +130,69 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: results\nEvid
 URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:noic-0e0dccb73d002899@noic.com.br
+DTSTAMP:20261120T155115Z
+DTSTART:20270314T235900Z
+DTEND:20270314T235900Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Submis
+ sion Deadline (Qualification Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: deadline\nEvid
+ ência: time applicable to all dates in the timetable below is 23:59 UTC+0
+ . Qualification Round: Sunday 14 March 2027 Submission Deadline (Qualifica
+ tion Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_Dead
+ lines.pdf
+URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-8cabbec9a5c47963@noic.com.br
+DTSTAMP:20261120T155115Z
+DTSTART:20270420T235900Z
+DTEND:20270420T235900Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Regist
+ ration Deadline (Pre-Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: registration\n
+ Evidência: time applicable to all dates in the timetable below is 23:59 U
+ TC+0. Qualification Round: Sunday 14 March 2027 Submission Deadline (Quali
+ fication Round) Monday 29 March 2027 Announcement of Results (Qualificatio
+ n Round) Pre-Final Round: Tuesday 20 April 2027 Registration Deadline (Pre
+ -Final Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_De
+ adlines.pdf
+URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3c557b5fc7cc7d7d@noic.com.br
+DTSTAMP:20261120T154835Z
+DTSTART:20270425T000100Z
+DTEND:20270425T000100Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Start
+  of Exam Period (Pre-Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
+ ia: Sunday 25 April 2027 Start of Exam Period\, 00:01 UTC+0 (Pre-Final Rou
+ nd)\nFonte oficial: https://www.iaac.space/docs/IAAC_Timetable_and_Deadlin
+ es.pdf
+URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-6404c8eaeedbd378@noic.com.br
+DTSTAMP:20261120T154835Z
+DTSTART:20270427T235900Z
+DTEND:20270427T235900Z
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): End of
+  Exam Period (Pre-Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
+ ia: time applicable to all dates in the timetable below is 23:59 UTC+0. Qu
+ alification Round: Sunday 14 March 2027 Submission Deadline (Qualification
+  Round) Monday 29 March 2027 Announcement of Results (Qualification Round)
+  Pre-Final Round: Tuesday 20 April 2027 Registration Deadline (Pre-Final R
+ ound) Friday 23 April 2027 Release of Research Paper (Pre-Final Round) Sun
+ day 25 April 2027 Start of Exam Period\, 00:01 UTC+0 (Pre-Final Round) Tue
+ sday 27 April 2027 End of Exam Period (Pre-Final Round)\nFonte oficial: ht
+ tps://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

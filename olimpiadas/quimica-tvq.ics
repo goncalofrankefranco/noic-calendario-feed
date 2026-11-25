@@ -20,6 +20,22 @@ URL:https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-b6ff5ba17f879038@noic.com.br
+DTSTAMP:20261119T204049Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260615
+SUMMARY:TVQ: Inscrições e Primeira Fase - Torneio Virtual de Química
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: registration\nEv
+ idência: A inscrição é realizada em conjunto com a entrega das respost
+ as da primeira fase\, as quais devem ser submetidas entre os dias 18 de ma
+ io de 2026 (segunda-feira) e 14 de junho de 2026 (domingo).\nFonte oficial
+ : https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C3
+ %A1rio
+URL:https://sites.google.com/unicamp.br/torneio-virtual-de-quimica/calend%C
+ 3%A1rio
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b91c583d4b0c800b@noic.com.br
 DTSTAMP:20261116T195753Z
 DTSTART;VALUE=DATE:20260518
@@ -45,6 +61,20 @@ DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: registration\nEv
  idência: as quais devem ser submetidas entre os dias 18 de maio de 2026 (
  segunda-feira) e 14 de junho de 2026 (domingo).\nFonte oficial: https://dr
  ive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-372a9053afcdebd6@noic.com.br
+DTSTAMP:20261119T204028Z
+DTSTART:20260615T025900Z
+DTEND:20260615T025900Z
+SUMMARY:TVQ: Prazo final para envio das respostas da primeira fase do Torne
+ io Virtual de Química
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: sendo a data final para o envio das respostas no dia 14 de junho de
+  2026 (domingo) às 23:59.\nFonte oficial: https://drive.google.com/file/d
+ /1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 STATUS:CONFIRMED
 END:VEVENT
@@ -111,6 +141,20 @@ SUMMARY:TVQ: Envio do Par de Questões 01 e 02 da 2ª Fase do TVQ 2026
 DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: submission\nEvid
  ência: 01 e 02 03 de agosto de 2026 09 de agosto de 2026\nFonte oficial:
   https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5aef0ef7a9241446@noic.com.br
+DTSTAMP:20261119T204028Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:TVQ: Prazo para envio do primeiro par de questões da segunda fase
+  do Torneio Virtual de Química
+DESCRIPTION:Departamento: Química\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: Par de questão Data de divulgação Prazo para envio 01 e 02 03 de
+  agosto de 2026 09 de agosto de 2026\nFonte oficial: https://drive.google.
+ com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 URL:https://drive.google.com/file/d/1ZFLINWEebn90k_hFkyopaA_8ijrI1YDJ/view
 STATUS:CONFIRMED
 END:VEVENT

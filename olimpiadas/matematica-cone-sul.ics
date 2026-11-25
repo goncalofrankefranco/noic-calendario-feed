@@ -7,6 +7,23 @@ X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:Olimpíada de Matemática dos Países do Cone Sul — Calendá
  rio Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-a41b35f0481b821c@noic.com.br
+DTSTAMP:20261119T204843Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:Olimpíada de Matemática dos Países do Cone Sul: Divulgação da
+  quantidade e datas dos testes de seleção para a Olimpíada de Matemáti
+ ca do Cone Sul
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: announcement\
+ nEvidência: A quantidade e datas dos testes de seleção serão divulg
+ adas pela comissão responsável pelo processo seletivo até o dia 24 d
+ e fevereiro de cada ano.\nFonte oficial: https://www.obm.org.br/content/up
+ loads/2026/02/Regulamento_Processo_Seletivo_2026.pdf
+URL:https://www.obm.org.br/content/uploads/2026/02/Regulamento_Processo_Sel
+ etivo_2026.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-8c36b831d443beab@noic.com.br
 DTSTAMP:20261116T201332Z
 DTSTART;VALUE=DATE:20260416

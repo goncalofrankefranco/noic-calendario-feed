@@ -55,4 +55,16 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: exam\nEvidên
 URL:https://www.obm.org.br/informacoes-gerais/calendario/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:noic-b1ed30fff6808486@noic.com.br
+DTSTAMP:20261119T204849Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Olimpíada de Maio: Olimpíada de maio
+DESCRIPTION:Departamento: Matemática\nEdição: 2026\nMarco: exam\nEvidên
+ cia: Olimpíada de maio 9 de maio de 2026\nFonte oficial: https://www.obm.
+ org.br/informacoes-gerais/calendario
+URL:https://www.obm.org.br/informacoes-gerais/calendario
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

@@ -18,4 +18,31 @@ DESCRIPTION:Departamento: Neurociência\nEdição: 2026\nMarco: final\nEvid
 URL:https://thebrainbee.org/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:noic-9abd940d2962e0f5@noic.com.br
+DTSTAMP:20261119T161515Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261109
+SUMMARY:International Brain Bee: Olimpíada Internacional de Neurociências
+  (International Brain Bee – IBB)
+DESCRIPTION:Departamento: Neurociência\nEdição: 2026\nMarco: final\nEvid
+ ência: entre os dias 6 a 8 de novembro de 2026\nFonte oficial: https://br
+ azilianbrainbee.org/resultado-da-xiv-olimpiada-brasileira-de-neurociencias
+ -2026/
+URL:https://brazilianbrainbee.org/resultado-da-xiv-olimpiada-brasileira-de-
+ neurociencias-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bae75cc6aa4c797f@noic.com.br
+DTSTAMP:20261119T161359Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261112
+SUMMARY:International Brain Bee: International Brain Bee 2026
+DESCRIPTION:Departamento: Neurociência\nEdição: 2026\nMarco: final\nEvid
+ ência: A prova acontecerá virtualmente de 6 a 11 de novembro.\nFonte ofi
+ cial: https://brazilianbrainbee.org/
+URL:https://brazilianbrainbee.org/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR

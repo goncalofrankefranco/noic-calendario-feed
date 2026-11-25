@@ -6,6 +6,105 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:OBLI — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-1e7a93fb8c867168@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20260430
+SUMMARY:OBLI: Inscrição de grupos de alunos feita por Escolas
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: Inscrição de grupos de alunos feita por Escolas: Ocorre em pe
+ ríodo único (25/11/2025 a 29/04/2026)\nFonte oficial: https://www.seleta
+ educacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada-brasileira-de-lingua
+ -inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-864306f4fe5e8ab1@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20260125
+SUMMARY:OBLI: 1º período de inscrições individuais
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: 1º período (R$ 29\,00/aluno): 25/11/2025 a 24/01/2026\nFonte
+  oficial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-ol
+ impiada-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-782a7ebe742776a3@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260225
+SUMMARY:OBLI: 2º período de inscrições individuais
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: 2º período (R$ 35\,00/aluno): 25/01/2026 a 24/02/2026\nFonte
+  oficial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-ol
+ impiada-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a97d3d8d2eef12fa@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260430
+SUMMARY:OBLI: 3º período de inscrições individuais
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: registration\nE
+ vidência: 3º período (R$ 39\,00/aluno): 25/02/2026 a 29/04/2026\nFonte
+  oficial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-ol
+ impiada-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d33699bc6cc9a73a@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260509
+SUMMARY:OBLI: Período de Recursos
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: other\nEvidênc
+ ia: Período de Recursos: 07/05/2026 a 08/05/2026\nFonte oficial: https://
+ www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada-brasileira
+ -de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-881885633fb13a04@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:OBLI: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: results\nEvidê
+ ncia: Divulgação dos Resultados e Certificados: 13/05/2026\nFonte oficia
+ l: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-0c90d59449a23df9@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:OBLI: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: other\nEvidênc
+ ia: Início da Solicitação de Medalhas na Loja: 14/05/2026\nFonte oficia
+ l: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-05937476d3d908d0@noic.com.br
 DTSTAMP:20261114T160612Z
 DTSTART;VALUE=DATE:20260601
@@ -80,6 +179,20 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026\nMarco: registration\nEvi
  ml
 URL:https://www-seletaeducacao-com-br.filesusr.com/html/1e035b_2ab5a04bcaaa
  03fa886d968ef07329fe.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-29f5c9a8ebba04e6@noic.com.br
+DTSTAMP:20261120T155548Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:OBLI: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Inglês\nEdição: 2026.1\nMarco: deadline\nEvid
+ ência: Prazo Final para Solicitação de Medalhas: 10/07/2026\nFonte ofic
+ ial: https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpia
+ da-brasileira-de-lingua-inglesa.html
+URL:https://www.seletaeducacao.com.br/post/obli-2026-tudo-sobre-a-olimpiada
+ -brasileira-de-lingua-inglesa.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -336,6 +449,117 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: registration\nE
  o de cada olimpíada\nFonte oficial: https://www.seletaeducacao.com.br/obl
  i.html
 URL:https://www.seletaeducacao.com.br/obli.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-539aea2700e0ee2f@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:OBLI: Término das Inscrições
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Término das Inscrições 12/05/2027\nFonte oficial: https://docs.
+ google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiDX6FOb9k/edit?us
+ p=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-84974b8e53a6e2b9@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:OBLI: Aplicação da Prova
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: exam\nEvidênci
+ a: Aplicação da Prova 19/05/2027\nFonte oficial: https://docs.google.com
+ /document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiDX6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f999567fff899912@noic.com.br
+DTSTAMP:20261124T181021Z
+DTSTART:20270519T100000Z
+DTEND:20270520T010000Z
+SUMMARY:OBLI: OBLI 2027.1: prova online da 1ª fase
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: exam\nEvidência:
+  {"@context":"https://schema.org"\,"@type":"Event"\,"name":"OBLI 2027.1: p
+ rova online da 1ª fase"\,"description":"Prova online da Olimpíada Brasil
+ eira de Língua Inglesa (OBLI)\, no Portal Seleta: 30 questões em até 2
+  horas\, das 7h às 22h (horário de Brasília)."\,"startDate":"2027-05-19
+ T07:00:00-03:00"\,"endDate":"2027-05-19T22:00:00-03:00"\,"eventStatus":"ht
+ tps://schema.org/EventScheduled"\,"eventAttendanceMode":"https://schema.or
+ g/OnlineEventAttendanceMode"\,"location":{"@type":"VirtualLocation"\,"url"
+ :"https://app.seletaeducacao.com/"}\,"image":["https://static.wixstatic.co
+ m/media/833218_c159591653d448d8b49c4388ec1ac9b6~mv2.jpeg/v1/fill/w_1200\,h
+ _630\,al_c\,q_80\,enc_auto/obli.jpg"\,"https://static.wixstatic.com/media/
+ 833218_c159591653d448d8b49c4388ec1ac9b6~mv2.jpeg/v1/fill/w_1200\,h_1200\,a
+ l_c\,q_80\,enc_auto/obli.jpg"]\,"organizer":{"@type":"Organization"\,"name
+ ":"Seleta Educação"\,"url":"https://www.seletaeducacao.com.br/"}\,"offer
+ s":{"@type":"AggregateOffer"\,"lowPrice":"0"\,"highPrice":"45"\,"priceCurr
+ ency":"BRL"\,"availability":"https://schema.org/InStock"\,"url":"https://w
+ ww.seletaeducacao.com.br/obli.html#inscricao"\,"validFrom":"2026-11-23T00:
+ 00:00-03:00"}\,"url":"https://www.seletaeducacao.com.br/obli.html"\,"inLan
+ guage":"pt-BR"}\nFonte oficial: https://www.seletaeducacao.com.br/obli
+URL:https://www.seletaeducacao.com.br/obli
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-4d7726c93e6c4e4f@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270522
+SUMMARY:OBLI: Período de Recursos
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: submission\nEvi
+ dência: Período de Recursos 20/05/2027 a 21/05/2027\nFonte oficial: http
+ s://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiDX6FOb9
+ k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d6a989d08ec42966@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:OBLI: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: results\nEvidê
+ ncia: Divulgação dos Resultados e Certificados 26/05/2027\nFonte oficial
+ : https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiD
+ X6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-eb4812963db87f06@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:OBLI: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: other\nEvidênc
+ ia: Início da Solicitação de Medalhas na Loja 27/05/2027\nFonte oficial
+ : https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUiD
+ X6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-157c71651219803a@noic.com.br
+DTSTAMP:20261120T154810Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBLI: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Inglês\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Prazo Final para Solicitação de Medalhas 07/07/2027\nFonte ofici
+ al: https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rU
+ iDX6FOb9k/edit?usp=sharing
+URL:https://docs.google.com/document/d/1aHeJU68wwDgPl-OIj1QWPBJIl-TYa6M3rUi
+ DX6FOb9k/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

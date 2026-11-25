@@ -81,18 +81,6 @@ URL:https://olitef.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-973d491476bc7dd1@noic.com.br
-DTSTAMP:20261003T182254Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-SUMMARY:OLITEF: OLITEF 2026 — prazo para envio das respostas
-DESCRIPTION:Departamento: Economia\nEdição: 2026\nMarco: deadline\nEvidê
- ncia: Data limite para o envio do gabarito de respostas dos alunos é 30 d
- e setembro.\nFonte oficial: https://www.olitef.com.br/
-URL:https://www.olitef.com.br/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-14ec43969ed88de4@noic.com.br
 DTSTAMP:20261117T190157Z
 DTSTART;VALUE=DATE:20261030
@@ -131,6 +119,82 @@ DESCRIPTION:Departamento: Economia\nEdição: 2026\nMarco: exam\nEvidência
  A7%C3%A3o+OLITEF+2026+-+PREMIA%C3%87%C3%83O+ESCOLAS.pdf
 URL:https://upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2026/(Regulament
  o)+Promo%C3%A7%C3%A3o+OLITEF+2026+-+PREMIA%C3%87%C3%83O+ESCOLAS.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-4541ca90f8def606@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:OLITEF: Início das Inscrições
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
+ idência: Início das Inscrições 19/11/2026\nFonte oficial: https://olit
+ ef.com.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-6b18897c6b086be1@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:OLITEF: Fim das Inscrições
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
+ idência: Fim das Inscrições 01/09/2027\nFonte oficial: https://olitef.c
+ om.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a5d8c650d8fc8ec7@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:OLITEF: Envio das Respostas
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: submission\nEvid
+ ência: Envio das Respostas Até o dia 30/09/2027\nFonte oficial: https://
+ olitef.com.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-4906721861f9b7a3@noic.com.br
+DTSTAMP:20261119T204717Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:OLITEF: Resultados da Olimpíada
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: results\nEvidên
+ cia: Resultados da Olimpíada 29/10/2027\nFonte oficial: https://olitef.co
+ m.br/
+URL:https://olitef.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-5b66a41598996b80@noic.com.br
+DTSTAMP:20261119T204752Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:OLITEF: Sorteio da Loteria Federal OLITEF 2027
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: final\nEvidênci
+ a: DATA DO SORTEIO DA LOTERIA FEDERAL: 17/11/2027\nFonte oficial: https://
+ upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2027/Regulamento_Premiacao_
+ das_Escolas_OLITEF_2027.pdf
+URL:https://upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2027/Regulamento
+ _Premiacao_das_Escolas_OLITEF_2027.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-62536f60565a9148@noic.com.br
+DTSTAMP:20261119T204752Z
+DTSTART:20271118T130000Z
+DTEND:20271118T130000Z
+SUMMARY:OLITEF: Apuração dos resultados OLITEF 2027
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: results\nEvidên
+ cia: DATA: 18/11/2027 10:00\nFonte oficial: https://upmat-gestao.s3.us-wes
+ t-2.amazonaws.com/Olitef/2027/Regulamento_Premiacao_das_Escolas_OLITEF_202
+ 7.pdf
+URL:https://upmat-gestao.s3.us-west-2.amazonaws.com/Olitef/2027/Regulamento
+ _Premiacao_das_Escolas_OLITEF_2027.pdf
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

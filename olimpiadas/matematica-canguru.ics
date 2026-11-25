@@ -79,6 +79,19 @@ URL:https://www.cangurudematematicabrasil.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d57db53bd4ce222f@noic.com.br
+DTSTAMP:20261119T204757Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270325
+SUMMARY:Canguru de Matemática: Aplicação das Provas Ou de 19 a 24/03/202
+ 7
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: exam\nEvidên
+ cia: Ou de 19 a 24/03/2027\nFonte oficial: https://www.cangurudematematica
+ brasil.com.br/
+URL:https://www.cangurudematematicabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-0578d686f405e092@noic.com.br
 DTSTAMP:20261118T181947Z
 DTSTART;VALUE=DATE:20270601
@@ -99,6 +112,18 @@ SUMMARY:Canguru de Matemática: Divulgação dos Resultados
 DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: results\nEvid
  ência: Resultados 01/06/2027\nFonte oficial: https://www.cangurudematemat
  icabrasil.com.br/
+URL:https://www.cangurudematematicabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bb642480ffc490f6@noic.com.br
+DTSTAMP:20261119T204757Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Canguru de Matemática: Venda de Medalhas
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: other\nEvidê
+ ncia: Venda de Medalhas 01/06/2027\nFonte oficial: https://www.cangurudema
+ tematicabrasil.com.br/
 URL:https://www.cangurudematematicabrasil.com.br/
 STATUS:CONFIRMED
 END:VEVENT

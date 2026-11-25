@@ -6,6 +6,18 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:OBOF — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-0f6c963f72c73149@noic.com.br
+DTSTAMP:20261119T204433Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:OBOF: Emissão e postagem dos certificados
+DESCRIPTION:Departamento: Física\nEdição: 2026\nMarco: other\nEvidência
+ : 10) Emissão e postagem dos certificados: 20/01/2026\nFonte oficial: htt
+ ps://noic.com.br/obo/fisica/calendario/
+URL:https://noic.com.br/obo/fisica/calendario/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-07f3f56a00018919@noic.com.br
 DTSTAMP:20261113T183040Z
 DTSTART;VALUE=DATE:20260817

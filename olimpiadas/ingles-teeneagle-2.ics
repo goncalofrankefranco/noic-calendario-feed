@@ -42,6 +42,30 @@ URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-0276956ce298160a@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270124
+SUMMARY:TeenEagle: London Christmas Tour
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: other\nEvidência
+ : 18-23 January 2027 Abroad Trip BETT London Programme\nFonte oficial: htt
+ ps://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-140e9e4026a6292a@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270124
+SUMMARY:TeenEagle: BETT London Programme
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: other\nEvidência
+ : 18-23 January 2027 Abroad Trip BETT London Programme\nFonte oficial: htt
+ ps://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7c1e57ca34b4de6b@noic.com.br
 DTSTAMP:20261116T195916Z
 DTSTART;VALUE=DATE:20270118
@@ -102,6 +126,18 @@ URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-39d12e90c5bd6f3d@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270628
+SUMMARY:TeenEagle: UK1 Global Finals
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: final\nEvidência
+ : 20–27 June 2027 University of Surrey\, UK UK1 Global Finals\nFonte ofi
+ cial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7afe402d4b71121c@noic.com.br
 DTSTAMP:20261116T195945Z
 DTSTART;VALUE=DATE:20270620
@@ -135,6 +171,18 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: final\nEvidên
  cia: 1–8 August 2027 Global Finals UK 2 Surrey\nFonte oficial: https://w
  ww.teeneagle.org/english-calendar
 URL:https://www.teeneagle.org/english-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-80a2f308ec1461df@noic.com.br
+DTSTAMP:20261119T204106Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270809
+SUMMARY:TeenEagle: UK2 Global Finals
+DESCRIPTION:Departamento: Inglês\nEdição: 2027\nMarco: final\nEvidência
+ : 1–8 August 2027 University of Surrey\, UK UK2 Global Finals\nFonte ofi
+ cial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

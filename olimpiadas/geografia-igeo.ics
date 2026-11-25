@@ -42,6 +42,18 @@ URL:http://www.geoolympiad.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-c4b2c3584bee48bd@noic.com.br
+DTSTAMP:20261123T184423Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270810
+SUMMARY:iGeo: iGeo 2027
+DESCRIPTION:Departamento: Geografia\nEdição: 2027\nMarco: final\nEvidênc
+ ia: 2027 2-9 August Jelgava\, Latvia\nFonte oficial: https://www.geoolympi
+ ad.org/
+URL:https://www.geoolympiad.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-296e34ec190aa060@noic.com.br
 DTSTAMP:20261115T163836Z
 DTSTART;VALUE=DATE:20280703
@@ -51,6 +63,18 @@ DESCRIPTION:Departamento: Geografia\nEdição: 2028\nMarco: exam\nEvidênci
  a: 2028 3-10 July Melbourne\, Australia\nFonte oficial: http://www.geoolym
  piad.org/
 URL:http://www.geoolympiad.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-791c212d717d9dc4@noic.com.br
+DTSTAMP:20261123T184423Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280711
+SUMMARY:iGeo: iGeo 2028
+DESCRIPTION:Departamento: Geografia\nEdição: 2028\nMarco: final\nEvidênc
+ ia: 2028 3-10 July Melbourne\, Australia\nFonte oficial: https://www.geool
+ ympiad.org/
+URL:https://www.geoolympiad.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

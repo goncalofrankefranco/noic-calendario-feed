@@ -6,6 +6,20 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:America/Sao_Paulo
 X-WR-CALNAME:IJSO — Calendário Olímpico do NOIC
 BEGIN:VEVENT
+UID:noic-1ca53b8a4d4a53e9@noic.com.br
+DTSTAMP:20261119T204202Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260901
+SUMMARY:IJSO: IJSO 2026
+DESCRIPTION:Departamento: Ciências\nEdição: 2026\nMarco: exam\nEvidênci
+ a: IJSO 2026 will be held in Sofia\, Bulgaria\, as the next IJSO. The regi
+ stration link will be open from 1st August to 31st August 2026. IJSO 2026
+  Bulgaria Latest Updates International Junior Science Olympiad August 2026
+ \, Bulgaria\nFonte oficial: http://www.ijsoweb.org/
+URL:http://www.ijsoweb.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-ce5b90a2c4d0a09e@noic.com.br
 DTSTAMP:20261116T201725Z
 DTSTART;VALUE=DATE:20260801

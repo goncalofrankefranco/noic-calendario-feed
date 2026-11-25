@@ -192,6 +192,20 @@ URL:https://www.seletaeducacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpia
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-aa4619b60a4e77ed@noic.com.br
+DTSTAMP:20261120T155609Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:OBMF: Aplicação da Prova
+DESCRIPTION:Departamento: Economia\nEdição: 2026.1\nMarco: exam\nEvidênc
+ ia: Aplicação da Prova: 15/04/2026\nFonte oficial: https://www.seletaedu
+ cacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpiada-brasileira-de-matemat
+ ica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2026-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-1395b0f51d6bd7e1@noic.com.br
 DTSTAMP:20261117T190353Z
 DTSTART;VALUE=DATE:20260416
@@ -438,6 +452,142 @@ DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
   de cada olimpíada\nFonte oficial: https://www.seletaeducacao.com.br/tnbi
  o.html
 URL:https://www.seletaeducacao.com.br/tnbio.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-7037dd9e8e3fc70f@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:OBMF: Fim das inscrições
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Fim das inscrições 31/03/2027\nFonte oficial: https://docs.googl
+ e.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVLmTwszIT4/edit?usp=sha
+ ring
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-499c3df40a230514@noic.com.br
+DTSTAMP:20261120T155154Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:OBMF: Prova OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: exam\nEvidênc
+ ia: OBMF 2027.1 23/11 a 31/03/2027 07/04/2027\nFonte oficial: https://www.
+ seletaeducacao.com.br/
+URL:https://www.seletaeducacao.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-d549c07d26f650be@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:OBMF: Prova online
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: exam\nEvidênc
+ ia: Prova online 07/04/2027\nFonte oficial: https://docs.google.com/docume
+ nt/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVLmTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3923e3f2734495c5@noic.com.br
+DTSTAMP:20261120T155154Z
+DTSTART:20270407T100000Z
+DTEND:20270408T010000Z
+SUMMARY:OBMF: OBMF 2027.1: prova online da 1ª fase
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: exam\nEvidência
+ : {"@context":"https://schema.org"\,"@type":"Event"\,"name":"OBMF 2027.1:
+  prova online da 1ª fase"\,"description":"Prova online da Olimpíada Bras
+ ileira de Matemática Financeira (OBMF)\, no Portal Seleta: 30 questões e
+ m até 2 horas\, das 7h às 22h (horário de Brasília)."\,"startDate":"20
+ 27-04-07T07:00:00-03:00"\,"endDate":"2027-04-07T22:00:00-03:00"\,"eventSta
+ tus":"https://schema.org/EventScheduled"\,"eventAttendanceMode":"https://s
+ chema.org/OnlineEventAttendanceMode"\,"location":{"@type":"VirtualLocation
+ "\,"url":"https://app.seletaeducacao.com/"}\,"image":["https://static.wixs
+ tatic.com/media/833218_08ea56f5d95246ce924cad284df3a977~mv2.jpeg/v1/fill/w
+ _1200\,h_630\,al_c\,q_80\,enc_auto/obmf.jpg"\,"https://static.wixstatic.co
+ m/media/833218_08ea56f5d95246ce924cad284df3a977~mv2.jpeg/v1/fill/w_1200\,h
+ _1200\,al_c\,q_80\,enc_auto/obmf.jpg"]\,"organizer":{"@type":"Organization
+ "\,"name":"Seleta Educação"\,"url":"https://www.seletaeducacao.com.br/"}
+ \,"offers":{"@type":"AggregateOffer"\,"lowPrice":"0"\,"highPrice":"45"\,"p
+ riceCurrency":"BRL"\,"availability":"https://schema.org/InStock"\,"url":"h
+ ttps://www.seletaeducacao.com.br/obmf.html#inscricao"\,"validFrom":"2026-1
+ 1-23T00:00:00-03:00"}\,"url":"https://www.seletaeducacao.com.br/obmf.html"
+ \,"inLanguage":"pt-BR"}\nFonte oficial: https://www.seletaeducacao.com.br/
+ obmf
+URL:https://www.seletaeducacao.com.br/obmf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-8d086e8cd1605aa4@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:OBMF: Período de Recursos
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: submission\nEv
+ idência: Período de Recursos 08/04/2027 a 09/04/2027\nFonte oficial: htt
+ ps://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVLmTwszI
+ T4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-94124e2c98b5bdbb@noic.com.br
+DTSTAMP:20261120T155154Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:OBMF: Resultados OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: OBMF 2027.1 23/11 a 31/03/2027 07/04/2027 14/04/2027\nFonte oficia
+ l: https://www.seletaeducacao.com.br/
+URL:https://www.seletaeducacao.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bcb18ccfbd6ef422@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:OBMF: Divulgação dos Resultados e Certificados
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: Divulgação dos Resultados e Certificados 14/04/2027\nFonte ofici
+ al: https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oV
+ LmTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-11ffa9bc762df1f1@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:OBMF: Início da Solicitação de Medalhas na Loja
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: other\nEvidên
+ cia: Início da Solicitação de Medalhas na Loja 15/04/2027\nFonte oficia
+ l: https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-c1dd850a76aa11a0@noic.com.br
+DTSTAMP:20261120T154902Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBMF: Prazo Final para Solicitação de Medalhas
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Prazo Final para Solicitação de Medalhas 07/07/2027\nFonte ofici
+ al: https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oV
+ LmTwszIT4/edit?usp=sharing
+URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
+ mTwszIT4/edit?usp=sharing
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
