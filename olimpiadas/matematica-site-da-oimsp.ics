@@ -49,6 +49,19 @@ URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-a96ddb3feaf48cda@noic.com.br
+DTSTAMP:20261126T171733Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270526
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Aplicação
+  da prova
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: exam\nEvidên
+ cia: no período de 18 a 25 de maio de 2027\nFonte oficial: https://www.ma
+ tematicasemfronteiras.org/regulamento.html
+URL:https://www.matematicasemfronteiras.org/regulamento.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-c5f1a72975e198de@noic.com.br
 DTSTAMP:20261116T195859Z
 DTSTART;VALUE=DATE:20270518
@@ -58,6 +71,34 @@ SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Período de
 DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: round\nEvidê
  ncia: período de 18 a 25 de maio de 2027\nFonte oficial: https://www.mate
  maticasemfronteiras.org/regulamento.html
+URL:https://www.matematicasemfronteiras.org/regulamento.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-92fe9c3bcdb06c2c@noic.com.br
+DTSTAMP:20261126T171724Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Divulgaçã
+ o dos gabaritos na Área do Professor
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: announcement\
+ nEvidência: Os gabaritos disponibilizados na ÁREA DO PROFESSOR no dia 25
+  de maio de 2027\nFonte oficial: https://www.matematicasemfronteiras.org/R
+ egulamento_MSF_2027_.pdf
+URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-a197b0e97826ef58@noic.com.br
+DTSTAMP:20261126T171733Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Olimpíada Internacional de Matemática sem Fronteiras: Divulgaçã
+ o de gabaritos
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: results\nEvid
+ ência: Os gabaritos disponibilizados na ÁREA DO PROFESSOR no dia 25 de m
+ aio de 2027\nFonte oficial: https://www.matematicasemfronteiras.org/regula
+ mento.html
 URL:https://www.matematicasemfronteiras.org/regulamento.html
 STATUS:CONFIRMED
 END:VEVENT

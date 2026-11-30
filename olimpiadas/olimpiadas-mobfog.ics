@@ -50,6 +50,20 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/REGULAMENTO%20
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-18d105aade3ab856@noic.com.br
+DTSTAMP:20261125T173945Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:MOBFOG: Término das inscrições de alunos e escolas
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: deadline\nEvidê
+ ncia: 01/05 Término das inscrições de alunos na OBA E OBAFOG\nFonte ofi
+ cial: https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMP
+ ORTANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
+ ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-4785256875a7d2b5@noic.com.br
 DTSTAMP:20261117T002246Z
 DTSTART;VALUE=DATE:20260501
@@ -123,6 +137,20 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
  mpactado.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/2026/DATAS%20IMPORT
  ANTES%202026%20OBA%20E%20OBAFOG-compactado.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-7f1d0a85d6dc0310@noic.com.br
+DTSTAMP:20261129T155011Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:MOBFOG: Abertura para envio de notas e alcances 2026
+DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: submission\nEvid
+ ência: Depois do dia 18/05/2026 a plataforma fica aberta para receber as
+  notas dos alunos se participaram da OBA ou os alcances dos foguetes\nFont
+ e oficial: https://sistema.oba.org.br/site/?p=conteudo&idcat=29&pag=conteu
+ do&m=s
+URL:https://sistema.oba.org.br/site/?p=conteudo&idcat=29&pag=conteudo&m=s
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

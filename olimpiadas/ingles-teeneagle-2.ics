@@ -102,6 +102,18 @@ URL:https://www.teeneagle.org/english-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-629845538a2a00b8@noic.com.br
+DTSTAMP:20261125T173735Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:TeenEagle: Academy Competition New StoryTellers Deadline
+DESCRIPTION:Departamento: Inglês\nEdição: 2026-2027\nMarco: deadline\nEv
+ idência: 01 May 2027 Academy Competition New StoryTellers Deadline\nFonte
+  oficial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-b6806a40bd4baed2@noic.com.br
 DTSTAMP:20261116T195916Z
 DTSTART;VALUE=DATE:20270501
@@ -122,6 +134,18 @@ SUMMARY:TeenEagle: Academic Excellence Program
 DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: other\nEvidên
  cia: 8-13 May 2027 Kocaeli\, Türkiye Academic Excellence Program\nFonte o
  ficial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-38d8929e522455ab@noic.com.br
+DTSTAMP:20261125T173735Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270514
+SUMMARY:TeenEagle: Academic Excellence Program
+DESCRIPTION:Departamento: Inglês\nEdição: 2026-2027\nMarco: other\nEvid
+ ência: 8-13 May 2027 Kocaeli\, Türkiye Academic Excellence Program\nFont
+ e oficial: https://www.teeneagle.org/
 URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
@@ -147,6 +171,30 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: final\nEvidên
  cia: 20–27 June 2027 Global Finals UK 1 Surrey\nFonte oficial: https://w
  ww.teeneagle.org/english-calendar
 URL:https://www.teeneagle.org/english-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-b0e86c1e28b2e65e@noic.com.br
+DTSTAMP:20261125T173735Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270717
+SUMMARY:TeenEagle: Surrey University Summer School
+DESCRIPTION:Departamento: Inglês\nEdição: 2026-2027\nMarco: other\nEvid
+ ência: 02 – 16 July Summer School Surrey University Summer School\nFont
+ e oficial: https://www.teeneagle.org/
+URL:https://www.teeneagle.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-29e3a494a25cbb51@noic.com.br
+DTSTAMP:20261125T173735Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270718
+SUMMARY:TeenEagle: USA Summer Competition
+DESCRIPTION:Departamento: Inglês\nEdição: 2026-2027\nMarco: other\nEvid
+ ência: 11-17 July 2027 NYC\, USA USA Summer Competition\nFonte oficial: h
+ ttps://www.teeneagle.org/
+URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

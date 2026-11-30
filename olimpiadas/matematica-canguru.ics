@@ -104,6 +104,18 @@ URL:https://www.cangurudematematicabrasil.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-4963f4a54acd9567@noic.com.br
+DTSTAMP:20261125T173934Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Canguru de Matemática: Resultados
+DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: results\nEvid
+ ência: Resultados 01/06/2027\nFonte oficial: https://www.cangurudematemat
+ icabrasil.com.br/
+URL:https://www.cangurudematematicabrasil.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-5a8f428d16b39c25@noic.com.br
 DTSTAMP:20261118T181947Z
 DTSTART;VALUE=DATE:20270601
