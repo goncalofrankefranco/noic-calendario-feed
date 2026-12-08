@@ -131,6 +131,45 @@ URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-55c522cc5537d0f9@noic.com.br
+DTSTAMP:20261202T032339Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Child
+  Protection Policy Effective Date
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
+ cia: このポリシーは2026年11月21日から有効です。\nFonte of
+ icial: https://www.iaac.space/ja/rules
+URL:https://www.iaac.space/ja/rules
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-7b0491afcfb5c04e@noic.com.br
+DTSTAMP:20261202T032342Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Data d
+ e Vigência da Política de Proteção da Criança
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
+ cia: Esta política entra em vigor em 21 de novembro de 2026.\nFonte ofici
+ al: https://www.iaac.space/pt/rules
+URL:https://www.iaac.space/pt/rules
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f6ad6d1a6d193e3e@noic.com.br
+DTSTAMP:20261202T032303Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Polít
+ ica de Protección de la Infancia Entrada en Vigor
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
+ cia: Esta política es efectiva a partir del 21 de noviembre de 2026.\nFon
+ te oficial: https://iaac.space/es/rules
+URL:https://iaac.space/es/rules
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-0e0dccb73d002899@noic.com.br
 DTSTAMP:20261120T155115Z
 DTSTART:20270314T235900Z
@@ -143,6 +182,19 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: deadline\nEvid
  tion Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_Dead
  lines.pdf
 URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-bee76eec5f91e978@noic.com.br
+DTSTAMP:20261130T194027Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Qualif
+ ication Round Results Announcement
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: results\nEvid
+ ência: The results of the Qualification Round will be announced on Monday
+ \, 29 March 2027.\nFonte oficial: https://iaac.space/en/
+URL:https://iaac.space/en/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -160,6 +212,20 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: registration\n
  -Final Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_De
  adlines.pdf
 URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9fdfa246801e0f05@noic.com.br
+DTSTAMP:20261130T194027Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Pre-Fi
+ nal Round Preparation Phase Start
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: round\nEvidên
+ cia: All participants who are qualified and registered for the Pre-Final R
+ ound will receive the research paper via email or via their participant ac
+ count on Friday\, 23 April 2027.\nFonte oficial: https://iaac.space/en/
+URL:https://iaac.space/en/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -193,6 +259,20 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
  sday 27 April 2027 End of Exam Period (Pre-Final Round)\nFonte oficial: ht
  tps://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
 URL:https://www.iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f54be83e8544bc31@noic.com.br
+DTSTAMP:20261130T194027Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Day of
+  the Final Round Exam (Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
+ ia: The Final Round: a supervised exam with around 30 questions taking pla
+ ce globally on Tuesday\, 25 May 2027.\nFonte oficial: https://iaac.space/e
+ n/
+URL:https://iaac.space/en/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

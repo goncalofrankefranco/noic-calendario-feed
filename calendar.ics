@@ -7383,6 +7383,19 @@ URL:https://brazilianbrainbee.org/resultado-da-xiv-olimpiada-brasileira-de-
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d0c22793804dd3ed@noic.com.br
+DTSTAMP:20261206T155737Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+SUMMARY:World Robot Olympiad (WRO): Competição Internacional WRO 2026 - C
+ alifórnia
+DESCRIPTION:Departamento: Robótica\nEdição: 2026\nMarco: final\nEvidênc
+ ia: 25 a 27 de setembro de 2026 Califórnia\, EUA\nFonte oficial: https://
+ www.wrobr.com.br/
+URL:https://www.wrobr.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-a4aac8d762eb2597@noic.com.br
 DTSTAMP:20261112T205649Z
 DTSTART;VALUE=DATE:20260926
@@ -9735,6 +9748,20 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-741b66e16d08bfce@noic.com.br
+DTSTAMP:20261207T200917Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261124
+SUMMARY:OBMF: Inscrições do processo seletivo da UFC
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
+ idência: As inscrições do processo seletivo vão de 9 a 23 de novembro
+  de 2026\nFonte oficial: https://www.seletaeducacao.com.br/post/vagas-olim
+ picas-ufc-unesp-medalhas-seleta.html
+URL:https://www.seletaeducacao.com.br/post/vagas-olimpicas-ufc-unesp-medalh
+ as-seleta.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-9361897a018f59ef@noic.com.br
 DTSTAMP:20261117T002617Z
 DTSTART;VALUE=DATE:20261109
@@ -10006,6 +10033,32 @@ URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-55c522cc5537d0f9@noic.com.br
+DTSTAMP:20261202T032339Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Child
+  Protection Policy Effective Date
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
+ cia: このポリシーは2026年11月21日から有効です。\nFonte of
+ icial: https://www.iaac.space/ja/rules
+URL:https://www.iaac.space/ja/rules
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-7b0491afcfb5c04e@noic.com.br
+DTSTAMP:20261202T032342Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Data d
+ e Vigência da Política de Proteção da Criança
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
+ cia: Esta política entra em vigor em 21 de novembro de 2026.\nFonte ofici
+ al: https://www.iaac.space/pt/rules
+URL:https://www.iaac.space/pt/rules
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-cad3d3ded0bbc102@noic.com.br
 DTSTAMP:20261119T204320Z
 DTSTART;VALUE=DATE:20261121
@@ -10017,6 +10070,19 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 2026\nMarco: round\nEvidênci
  DEHalsqLVYMyjXom204Yr/view?usp=sharing
 URL:https://drive.google.com/file/d/1JDbkjZMfsv-DEHalsqLVYMyjXom204Yr/view?
  usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f6ad6d1a6d193e3e@noic.com.br
+DTSTAMP:20261202T032303Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Polít
+ ica de Protección de la Infancia Entrada en Vigor
+DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: other\nEvidên
+ cia: Esta política es efectiva a partir del 21 de noviembre de 2026.\nFon
+ te oficial: https://iaac.space/es/rules
+URL:https://iaac.space/es/rules
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -10675,6 +10741,19 @@ DESCRIPTION:Departamento: Foguetes\nEdição: 100a Jornada de Foguetes - Tu
  ds/EDITAL-TURMA-15.pdf
 URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
  RMA-15.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9335c27d3a8c8594@noic.com.br
+DTSTAMP:20261206T155737Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+SUMMARY:World Robot Olympiad (WRO): Final Internacional WRO 2026 - Porto Ri
+ co
+DESCRIPTION:Departamento: Robótica\nEdição: 2026\nMarco: final\nEvidênc
+ ia: 8 a 10 de dezembro de 2026 Final internacional · Porto Rico\nFonte of
+ icial: https://www.wrobr.com.br/
+URL:https://www.wrobr.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -11497,6 +11576,19 @@ URL:https://frc-events.firstinspires.org/2027/Events/EventList
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-bee76eec5f91e978@noic.com.br
+DTSTAMP:20261130T194027Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Qualif
+ ication Round Results Announcement
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: results\nEvid
+ ência: The results of the Qualification Round will be announced on Monday
+ \, 29 March 2027.\nFonte oficial: https://iaac.space/en/
+URL:https://iaac.space/en/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7e993cb8d15d2e63@noic.com.br
 DTSTAMP:20261116T200102Z
 DTSTART;VALUE=DATE:20270330
@@ -11806,6 +11898,20 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: registration\n
  -Final Round)\nFonte oficial: http://iaac.space/docs/IAAC_Timetable_and_De
  adlines.pdf
 URL:http://iaac.space/docs/IAAC_Timetable_and_Deadlines.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9fdfa246801e0f05@noic.com.br
+DTSTAMP:20261130T194027Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Pre-Fi
+ nal Round Preparation Phase Start
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: round\nEvidên
+ cia: All participants who are qualified and registered for the Pre-Final R
+ ound will receive the research paper via email or via their participant ac
+ count on Friday\, 23 April 2027.\nFonte oficial: https://iaac.space/en/
+URL:https://iaac.space/en/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -12184,6 +12290,20 @@ DESCRIPTION:Departamento: Matemática\nEdição: 2027\nMarco: other\nEvidê
  o de 2027\nFonte oficial: https://www.matematicasemfronteiras.org/Regulame
  nto_MSF_2027_.pdf
 URL:https://www.matematicasemfronteiras.org/Regulamento_MSF_2027_.pdf
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f54be83e8544bc31@noic.com.br
+DTSTAMP:20261130T194027Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:International Astronomy and Astrophysics Competition (IAAC): Day of
+  the Final Round Exam (Final Round)
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: exam\nEvidênc
+ ia: The Final Round: a supervised exam with around 30 questions taking pla
+ ce globally on Tuesday\, 25 May 2027.\nFonte oficial: https://iaac.space/e
+ n/
+URL:https://iaac.space/en/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

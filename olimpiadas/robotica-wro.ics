@@ -18,6 +18,32 @@ URL:https://www.wrobr.com.br/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-d0c22793804dd3ed@noic.com.br
+DTSTAMP:20261206T155737Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+SUMMARY:World Robot Olympiad (WRO): Competição Internacional WRO 2026 - C
+ alifórnia
+DESCRIPTION:Departamento: Robótica\nEdição: 2026\nMarco: final\nEvidênc
+ ia: 25 a 27 de setembro de 2026 Califórnia\, EUA\nFonte oficial: https://
+ www.wrobr.com.br/
+URL:https://www.wrobr.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-9335c27d3a8c8594@noic.com.br
+DTSTAMP:20261206T155737Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+SUMMARY:World Robot Olympiad (WRO): Final Internacional WRO 2026 - Porto Ri
+ co
+DESCRIPTION:Departamento: Robótica\nEdição: 2026\nMarco: final\nEvidênc
+ ia: 8 a 10 de dezembro de 2026 Final internacional · Porto Rico\nFonte of
+ icial: https://www.wrobr.com.br/
+URL:https://www.wrobr.com.br/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-f5b51c662d0a87f1@noic.com.br
 DTSTAMP:20261117T003051Z
 DTSTART;VALUE=DATE:20261208

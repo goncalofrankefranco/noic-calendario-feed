@@ -404,6 +404,20 @@ URL:https://www.seletaeducacao.com.br/post/vagas-olimpicas-ufc-unesp-medalh
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-741b66e16d08bfce@noic.com.br
+DTSTAMP:20261207T200917Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261124
+SUMMARY:OBMF: Inscrições do processo seletivo da UFC
+DESCRIPTION:Departamento: Economia\nEdição: 2027\nMarco: registration\nEv
+ idência: As inscrições do processo seletivo vão de 9 a 23 de novembro
+  de 2026\nFonte oficial: https://www.seletaeducacao.com.br/post/vagas-olim
+ picas-ufc-unesp-medalhas-seleta.html
+URL:https://www.seletaeducacao.com.br/post/vagas-olimpicas-ufc-unesp-medalh
+ as-seleta.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-7edbfd4b21d39c7e@noic.com.br
 DTSTAMP:20261117T003049Z
 DTSTART;VALUE=DATE:20261123
