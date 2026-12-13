@@ -8895,6 +8895,19 @@ URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-fac1aa597cddc8d8@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20270406
+SUMMARY:IOAI: Round 1 availability (Ignite)
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  round\nEvidência: 20 Oct 2026 – 5 Apr 2027 EduSpace Round 1 availabili
+ ty (Ignite)\nFonte oficial: https://ioai-official.org/editions/singapore-2
+ 027/ioai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-097cec9bba58d139@noic.com.br
 DTSTAMP:20261117T184633Z
 DTSTART:20261020T160000Z
@@ -10193,6 +10206,20 @@ URL:http://www.onciencias.org/noticias/datas-das-solenidades-estaduais-da-o
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-94b1735faae2c64b@noic.com.br
+DTSTAMP:20261210T232341Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20270401
+SUMMARY:OBMF: Inscrições OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: registration\n
+ Evidência: Inscrições: 23 de novembro de 2026 a 31 de março de 2027\nF
+ onte oficial: https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobr
+ e-a-olimpiada-brasileira-de-matematica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-f952e714bd744c4d@noic.com.br
 DTSTAMP:20261117T184627Z
 DTSTART;VALUE=DATE:20261123
@@ -10744,6 +10771,19 @@ URL:https://sistema.oba.org.br/sisglob/sisglob_arquivos/downloads/EDITAL-TU
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-f4a41cd27fa751ae@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270406
+SUMMARY:IOAI: Round 2 availability (Orient)
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  round\nEvidência: 7 Dec 2026 – 5 Apr 2027 EduSpace Round 2 availabilit
+ y (Orient)\nFonte oficial: https://ioai-official.org/editions/singapore-20
+ 27/ioai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-9335c27d3a8c8594@noic.com.br
 DTSTAMP:20261206T155737Z
 DTSTART;VALUE=DATE:20261208
@@ -10872,6 +10912,18 @@ DESCRIPTION:Departamento: Física\nEdição: 2027\nMarco: deadline\nEvidên
  cia: Registration deadline: December 15\, 2026\, at midnight (CET)\nFonte
   oficial: http://www.iypt.org/
 URL:http://www.iypt.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-474a35cc6079177a@noic.com.br
+DTSTAMP:20261208T190008Z
+DTSTART:20261214T230000Z
+DTEND:20261214T230000Z
+SUMMARY:IYPT: Registration deadline
+DESCRIPTION:Departamento: Física\nEdição: 40\nMarco: deadline\nEvidênci
+ a: Registration deadline: December 15\, 2026\, at midnight (CET)\nFonte of
+ icial: https://iypt.org/rules-of-procedure/
+URL:https://iypt.org/rules-of-procedure/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -11025,6 +11077,19 @@ URL:https://www.teeneagle.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-9a8560874225a0ec@noic.com.br
+DTSTAMP:20261212T223935Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:International Olympiad on Astronomy and Astrophysics (IOAA): IOAA F
+ oundation Training Grants 2027 Submission
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: submission\nEv
+ idência: Submission deadline: 20 January 2027\nFonte oficial: https://www
+ .ioaastrophysics.org/
+URL:https://www.ioaastrophysics.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-3755a1a044bda243@noic.com.br
 DTSTAMP:20261110T171640Z
 DTSTART;VALUE=DATE:20270124
@@ -11099,20 +11164,6 @@ URL:https://ftc-events.firstinspires.org/2026/region/BR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:noic-3d05f6a28f5618a3@noic.com.br
-DTSTAMP:20261123T184522Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270201
-SUMMARY:FIRST Tech Challenge (FTC): TORNEIO SESI DE ROBÓTICA- REGIONAL MAR
- ANHÃO- FIRST Tech Challenge
-DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
- ia: BRSLQ TORNEIO SESI DE ROBÓTICA- REGIONAL MARANHÃO- FIRST Tech Challe
- nge São Luís\, MA\, Brazil 1/30/27 - 1/31/27\nFonte oficial: https://ftc
- -events.firstinspires.org/2026/region/BR
-URL:https://ftc-events.firstinspires.org/2026/region/BR
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:noic-51033f063e2922bc@noic.com.br
 DTSTAMP:20261116T200115Z
 DTSTART;VALUE=DATE:20270130
@@ -11148,6 +11199,20 @@ DESCRIPTION:Departamento: Inglês\nEdição: 2026-27\nMarco: round\nEvidên
  cia: 13 February 2027 Special online round Online\nFonte oficial: https://
  www.teeneagle.org/english-calendar
 URL:https://www.teeneagle.org/english-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-3d05f6a28f5618a3@noic.com.br
+DTSTAMP:20261210T232422Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:FIRST Tech Challenge (FTC): TORNEIO SESI DE ROBÓTICA- REGIONAL MAR
+ ANHÃO- FIRST Tech Challenge
+DESCRIPTION:Departamento: Robótica\nEdição: 2027\nMarco: round\nEvidênc
+ ia: BRSLQ TORNEIO SESI DE ROBÓTICA- REGIONAL MARANHÃO- FIRST Tech Challe
+ nge São Luís\, MA\, Brazil 2/20/27 - 2/21/27\nFonte oficial: https://ftc
+ -events.firstinspires.org/2026/region/BR
+URL:https://ftc-events.firstinspires.org/2026/region/BR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -11628,6 +11693,19 @@ URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-798f55aa484bc615@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:IOAI: Latest date for National Round
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  deadline\nEvidência: 1 Apr 2027 National Round Latest date for National
+  Round\nFonte oficial: https://ioai-official.org/editions/singapore-2027/i
+ oai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-fd6c7663e3152314@noic.com.br
 DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20270401
@@ -11758,6 +11836,20 @@ URL:https://frc-events.firstinspires.org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-69ea377f0b230b12@noic.com.br
+DTSTAMP:20261210T232341Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:OBMF: Resultados\, notas de corte e certificados OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: Resultados\, notas de corte e certificados: 14 de abril de 2027\nF
+ onte oficial: https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobr
+ e-a-olimpiada-brasileira-de-matematica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-94124e2c98b5bdbb@noic.com.br
 DTSTAMP:20261120T155154Z
 DTSTART;VALUE=DATE:20270414
@@ -11808,6 +11900,20 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
  nte oficial: https://ioai-official.org/editions/singapore-2027/ioai-2027-t
  imeline/
 URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-ef5714596f42147e@noic.com.br
+DTSTAMP:20261210T232341Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBMF: Pedidos de medalha na loja oficial OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Pedidos de medalha na loja oficial: 15 de abril a 7 de julho de 20
+ 27\nFonte oficial: https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo
+ -sobre-a-olimpiada-brasileira-de-matematica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -12538,6 +12644,19 @@ DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270711
 SUMMARY:IOAI: IOAI 2027\, Singapore
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  final\nEvidência: 4–10 Jul 2027 Agenda and Olympiad IOAI 2027\, Singap
+ ore\nFonte oficial: https://ioai-official.org/editions/singapore-2027/ioai
+ -2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-fc6b79e87050fab8@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270711
+SUMMARY:IOAI: IOAI 2027
 DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
   final\nEvidência: 4–10 Jul 2027 Agenda and Olympiad IOAI 2027\, Singap
  ore\nFonte oficial: https://ioai-official.org/editions/singapore-2027/ioai

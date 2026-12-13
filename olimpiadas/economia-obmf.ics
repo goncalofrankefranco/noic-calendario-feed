@@ -430,6 +430,20 @@ URL:https://www.seletaeducacao.com.br/tnbio.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-94b1735faae2c64b@noic.com.br
+DTSTAMP:20261210T232341Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20270401
+SUMMARY:OBMF: Inscrições OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: registration\n
+ Evidência: Inscrições: 23 de novembro de 2026 a 31 de março de 2027\nF
+ onte oficial: https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobr
+ e-a-olimpiada-brasileira-de-matematica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-f45b61e67baf21e0@noic.com.br
 DTSTAMP:20261116T201907Z
 DTSTART;VALUE=DATE:20261127
@@ -551,6 +565,20 @@ URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-69ea377f0b230b12@noic.com.br
+DTSTAMP:20261210T232341Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:OBMF: Resultados\, notas de corte e certificados OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: results\nEvid
+ ência: Resultados\, notas de corte e certificados: 14 de abril de 2027\nF
+ onte oficial: https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobr
+ e-a-olimpiada-brasileira-de-matematica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-94124e2c98b5bdbb@noic.com.br
 DTSTAMP:20261120T155154Z
 DTSTART;VALUE=DATE:20270414
@@ -588,6 +616,20 @@ DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: other\nEvidên
  mTwszIT4/edit?usp=sharing
 URL:https://docs.google.com/document/d/1rm-9i9hVZNlmm4b3R8oRSHAHIUrHi6h5oVL
  mTwszIT4/edit?usp=sharing
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-ef5714596f42147e@noic.com.br
+DTSTAMP:20261210T232341Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270708
+SUMMARY:OBMF: Pedidos de medalha na loja oficial OBMF 2027.1
+DESCRIPTION:Departamento: Economia\nEdição: 2027.1\nMarco: deadline\nEvid
+ ência: Pedidos de medalha na loja oficial: 15 de abril a 7 de julho de 20
+ 27\nFonte oficial: https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo
+ -sobre-a-olimpiada-brasileira-de-matematica-financeira.html
+URL:https://www.seletaeducacao.com.br/post/obmf-2027-1-tudo-sobre-a-olimpia
+ da-brasileira-de-matematica-financeira.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -127,6 +127,19 @@ URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:noic-fac1aa597cddc8d8@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20270406
+SUMMARY:IOAI: Round 1 availability (Ignite)
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  round\nEvidência: 20 Oct 2026 – 5 Apr 2027 EduSpace Round 1 availabili
+ ty (Ignite)\nFonte oficial: https://ioai-official.org/editions/singapore-2
+ 027/ioai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:noic-dd9924508c42423c@noic.com.br
 DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20261105
@@ -136,6 +149,19 @@ DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
   registration\nEvidência: 5 Nov 2026 – 31 Jan 2027 Registration Early B
  ird Registration\nFonte oficial: https://ioai-official.org/editions/singap
  ore-2027/ioai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-f4a41cd27fa751ae@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20270406
+SUMMARY:IOAI: Round 2 availability (Orient)
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  round\nEvidência: 7 Dec 2026 – 5 Apr 2027 EduSpace Round 2 availabilit
+ y (Orient)\nFonte oficial: https://ioai-official.org/editions/singapore-20
+ 27/ioai-2027-timeline/
 URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
 STATUS:CONFIRMED
 END:VEVENT
@@ -171,6 +197,19 @@ DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:IOAI: Financial Aid – 2nd Wave
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  deadline\nEvidência: 1 Apr 2027 National Round Latest date for National
+  Round\nFonte oficial: https://ioai-official.org/editions/singapore-2027/i
+ oai-2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-798f55aa484bc615@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:IOAI: Latest date for National Round
 DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
   deadline\nEvidência: 1 Apr 2027 National Round Latest date for National
   Round\nFonte oficial: https://ioai-official.org/editions/singapore-2027/i
@@ -313,6 +352,19 @@ DTSTAMP:20261116T200130Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270711
 SUMMARY:IOAI: IOAI 2027\, Singapore
+DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
+  final\nEvidência: 4–10 Jul 2027 Agenda and Olympiad IOAI 2027\, Singap
+ ore\nFonte oficial: https://ioai-official.org/editions/singapore-2027/ioai
+ -2027-timeline/
+URL:https://ioai-official.org/editions/singapore-2027/ioai-2027-timeline/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:noic-fc6b79e87050fab8@noic.com.br
+DTSTAMP:20261210T232140Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270711
+SUMMARY:IOAI: IOAI 2027
 DESCRIPTION:Departamento: Inteligência Artificial\nEdição: 2027\nMarco:
   final\nEvidência: 4–10 Jul 2027 Agenda and Olympiad IOAI 2027\, Singap
  ore\nFonte oficial: https://ioai-official.org/editions/singapore-2027/ioai

@@ -32,4 +32,17 @@ DESCRIPTION:Departamento: Astronomia\nEdição: 2026\nMarco: final\nEvidên
 URL:https://www.ioaastrophysics.org/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:noic-9a8560874225a0ec@noic.com.br
+DTSTAMP:20261212T223935Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:International Olympiad on Astronomy and Astrophysics (IOAA): IOAA F
+ oundation Training Grants 2027 Submission
+DESCRIPTION:Departamento: Astronomia\nEdição: 2027\nMarco: submission\nEv
+ idência: Submission deadline: 20 January 2027\nFonte oficial: https://www
+ .ioaastrophysics.org/
+URL:https://www.ioaastrophysics.org/
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
